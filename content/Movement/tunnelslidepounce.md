@@ -1,5 +1,5 @@
 ---
-title: Tunnel-Slide-Pounce
+title: 隧道滑扑
 tags:
   - unintended
   - slide
@@ -8,28 +8,28 @@ tags:
   - initiator
   - vanilla
 socialImage:
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
-## Description
-After a [[slidetunnelentry]], under short stretches of horizontal tunnel (<6 tiles), it is possible to gain significant horizontal speed by timing a [[slidepounce]] to occur inside the tunnel, then holding jump as slugcat leaves the other end in order to [[jumpstoredboost]] out of the other end.
+## 描述
+做完[[slidetunnelentry|滑行入洞]]之后，若水平隧道不长（少于 6 格），就可以把[[slidepounce|滑扑]]卡在隧道内部发生，借此获得可观的水平速度；随后在蛞蝓猫从另一端钻出时按住跳跃键，靠[[jumpstoredboost|储跳加速]]从另一头飞出。
 
-## Notes
-It is possible to gain 8 [[content/Movement/jumpstore|jumpstorage]] with this move, by remaining in the tunnel by releasing jump or inputting backward (or in longer tunnels in general).
+## 备注
+该动作最多可以取得 8 点[[content/Movement/jumpstore|储跳]]——只要靠松开跳跃键或输入后退（或者在更长的隧道里）让蛞蝓猫留在隧道内即可。
 
-When performed downwards with a vertical slide tunnel-entry, it is only possible to store the jump boost, as the move slows slugcat to a halt.
+若配合垂直的滑行入洞向下执行，则只能储存跳跃加成，因为该动作会把蛞蝓猫减速到停下。
 
-## Performed from
-[[slidetunnelentry]]
+## 前置动作
+[[slidetunnelentry|滑行入洞]]
 
-## Allows for
-[[jumpstore]]
+## 可实现
+[[jumpstore|储跳]]
 
-## Chains to
-[[jumpstoredboost]]
+## 可接续至
+[[jumpstoredboost|储跳加速]]
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[tunnelslidepounce_0.gif]]
 ![[tunnelslidepounce_1.gif]]
 ![[tunnelslidepounce_2.gif]]

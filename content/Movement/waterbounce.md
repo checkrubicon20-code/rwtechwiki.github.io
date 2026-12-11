@@ -1,31 +1,31 @@
 ---
-title: Water-Bounce
+title: 水面弹跳
 tags:
   - intended
   - water
   - move
   - vanilla
 socialImage:
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
-## Description
+## 描述
 
 
-## Notes
+## 备注
 
 
-## Performed from
+## 前置动作
 
 
-## Allows for
+## 可实现
 
 
-## Chains to
+## 可接续至
 
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[waterbounce_0.gif]]
 ![[waterbounce_1.gif]]
 ![[waterbounce_2.gif]]

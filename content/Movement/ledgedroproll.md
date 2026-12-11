@@ -1,5 +1,5 @@
 ---
-title: Ledge-Drop Roll / droproll
+title: 边缘落滚（droproll）
 tags:
   - unintended
   - ledge
@@ -8,27 +8,27 @@ tags:
   - initiator
   - vanilla
 socialImage: embedHeaders/ledgedroproll_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 ![[ledgedroproll_header.gif]]
-## Description
-There is a window to [[roll]] upon dropping down a ledge of any number of tiles by performing a [[ledgedrop]].
+## 描述
+做一次[[ledgedrop|边缘落]]，从任意格数的落差落下时，都会有一个可以接出[[roll|翻滚]]的窗口。
 
-## Notes
-It is possible to extend the drop-roll window by performing a [[turndrop]].
+## 备注
+通过做一次[[turndrop|急转落下]]，可以延长落滚的窗口。
 
-## Performed from
-[[ledgedrop]]
+## 前置动作
+[[ledgedrop|边缘落]]
 
-## Allows for
+## 可实现
 
 
-## Chains to
+## 可接续至
 
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[ledgedroproll_0.gif]]
 ![[ledgedroproll_1.gif]]
 ![[ledgedroproll_2.gif]]

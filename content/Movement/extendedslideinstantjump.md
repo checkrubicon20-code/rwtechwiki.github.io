@@ -1,5 +1,5 @@
 ---
-title: Extended-Slide Instant-Jump / EIjump
+title: 滑铲瞬间跳（EIjump）
 tags:
   - fundamentals
   - unintended
@@ -7,7 +7,7 @@ tags:
   - move
   - vanilla
 socialImage: embedHeaders/extendedslideinstantjump_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
  <div class="hidden-alts">
 eijump
@@ -16,24 +16,24 @@ eslideijump
 </div>
 
 ![[extendedslideinstantjump_header.gif]]
-## Description
-This move is the version of an [[extendedslidejump]] where jump is pressed on the 1st tick after the throw of [[extendedslide]].
+## 描述
+该动作是[[extendedslidejump|滑铲跳]]的一个版本：在[[extendedslide|超级滑行]]投掷之后的第 1 刻按下跳跃键。
 
-## Notes
-There is a window to [[extendedslideinstanthop]] by inputting down the tick after the jump. This is far less effective on later [[extendedslidejump]] moves, as slugcat tends to flop backwards midair and not get anywhere near as much distance.
+## 备注
+在跳跃之后的下一刻输入向下方向，可以进入[[extendedslideinstanthop|滑铲瞬间小跳]]的窗口。若用在靠后的[[extendedslidejump|滑铲跳]]上，效果会差得多——蛞蝓猫往往会在空中向后翻倒，位移远达不到这么大。
 
-## Performed from
-[[extendedslide]]
+## 前置动作
+[[extendedslide|超级滑行]]
 
-## Allows for
+## 可实现
 
 
-## Chains to
-[[extendedslideinstanthop]], [[momentumhop]]
+## 可接续至
+[[extendedslideinstanthop|滑铲瞬间小跳]]、[[momentumhop|动量小跳]]
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[extendedslideinstantjump_0.gif]]
 ![[extendedslideinstantjump_1.gif]]
 ![[extendedslideinstantjump_2.gif]]

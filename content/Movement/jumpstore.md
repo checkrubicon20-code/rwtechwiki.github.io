@@ -1,39 +1,39 @@
 ---
-title: Jump-Store / JS
+title: 储跳（JS）
 tags:
   - unintended
   - storage
   - move
   - vanilla
 socialImage:
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 <div class="hidden-alts">
 jumpstorage
 js
 </div>
-## Description
-Jump-boost is a value in the game's code which determines height during certain moves, based on how long jump is held as the move begins. For most moves, it is set to a non-zero value as slugcat leaves the ground, and is "cashed in" for upwards velocity for every frame jump is held.
+## 描述
+jump-boost 是游戏代码中的一个数值：在某些动作开始时，它依据跳跃键被按住的时间来决定高度。对大多数动作而言，蛞蝓猫离地时它会被设成一个非零值，随后只要跳跃键仍被按住，每一帧都会被"兑现"为向上的速度。
 
-Some moves send slugcat airborn with velocity without setting jump-boost to a value. Thus, it's useful to store jump-boost in order to significantly increase the height of these moves.
+有些动作会让蛞蝓猫带着速度离地，却不会给 jump-boost 赋值。因此，提前把 jump-boost 储存起来，就能显著提升这些动作的高度。
 
-It is possible to store jump-boost value, or to jump-store, by performing a move which sets jump-boost without then becoming airborn.
+只要做一个会设置 jump-boost、但随后并不离地的动作，就能储存 jump-boost 值，也就是储跳。
 
-## Notes
+## 备注
 
 
-## Performed from
-[[hopcancel]], [[jumpcancel]], [[slidetunnelentry]]
+## 前置动作
+[[hopcancel|小跳取消]]、[[jumpcancel|跳跃取消]]、[[slidetunnelentry|滑行入洞]]
 
-## Allows for
-[[jumpstoredboost]]
+## 可实现
+[[jumpstoredboost|储跳加速]]
 
-## Chains to
+## 可接续至
 
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[jumpstore_0.gif]]
 ![[jumpstore_1.gif]]
 ![[jumpstore_2.gif]]

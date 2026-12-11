@@ -1,17 +1,17 @@
 ---
-title: Heavy Items (Weapons)
+title: 重型物品（武器）
 tags:
   - list
   - throw
 socialImage: 
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
-- Spear
-- Rubble
-- Spore puff
-- Flashbang
-- Bubble fruit (unpopped)
-- Grenade
-- Explosive spear
-- Cherrybomb
-- Beehive
+- 矛
+- 碎石
+- 孢子球
+- 闪光弹
+- 泡泡果（未爆开）
+- 手雷
+- 爆炸矛
+- 樱桃炸弹
+- 蜂巢

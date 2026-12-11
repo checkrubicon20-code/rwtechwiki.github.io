@@ -1,5 +1,5 @@
 ---
-title: Throw-Boost
+title: 投掷加速
 tags:
   - intended
   - throw
@@ -7,27 +7,27 @@ tags:
   - variant
   - vanilla
 socialImage: embedHeaders/throwboost_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 ![[throwboost_header.gif]]
-## Description
-When mid-air, it is possible to gain some forward momentum by throwing a [[heavyitem]] forward. This can be used to cross larger gaps via the same movement.
+## 描述
+在空中时，向前投掷[[heavyitem|重物]]可以获得一些前冲动量。可以用它配合同样的移动方式跨过更大的缺口。
 
-## Notes
-This only works for items which are thrown forward with force, i.e. rocks, spears, etc.
+## 备注
+这只对能够被用力向前投出的物品有效，例如石块、矛等。
 
-## Performed from
-
-
-## Allows for
+## 前置动作
 
 
-## Chains to
-[[momentumhop]]
+## 可实现
+
+
+## 可接续至
+[[momentumhop|动量小跳]]
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[throwboost_0.gif]]
 ![[throwboost_1.gif]]
 ![[throwboost_2.gif]]

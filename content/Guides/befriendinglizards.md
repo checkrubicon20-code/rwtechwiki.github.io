@@ -1,6 +1,6 @@
 ---
-title: Befriending Lizards
+title: 与蜥蜴交好
 tags:
 socialImage: 
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---

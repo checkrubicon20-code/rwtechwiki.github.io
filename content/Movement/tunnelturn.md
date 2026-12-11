@@ -1,35 +1,35 @@
 ---
-title: Tunnel-Turn
+title: 隧道转身
 tags:
   - intended
   - tunnel
   - move
   - vanilla
 socialImage: embedHeaders/tunnelturn_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 ![[tunnelturn_header.gif]]
-## Description
-When crawling in tunnels, pressing jump while holding the input direction towards slugcats feet will cause it to shake for a second, before flipping around to face in the other direction. 
+## 描述
+在隧道中爬行时，按住朝向蛞蝓猫双脚的方向并按下跳跃键，蛞蝓猫会先抖动一下，然后翻身朝向另一侧。
 
-## Notes
-If done in the downward direction in a vertical tunnel, slugcat will instead enter [[tunnelfreefall]].
+## 备注
+如果在垂直隧道中朝下方的方向执行，蛞蝓猫会改为进入[[tunnelfreefall|隧道自由落体]]。
 
-If done towards slugcats head, slugcat will instead perform a [[tunnelboost]].
-This is useful as slugcat travels faster when moving forwards through tunnels than it does backwards.
+如果朝蛞蝓猫头部的方向执行，蛞蝓猫则会改为做出[[tunnelboost|隧道加速]]。
+这一点很有用：蛞蝓猫在隧道中朝头部方向正向移动，比倒退移动要快。
 
-## Performed from
-
-
-## Allows for
+## 前置动作
 
 
-## Chains to
+## 可实现
+
+
+## 可接续至
 
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[tunnelturn_0.gif]]
 ![[tunnelturn_1.gif]]
 ![[tunnelturn_2.gif]]

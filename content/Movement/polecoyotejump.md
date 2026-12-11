@@ -1,5 +1,5 @@
 ---
-title: Pole Coyote Jump
+title: 杆上土狼跳
 tags:
   - intended
   - pole
@@ -7,27 +7,27 @@ tags:
   - variant
   - vanilla
 socialImage: embedHeaders/polecoyotejump_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 ![[polecoyotejump_header.gif]]
-## Description
-It is possible to perform the equivalent of a [[coyotejump]] from the tip of a vertical pole by holding to lean slugcat towards one side until its legs slip from the pole, then jumping within 5 frames.
+## 描述
+在垂直杆子的顶端也能做出相当于[[coyotejump|土狼跳]]的动作：一直按住一侧方向让蛞蝓猫倾斜，直到它的双腿从杆上滑落，然后在 5 帧内起跳。
 
-## Notes
-
-
-## Performed from
+## 备注
 
 
-## Allows for
+## 前置动作
 
 
-## Chains to
+## 可实现
+
+
+## 可接续至
 
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[polecoyotejump_0.gif]]
 ![[polecoyotejump_1.gif]]
 ![[polecoyotejump_2.gif]]

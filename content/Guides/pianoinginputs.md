@@ -1,6 +1,6 @@
 ---
-title: Pianoing Inputs
+title: 轮指输入
 tags:
 socialImage: 
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---

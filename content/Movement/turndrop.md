@@ -1,5 +1,5 @@
 ---
-title: Turn-Drop
+title: 急转落下
 tags:
   - unintended
   - ledge
@@ -8,27 +8,27 @@ tags:
   - initiator
   - vanilla
 socialImage: embedHeaders/turndrop_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 ![[turndrop_header.gif]]
-## Description
-It is possible to [[turnstore]] by initiating a [[dashturn]] as slugcat reaches a ledge, dropping off it due to the skid momentum.
+## 描述
+在蛞蝓猫到达平台边缘时起手[[dashturn|冲刺转身]]，就能借着打滑的动量从边缘掉下去，从而实现[[turnstore|急转存储]]。
 
-## Notes
-This move widens the window to [[ledgedrop]] or [[ledgedroproll]].
+## 备注
+该动作会扩大[[ledgedrop|边缘落]]或[[ledgedroproll|边缘落滚]]的窗口。
 
-## Performed from
-[[turn]], [[dashturn]], [[turnstore]]
+## 前置动作
+[[turn|急转]]、[[dashturn|冲刺转身]]、[[turnstore|急转存储]]
 
-## Allows for
-[[ledgedrop]], [[turnstore]]
+## 可实现
+[[ledgedrop|边缘落]]、[[turnstore|急转存储]]
 
-## Chains to
-[[turnflip]], [[turnjump]], [[dashturn]]
+## 可接续至
+[[turnflip|急转空翻]]、[[turnjump|急转跳]]、[[dashturn|冲刺转身]]
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[turndrop_0.gif]]
 ![[turndrop_1.gif]]
 ![[turndrop_2.gif]]

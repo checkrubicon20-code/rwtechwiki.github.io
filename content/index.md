@@ -1,23 +1,23 @@
 ---
-title: Welcome!
+title: 欢迎！
 socialImage: embedHeaders/home_header.gif
-socialDescription: One of the wikis in Rain World 3
+socialDescription: 《雨世界》维基之一
 ---
-This is a comprehensive collection and explanation of Rain World tech, including movement and eventually exploits, strategies and guides! (huge work in progress)
+这里是《雨世界》各种技术（tech）的综合整理与讲解，目前涵盖身法，之后还会加入漏洞利用、策略与攻略！（大量内容仍在施工中）
 
-# [Get started](slide.md)
+# [开始入门](slide.md)
 
 
-## Wiki Structure
-This wiki uses TPS (ticks per second) to describe how inputs should be performed for most tech. 
-Rain World has a graphical frame rate and a physics tickrate; the physics tickrate is much more predictable, usually set to 40TPS though this number changes in certain circumstances (like being near an echo) while without capping, the graphical framerate can vary by hundred of frames per second. FPS will be explicitly mentioned in the wiki where it is relevant. 
-Note: the tickrate is taken from `RainWorldGame.framesPerSecond` and while the variable is called "framesPerSecond", "ticks per second" or ticks is used to delineate from the graphical framerate.
+## 维基结构
+本维基用 TPS（每秒刻数）来描述大多数身法所需的输入操作。
+《雨世界》同时存在图形帧率与物理刻率；物理刻率要稳定得多，通常固定为 40 TPS，但在某些情况下会发生变化（例如靠近回响时）；而未作限制的图形帧率则可能每秒浮动几百帧。文中凡涉及之处都会明确写出 FPS。
+注意：刻率取自 `RainWorldGame.framesPerSecond`；虽然该变量名为 "framesPerSecond"，但为避免与图形帧率混淆，本维基统一使用"每秒刻数"或"刻"。
 
-Input explanations are in the format of
+输入说明的格式为
 ```
-[Inputs]~[amount of ticks held]
+[输入]~[按住刻数]
 ```
-with the inputs being
+其中输入的含义是
 ```
 F(forwards aka direction scug is facing)
 B(backwards aka opposite of direction sucg is facing)
@@ -30,9 +30,10 @@ T(throw)
 G(grab)
 M(map)
 ```
-e.g.
+例如
 ```
 FDJ~2
 F~10
 ```
-would be the slide inputs with 2 ticks of down forwards jump followed by 10 ticks of forwards.
+表示滑行输入：向下 + 前进 + 跳跃按住 2 刻，随后前进按住 10 刻。
+

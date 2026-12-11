@@ -1,5 +1,5 @@
 ---
-title: Extended Coyote-Jump / Ecoyote
+title: 超级土狼跳（Ecoyote）
 tags:
   - intended
   - ledge
@@ -7,27 +7,27 @@ tags:
   - variant
   - vanilla
 socialImage: embedHeaders/extendedcoyotejump_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 ![[extendedcoyotejump_header.gif]]
-## Description
-It is possible to perform this move in place of a [[coyotejump]] by crouching just before you leave a ledge, then returning to standing state as you jump, within 5 frames of leaving the ground.
+## 描述
+在离开平台边缘前的一瞬先蹲伏，接着在起跳时、也就是离地后 5 帧内回到站立状态，就能用该动作代替[[coyotejump|土狼跳]]。
 
-## Notes
-The timing for entering the crouching state is similar to that of the [[ledgedrop]]. In fact this move might just be a ledge-drop coyote jump.
+## 备注
+进入蹲伏状态的时机与[[ledgedrop|边缘落]]相近。事实上，这个动作也许正是一种“边缘落土狼跳”。
 
-## Performed from
-[[run]]
+## 前置动作
+[[run|奔跑]]
 
-## Allows for
+## 可实现
 
 
-## Chains to
+## 可接续至
 
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[extendedcoyotejump_0.gif]]
 ![[extendedcoyotejump_1.gif]]
 ![[extendedcoyotejump_2.gif]]

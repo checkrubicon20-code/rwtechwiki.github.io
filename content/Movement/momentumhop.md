@@ -1,31 +1,31 @@
 ---
-title: Momentumhop
+title: 动量小跳
 tags:
   - move
   - intended
   - vanilla
 socialImage:
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 ![[{{title}}_header.gif]]
-## Description
-By buffering jumps and minimizing amount of time spent in contact with the ground it's possible to conserve momentum by jumping. Since air resistance is significantly lower than the friction of ground.
+## 描述
+通过缓冲跳跃输入、并尽量缩短与地面接触的时间，就能靠跳跃保住动量——因为空气阻力远小于地面的摩擦力。
 
-## Notes
-
-
-## Performed from
-[[turnjump]], [[throwboost]], [[extendedslidejump]], [[extendedslideinstantjump]], [[extendedslideinstanthop]], [[chargehop]], [[chargehopcoyote]], [[tunnelexitboost]],
-
-## Allows for
+## 备注
 
 
-## Chains to
+## 前置动作
+[[turnjump|急转跳]]、[[throwboost|投掷加速]]、[[extendedslidejump|滑铲跳]]、[[extendedslideinstantjump|滑铲瞬间跳]]、[[extendedslideinstanthop|滑铲瞬间小跳]]、[[chargehop|蓄力前扑]]、[[chargehopcoyote|蓄力前扑土狼跳]]、[[tunnelexitboost|隧道出口加速]]、
+
+## 可实现
+
+
+## 可接续至
 
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[{{title}}_0.gif]]
 ![[{{title}}_1.gif]]
 ![[{{title}}_2.gif]]

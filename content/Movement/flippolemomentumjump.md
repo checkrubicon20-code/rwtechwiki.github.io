@@ -1,5 +1,5 @@
 ---
-title: Flip Pole-Momentum Jump / flipPMjump
+title: 翻转杆上动量跳（flipPMjump）
 tags:
   - unintended
   - pole
@@ -7,29 +7,29 @@ tags:
   - variant
   - vanilla
 socialImage: embedHeaders/flippolemomentumjump_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 ![[flippolemomentumjump_header.gif]]
-## Description
-It is possible to perform a [[polemomentumjump]] by grabbing a pole while upside down from a [[flip]], and reaching the tip (usually with a [[poleboost]]) while still upside down. Slugcat will float above the tip of the pole, with its body reorienting back upright, allowing for an [[airjump]] with 1-2 tiles of extra height.
+## 描述
+在[[flip|空翻]]状态下倒着抓住杆子，并在仍然倒挂时到达杆顶（通常借助[[poleboost|杆加速]]），就能做出[[polemomentumjump|杆上动量跳]]。蛞蝓猫会浮在杆顶之上，身体重新转正，从而额外获得 1 至 2 格的[[airjump|空中跳跃]]高度。
 
-## Notes
-Because slugcats feet are above the tip of the pole, left/right do not need to be held to avoid snapping to the tip of the pole.
+## 备注
+由于蛞蝓猫的双脚在杆顶之上，不需要按住左/右来避免被吸附到杆顶。
 
-Slugcats feet are higher up before it lets go of the pole, so this move allows for upwards of 2 tiles of extra jump height for poles which are close enough to a possible flip move.
+因为松手时脚部的位置更高，对于离可用空翻动作足够近的杆子，该动作最多能多获得 2 格的跳跃高度。
 
-## Performed from
-[[flip]]
+## 前置动作
+[[flip|空翻]]
 
-## Allows for
+## 可实现
 
 
-## Chains to
+## 可接续至
 
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[flippolemomentumjump_0.gif]]
 ![[flippolemomentumjump_1.gif]]
 ![[flippolemomentumjump_2.gif]]

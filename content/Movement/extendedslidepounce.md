@@ -1,5 +1,5 @@
 ---
-title: Extended-Slide Pounce / ESpounce
+title: 滑铲飞扑（ESpounce）
 tags:
   - fundamentals
   - intended
@@ -8,7 +8,7 @@ tags:
   - variant
   - vanilla
 socialImage: embedHeaders/extendedslidepounce_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
  <div class="hidden-alts">
 espounce
@@ -16,24 +16,24 @@ eslidepounce
 </div>
 
 ![[extendedslidepounce_header.gif]]
-## Description
-A variant of a [[pounce]], produced by pressing jump during ticks 27 through 31 (after the throw input) of an [[extendedslide]]. It is always possible to [[pounceroll]] from this move.
+## 描述
+[[pounce|飞扑]]的一个变体：在[[extendedslide|超级滑行]]（投掷输入之后）的第 27 至 31 刻按下跳跃键即可做出。从该动作总是可以[[pounceroll|接出翻滚]]。
 
-## Notes
-
-
-## Performed from
-[[extendedslide]]
-
-## Allows for
+## 备注
 
 
-## Chains to
-[[pounceroll]]
+## 前置动作
+[[extendedslide|超级滑行]]
+
+## 可实现
+
+
+## 可接续至
+[[pounceroll|扑接翻滚]]
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[extendedslidepounce_0.gif]]
 ![[extendedslidepounce_1.gif]]
 ![[extendedslidepounce_2.gif]]

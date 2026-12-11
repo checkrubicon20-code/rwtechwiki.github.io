@@ -1,5 +1,5 @@
 ---
-title: Crawl-Turn Cancel / CTC
+title: 爬行转身取消（CTC）
 tags:
   - fundamentals
   - unintended
@@ -8,39 +8,39 @@ tags:
   - move
   - vanilla
 socialImage: embedHeaders/crawlturncancel_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
  <div class="hidden-alts">
 ctc
 </div>
 
 ![[crawlturncancel_header.gif]]
-## Description
-There is a window to begin a crawl-turn-cancel by pressing up during ticks 2-5 of a [[crawlturn]]. Slugcat pops into the air and ends up in the standing state. Slugcat reaches slightly higher above the ground if the cancel is on the 2nd or 5th tick of the crawl-turn.
+## 描述
+在[[crawlturn|爬行转身]]的第 2 至 5 刻按上方向键，即可进入爬行转身取消的窗口。蛞蝓猫会弹起到空中，最终进入站立状态。若取消发生在爬转的第 2 刻或第 5 刻，蛞蝓猫离地的高度会略高一些。
 
-The second-tick variant of this move is automatically performed by doing a crawl-turn at a specific timing after a [[ledgepullup]]. This leads to a series of "ledge alternates" of crawl-turn moves, which act the same but have slightly simplified inputs.
+该动作的第 2 刻变式，可以在[[ledgepullup|边缘上拉]]之后按特定时机做爬行转身时自动触发。由此衍生出一系列爬转动作的“边缘变式”：效果相同，但输入略微简化。
 
-## Notes
-If this move is performed such that the crawl-turn flops over an edge, and the crawl-turn direction is held, slugcat will accelerate down exponentially until reaching a floor, in a [[crawlturnfastfall]].
+## 备注
+如果在执行该动作时爬转正好翻出边缘，并且一直按住爬转方向，蛞蝓猫会一路指数级加速下坠，直到落到地面，即[[crawlturnfastfall|爬转快速下落]]。
 
-For the tick-2 cancel, if down, jump and the direction slugcat is turning away from are pressed around 5 ticks after the crawl turn cancel begins, slugcat will shoot up ~6 tiles into the air due to an animation glitch. This move is called a [[crawlturnvault]].
+对于第 2 刻取消：在取消开始约 5 刻后，按下向下键、跳跃键，以及蛞蝓猫转身背离的那个方向，蛞蝓猫就会因动画 bug 向上窜出约 6 格。该动作称为[[crawlturnvault|爬转翻越]]。
 
-If the crawl-turn direction input is released after exactly 5 frames, this move can reach more than jump height without a jump input. However, due to the canJump value ending before this max height is reached, the highest crawl-turn jump is still only 1 additional tile without [[turnstore|turnstorage]].
+如果在正好 5 刻之后松开爬转方向输入，该动作即使没有跳跃输入也能超过跳跃高度。不过由于 canJump 会在达到这一最大高度前耗尽，即使借助[[turnstore|急转存储]]，最高的爬转跳也只能额外多出 1 格。
 
-## Performed from
-[[crawlturn]], [[ledgepullup]]
+## 前置动作
+[[crawlturn|爬行转身]]、[[ledgepullup|边缘上拉]]
 
-## Allows for
-[[crawlturnfastfall]]
+## 可实现
+[[crawlturnfastfall|爬转快速下落]]
 
-## Chains to
-[[crawlturnjump]], [[crawlturnvault]], [[crawlturncancelfly]]
+## 可接续至
+[[crawlturnjump|爬转跳]]、[[crawlturnvault|爬转翻越]]、[[crawlturncancelfly|爬转取消飞行]]
 
 ___
-# Gifs
-## Ledge Alternate
+# 动图
+## 边缘变式
 ![[crawlturncancel_ledge.gif]]
-## Bulk
+## 合集
 ![[crawlturncancel_0.gif]]
 ![[crawlturncancel_1.gif]]
 ![[crawlturncancel_2.gif]]

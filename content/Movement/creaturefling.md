@@ -1,5 +1,5 @@
 ---
-title: Creature-Fling / CF
+title: 生物甩飞（CF）
 tags:
   - fundamentals
   - unintended
@@ -7,20 +7,20 @@ tags:
   - creature
   - vanilla
 socialImage:
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
-## Description
+## 描述
 
 
-## Notes
+## 备注
 
 
-## Variants
+## 变体
 
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[creaturefling_0.gif]]
 ![[creaturefling_1.gif]]
 ![[creaturefling_2.gif]]

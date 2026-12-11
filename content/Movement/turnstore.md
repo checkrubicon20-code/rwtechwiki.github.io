@@ -1,37 +1,37 @@
 ---
-title: Turn-Store / TS
+title: 急转存储（TS）
 tags:
   - unintended
   - storage
   - move
   - vanilla
 socialImage:
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 <div class="hidden-alts">
 ts
 </div>
 
-## Description
-The slugcat's [[turn]] counter is only updated when the slugcat is in contact the ground and not crouched. This introduces a plethora of ways in which it is possible to delay a [[turnflip]], [[turnjump]] or [[dashturn]] until significantly later.
+## 描述
+蛞蝓猫的[[turn|急转]]计数器只在它接触地面且未蹲伏时才会更新。因此有大量方法可以把[[turnflip|急转空翻]]、[[turnjump|急转跳]]或[[dashturn|冲刺转身]]延后到明显更晚的时候再做。
 
-## Notes
-The more common ways to store a turn are grabbing a pole right after or during a turn, crouching or sliding during a turn, doing a [[turndrop]] or otherwise not being in contact with the ground while standing.
+## 备注
+储存急转比较常见的做法是：在转身当中或刚转身后抓住杆子、在转身中蹲伏或滑行、做一次[[turndrop|急转落下]]，或者在站立状态下不接触地面。
 
-Storing a turn does not lower the counter so if you store it at a given value that is what will be used, meaning that storing a turn from a [[turnjump]] will never allow you to [[turnflip]].
+储存急转不会降低计数器数值，所以在某个数值上储存下来，之后用的就是那个数值——这意味着从[[turnjump|急转跳]]储存下来的急转，永远无法用来做出[[turnflip|急转空翻]]。
 
-It is possible to get a similar effect by using [[runstore|runstorage]] and turning around as you get up to immediately convert it to a turn, this can only be done while grounded.
+也可以借助[[runstore|奔跑存储]]获得类似效果：在起身的同时转身，就能立刻把它转换成急转；但这只能在着地时完成。
 
-## Performed from
-[[turn]], [[crouch]], [[slide]], [[turndrop]], [[dashturn]]
+## 前置动作
+[[turn|急转]]、[[crouch|蹲伏]]、[[slide|滑行]]、[[turndrop|急转落下]]、[[dashturn|冲刺转身]]
 
 
-## Chains to
-[[dashturn]], [[turnflip]], [[turnjump]], [[turndrop]],
+## 可接续至
+[[dashturn|冲刺转身]]、[[turnflip|急转空翻]]、[[turnjump|急转跳]]、[[turndrop|急转落下]]、
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[turnstore_0.gif]]
 ![[turnstore_1.gif]]
 ![[turnstore_2.gif]]

@@ -1,5 +1,5 @@
 ---
-title: Crouch-Tumble
+title: 蹲伏跌滚
 tags:
   - unintended
   - roll
@@ -7,29 +7,29 @@ tags:
   - initiator
   - vanilla
 socialImage: embedHeaders/crouchtumble_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 ![[crouchtumble_header.gif]]
-## Description
-By performing failed inputs of a [[slide]], staggered either with down long enough before jump, or a quick second jump input after the first, slugcat will topple over forward. With another one or two well-timed jump inputs, slugcat begins a [[crawlturnroll]] by tumbling over forward.
+## 描述
+把[[slide|滑行]]的输入刻意做错——要么在按跳跃之前先长按向下键错开时机，要么在第一次跳跃后再快速补一次跳跃——蛞蝓猫就会向前翻倒。再补上一到两次时机恰当的跳跃输入，蛞蝓猫就会向前滚翻，起手[[crawlturnroll|爬转翻滚]]。
 
-## Notes
-The key to perform this move consistently is to try to finish the last jump input with slugcat angled down and slightly left.
+## 备注
+想稳定做出该动作，关键在于让最后一次跳跃输入结束时，蛞蝓猫的朝向略朝下并稍稍偏左。
 
-## Performed from
-[[crouch]]
+## 前置动作
+[[crouch|蹲伏]]
 
-## Allows for
+## 可实现
 
 
-## Chains to
-[[crawlturnroll]]
+## 可接续至
+[[crawlturnroll|爬转翻滚]]
 
 ___
-# Gifs
-## 3 Jump Alternate
+# 动图
+## 3 次跳跃变式
 ![[crouchtumble_3J.gif]]
-## Bulk
+## 合集
 ![[crouchtumble_0.gif]]
 ![[crouchtumble_1.gif]]
 ![[crouchtumble_2.gif]]

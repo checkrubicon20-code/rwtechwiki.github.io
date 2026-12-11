@@ -1,5 +1,5 @@
 ---
-title: Crawl-Turn Roll / CTR
+title: 爬转翻滚（CTR）
 tags:
   - unintended
   - ledge
@@ -9,33 +9,33 @@ tags:
   - initiator
   - vanilla
 socialImage: embedHeaders/crawlturnroll_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 <div class="hidden-alts">
 ctr
 </div>
 
 ![[crawlturnroll_header.gif]]
-## Description
-It is possible to begin a roll by holding down during the middle of a buffered [[crawlturn]]. It is possible to buffer the crawl-turn by holding backwards within the first 5 ticks of beginning the crouch state.
+## 描述
+在缓冲好的[[crawlturn|爬行转身]]翻到半途时按住向下键，就可以起手一次翻滚。要缓冲爬转，可在进入蹲伏状态后的前 5 刻内按住后退方向。
 
-## Notes
-It is reasonable to enter the crouch state either by performing a first crawl-turn (in order to buffer a second one back), or by pressing down from the standing state.
+## 备注
+进入蹲伏状态的方式两者皆可：先做一次爬转（以便反向缓冲出第二次爬转），或在站立状态下按向下键。
 
-## Performed from
-[[crawlturn]], [[crouchtumble]], [[jumptumble]], [[throwtumble]], [[crawlturncanceltumble]]
+## 前置动作
+[[crawlturn|爬行转身]]、[[crouchtumble|蹲伏跌滚]]、[[jumptumble|跳跃跌滚]]、[[throwtumble|投掷跌滚]]、[[crawlturncanceltumble|爬转取消跌滚]]
 
-## Allows for
+## 可实现
 
 
-## Chains to
-[[roll]]
+## 可接续至
+[[roll|翻滚]]
 
 ___
-# Gifs
-## Ledge Alternate
+# 动图
+## 边缘变式
 ![[crawlturnroll_ledge.gif]]
-## Bulk
+## 合集
 ![[crawlturnroll_0.gif]]
 ![[crawlturnroll_1.gif]]
 ![[crawlturnroll_2.gif]]

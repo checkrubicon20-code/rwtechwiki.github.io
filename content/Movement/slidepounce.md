@@ -1,5 +1,5 @@
 ---
-title: Slide-Pounce
+title: 滑扑
 tags:
   - fundamentals
   - intended
@@ -8,27 +8,27 @@ tags:
   - variant
   - vanilla
 socialImage: embedHeaders/slidepounce_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 ![[slidepounce_header.gif]]
-## Description
-A variant of a [[pounce]], produced by pressing jump during ticks 14 through 16 of a [[slide]]. This move is one of the lowest pounces, but gives slugcat a high horizontal speed. It is always possible to [[pounceroll]] from this move.
+## 描述
+[[pounce|飞扑]]的一个变体：在[[slide|滑行]]的第 14 至 16 刻按下跳跃键即可做出。这是高度最低的飞扑之一，但会给蛞蝓猫很高的水平速度。从该动作总能[[pounceroll|接出翻滚]]。
 
-## Notes
+## 备注
 
 
-## Performed from
-[[slide]]
+## 前置动作
+[[slide|滑行]]
 
-## Allows for
-[[slidethrow]]
+## 可实现
+[[slidethrow|滑行投掷]]
 
-## Chains to
-[[pounceroll]]
+## 可接续至
+[[pounceroll|扑接翻滚]]
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[slidepounce_0.gif]]
 ![[slidepounce_1.gif]]
 ![[slidepounce_2.gif]]

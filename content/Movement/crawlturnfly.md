@@ -1,5 +1,5 @@
 ---
-title: Crawl-Turn Fly / CTF
+title: 爬转飞行（CTF）
 tags:
   - unintended
   - crawlturn
@@ -7,7 +7,7 @@ tags:
   - move
   - vanilla
 socialImage: embedHeaders/crawlturnfly_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 <div class="hidden-alts">
 ctf
@@ -16,14 +16,14 @@ wigglefly
 </div>
 
 ![[crawlturnfly_header.gif]]
-## Description
-It is possible to fly upwards from a [[crawlturn]] by repeatedly inputting left and right for 3 ticks at a time, after some setup timings.
+## 描述
+经过特定的起手时机后，持续以 3 刻为一组交替输入左、右方向，就能从[[crawlturn|爬行转身]]向上飞行。
 
-## Notes
-If slugcat collides against geometry mid crawl-turn fly, the state will break and need to be reset with a new crawl-turn on the ground. The starting speed of this tech can be increased using [[jumpstore|jumpstorage]].
+## 备注
+如果爬转飞行途中蛞蝓猫撞上地形，该状态就会中断，必须在地面上重新做一次爬行转身来重置。该身法的起始速度可以利用[[jumpstore|储跳]]提高。
 
-## Inputs
-starting from a crouched position inputs:
+## 输入
+从蹲伏姿势开始，输入为：
 ```
 B~7
 F~4
@@ -34,7 +34,7 @@ B~3
 >repeat
 ```
 
-Starting from a standing position the fastest start speed ctf variation inputs:
+从站立姿势开始、起手速度最快的 CTF 变式，输入为：
 ```
 FDJ~1
 J~10   
@@ -49,20 +49,20 @@ B~3
 F~3
 >repeat
 ```
-## Performed from
-[[crawlturn]]
+## 前置动作
+[[crawlturn|爬行转身]]
 
-## Allows for
-[[jumpstoredboost]]
+## 可实现
+[[jumpstoredboost|储跳加速]]
 
-## Variants
-[[crawlturncancelfly]]
+## 变体
+[[crawlturncancelfly|爬转取消飞行]]
 
 ___
-# Gifs
-## Fast Start
+# 动图
+## 快速起手
 ![[crawlturnfly_faststart.gif]]
-## Bulk
+## 合集
 ![[crawlturnfly_0.gif]]
 ![[crawlturnfly_1.gif]]
 ![[crawlturnfly_2.gif]]

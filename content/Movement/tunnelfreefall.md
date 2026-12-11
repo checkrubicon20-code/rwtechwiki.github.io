@@ -1,34 +1,34 @@
 ---
-title: Tunnel-Freefall
+title: 隧道自由落体
 tags:
   - intended
   - tunnel
   - move
   - vanilla
 socialImage: embedHeaders/tunnelfreefall_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 ![[tunnelfreefall_header.gif]]
-## Description
-By pressing jump when holding downwards in a vertical tunnel, slugcat will begin to fall at normal speed down the shaft. This continues until a different direction is held or slugcat reaches a floor.
+## 描述
+在垂直隧道中按住向下键时按下跳跃键，蛞蝓猫就会以正常速度沿竖井下落。这一状态会持续到按住其他方向，或蛞蝓猫落到底部为止。
 
-## Notes
-When facing upwards, hitting the ground in a tunnel-freefall causes slugcat to bounce
+## 备注
+面朝上时，在隧道自由落体中砸到地面会让蛞蝓猫弹起。
 
-## Performed from
-
-
-## Allows for
+## 前置动作
 
 
-## Chains to
+## 可实现
+
+
+## 可接续至
 
 
 ___
-# Gifs
-## Facing up alternate
+# 动图
+## 面朝上变式
 ![[tunnelfreefall_up_0.gif]]
-## Bulk
+## 合集
 ![[tunnelfreefall_0.gif]]
 ![[tunnelfreefall_1.gif]]
 ![[tunnelfreefall_2.gif]]

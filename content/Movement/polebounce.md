@@ -1,32 +1,32 @@
 ---
-title: Pole-Bounce
+title: 杆上弹跳
 tags:
   - intended
   - pole
   - move
   - vanilla
 socialImage: embedHeaders/polebounce_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 ![[polebounce_header.gif]]
-## Description
-When slugcat is travelling travelling horizontally while upright and midair, it is possible to skip off a horizontal pole with a very precise jump input as slugcats feet drop to the level of the pole.
+## 描述
+当蛞蝓猫保持直立、在空中水平移动时，只要在蛞蝓猫的双脚落到杆子高度的那一刻做出非常精准的跳跃输入，就能踩着一根水平杆子反弹出去。
 
-## Notes
-The window to perform this move is fewer frames the faster slugcat is falling, as the move is based on the position of slugcat's bottom chunk relative to the pole.
+## 备注
+蛞蝓猫下落得越快，该动作的窗口帧数就越少——因为它是依据蛞蝓猫身体下方判定块相对杆子的位置来判定的。
 
-## Performed from
-
-
-## Allows for
+## 前置动作
 
 
-## Chains to
+## 可实现
+
+
+## 可接续至
 
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[polebounce_0.gif]]
 ![[polebounce_1.gif]]
 ![[polebounce_2.gif]]

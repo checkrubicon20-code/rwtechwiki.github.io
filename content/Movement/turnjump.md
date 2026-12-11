@@ -1,5 +1,5 @@
 ---
-title: Turn-Jump
+title: 急转跳
 tags:
   - fundamentals
   - intended
@@ -7,7 +7,7 @@ tags:
   - variant
   - vanilla
 socialImage: embedHeaders/turnjump_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 <div class="hidden-alts">
 turnmomentum
@@ -16,24 +16,24 @@ turnmomentumhop
 </div>
 
 ![[turnjump_header.gif]]
-## Description
-By pressing jump while the [[turn]] counter is between 9 and 19, slugcat will hop, preserving the momentum from the dash-turn.
+## 描述
+在[[turn|急转]]计数器处于 9 至 19 之间时按下跳跃键，蛞蝓猫就会小跳，同时保留冲刺转身带来的动量。
 
-## Notes
-This move can be chained by [[momentumhop|momentumhopping]] to continue to gain momentum until the turn counter reaches 20 at which point it will reset to 0 on the next tick it's updated and the speed gained from it is lost.
+## 备注
+该动作可以靠[[momentumhop|动量小跳]]不断接续，从而持续积累动量，直到急转计数器达到 20——此时它会在下一次更新时重置为 0，之前积累的速度也随之消失。
 
-## Performed from
-[[turn]], [[dashturn]], [[turnstore]]
+## 前置动作
+[[turn|急转]]、[[dashturn|冲刺转身]]、[[turnstore|急转存储]]
 
-## Allows for
-[[turnstore]]
+## 可实现
+[[turnstore|急转存储]]
 
-## Chains to
-[[momentumhop]]
+## 可接续至
+[[momentumhop|动量小跳]]
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[turnjump_0.gif]]
 ![[turnjump_1.gif]]
 ![[turnjump_2.gif]]

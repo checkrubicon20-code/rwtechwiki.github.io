@@ -1,5 +1,5 @@
 ---
-title: Slide Instant-Spin / SIspin
+title: 滑行瞬间翻转（SIspin）
 tags:
   - unintended
   - slide
@@ -7,7 +7,7 @@ tags:
   - variant
   - vanilla
 socialImage: embedHeaders/slideinstantspin_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 <div class="hidden-alts">
 ispin
@@ -17,24 +17,24 @@ instantwhiplash
 </div>
 
 ![[slideinstantspin_header.gif]]
-## Description
-This [[flip]] variant is produced by pressing backwards and jump on tick 3 of a [[slide]].
+## 描述
+[[flip|空翻]]的一个变体：在[[slide|滑行]]的第 3 刻按下后退方向键与跳跃键即可做出。
 
-## Notes
-Due to the slide not fully starting, [[jumpstore]] does not interfere with this move. Sispin is one of the moves that apply [[rollcounter]]. Due to the jump variable being set to 0 upon doing this tech it is impossible to jump store it.
+## 备注
+由于滑行尚未完全展开，[[jumpstore|储跳]]不会干扰该动作。SIspin 是会应用[[rollcounter|翻滚计数器]]的动作之一。由于执行该身法时跳跃变量会被设为 0，因此无法对它做储跳。
 
-## Performed fro
-[[slide]]
+## 前置动作
+[[slide|滑行]]
 
-## Allows for
-[[downthrow]]
+## 可实现
+[[downthrow|下插矛]]
 
-## Chains to
-[[stand]], [[fliproll]]
+## 可接续至
+[[stand|站立]]、[[fliproll|空翻接滚]]
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[slideinstantspin_0.gif]]
 ![[slideinstantspin_1.gif]]
 ![[slideinstantspin_2.gif]]

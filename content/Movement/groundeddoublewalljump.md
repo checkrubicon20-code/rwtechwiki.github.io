@@ -1,5 +1,5 @@
 ---
-title: Grounded Double-Walljump / GDwalljump
+title: 地面起手双蹬墙跳（GDwalljump）
 tags:
   - fundamentals
   - unintended
@@ -8,27 +8,27 @@ tags:
   - variant
   - vanilla
 socialImage: embedHeaders/groundeddoublewalljump_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 ![[groundeddoublewalljump_header.gif]]
-## Description
-By holding towards a wall when standing on a floor, it is possible to jump away from the wall while retaining the ability to wall-jump for 15 frames. This allows for considerably higher jumps than usual.
+## 描述
+站在地面上时按住朝墙的方向，就能朝背离墙面的方向起跳，同时在 15 帧内保留再次蹬墙跳的能力。这样能跳出比平常高得多的高度。
 
-## Notes
-
-
-## Performed from
-[[run]]
-
-## Allows for
+## 备注
 
 
-## Chains to
+## 前置动作
+[[run|奔跑]]
+
+## 可实现
+
+
+## 可接续至
 
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[groundeddoublewalljump_0.gif]]
 ![[groundeddoublewalljump_1.gif]]
 ![[groundeddoublewalljump_2.gif]]

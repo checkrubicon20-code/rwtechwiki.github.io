@@ -1,7 +1,7 @@
 ---
-title: Orb Skip
+title: 轨道跳过
 tags:
   - speedrun
 socialImage: 
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---

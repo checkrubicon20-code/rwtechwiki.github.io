@@ -1,5 +1,5 @@
 ---
-title: Drop-Roll
+title: 落滚
 tags:
   - fundamentals
   - intended
@@ -8,27 +8,27 @@ tags:
   - initiator
   - vanilla
 socialImage: embedHeaders/droproll_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 ![[droproll_header.gif]]
-## Description
-It is possible to [[roll]] from falling a height of at least 4 tiles by holding down and left/right for enough frames before landing.
+## 描述
+从至少 4 格高处下落时，只要在落地前足够多的刻数里按住向下键与左/右方向，落地时就能[[roll|翻滚]]。
 
-## Notes
-
-
-## Performed from
+## 备注
 
 
-## Allows for
+## 前置动作
 
 
-## Chains to
-[[roll]]
+## 可实现
+
+
+## 可接续至
+[[roll|翻滚]]
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[droproll_0.gif]]
 ![[droproll_1.gif]]
 ![[droproll_2.gif]]

@@ -1,22 +1,22 @@
 ---
-title: Slugcat Stats
+title: 蛞蝓猫属性
 tags:
   - list
 socialImage: 
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
-|                         | Survivor | Monk | Hunter |
+| 属性                     | 生还者   | 僧侣 | 猎手   |
 | ----------------------- | -------- | ---- | ------ |
-| Food to hibernate       | 4        | 3    | 6      |
-| Max food                | 7        | 5    | 9      |
-| Run Speed factor        | 1        | 1    | 1.2    |
-| Throwing skill          | 1        | 0    | 2      |
-| Weight factor           | 1        | 0.95 | 1.12   |
-| Visibility bonus        | 0        | -0.1 | 0.1    |
-| Stealth while crawling  | 0.5      | 0.6  | 0.3    |
-| Loudness factor         | 1        | 0.75 | 1.35   |
-| Pole climb speed factor | 1        | 1    | 1.25   |
-| Pipe climb speed factor | 1        | 1    | 1.2    |
-| Lungs factor            | 1        | 1.2  | 1      |
+| 休眠所需食物            | 4        | 3    | 6      |
+| 食物上限                | 7        | 5    | 9      |
+| 奔跑速度系数            | 1        | 1    | 1.2    |
+| 投掷技巧                | 1        | 0    | 2      |
+| 重量系数                | 1        | 0.95 | 1.12   |
+| 可见度加成              | 0        | -0.1 | 0.1    |
+| 爬行时的潜行            | 0.5      | 0.6  | 0.3    |
+| 音量系数                | 1        | 0.75 | 1.35   |
+| 杆上攀爬速度系数        | 1        | 1    | 1.25   |
+| 管道攀爬速度系数        | 1        | 1    | 1.2    |
+| 肺活量系数              | 1        | 1.2  | 1      |
 
-- Note that `Lungs factor` relates to how fast slugcat runs out of breath, not the other way around.
+- 注意：`Lungs factor`（肺活量系数）指的是蛞蝓猫消耗氧气的快慢，而不是反过来。

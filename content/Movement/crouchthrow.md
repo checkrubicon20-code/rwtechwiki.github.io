@@ -1,5 +1,5 @@
 ---
-title: Crouch-Throw
+title: 蹲伏投掷
 tags:
   - fundamentals
   - intended
@@ -8,27 +8,27 @@ tags:
   - variant
   - vanilla
 socialImage: embedHeaders/crouchthrow_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 ![[crouchthrow_header.gif]]
-## Description
-By throwing a [[heavyitem]] as slugcat is towards the end of a [[crouch]], it will have a downward trajectory.
+## 描述
+在[[crouch|蹲伏]]接近结束时投掷[[heavyitem|重物]]，投出的物品就会带有向下的飞行轨迹。
 
-## Notes
-The downwards trajectory allows for a thrown spear to bypass the shielded head of a lizard and [[mouthspear]], as long as its mouth is open and angled towards the spear.
+## 备注
+这条向下的轨迹能让投出的矛绕过蜥蜴护住头部的姿态，直接[[mouthspear|插进它张开的嘴里]]——前提是蜥蜴的嘴张开，并且朝向与矛的去向大致相对。
 
-## Performed from
-[[crouch]]
+## 前置动作
+[[crouch|蹲伏]]
 
-## Allows for
-[[mouthspear]]
+## 可实现
+[[mouthspear|嘴含矛]]
 
-## Chains to
+## 可接续至
 
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[crouchthrow_0.gif]]
 ![[crouchthrow_1.gif]]
 ![[crouchthrow_2.gif]]

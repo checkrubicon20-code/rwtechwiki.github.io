@@ -1,5 +1,5 @@
 ---
-title: Jump Pole-Momentum Jump / jumpPMjump
+title: 跳跃杆上动量跳（jumpPMjump）
 tags:
   - unintended
   - pole
@@ -7,27 +7,27 @@ tags:
   - variant
   - vanilla
 socialImage: embedHeaders/jumppolemomentumjump_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 ![[jumppolemomentumjump_header.gif]]
-## Description
-It is possible to perform a [[polemomentumjump]] by [[jump|jumping]] as slugcat reaches a 2-tall pole or [[downthrow|downthrown]] spear, then holding up a couple of frames later. Slugcat will float above the tip of the pole, allowing for an [[airjump]] with roughly a tile of extra height.
+## 描述
+在蛞蝓猫接近一根 2 格高的杆子或[[downthrow|下插]]出去的矛时[[jump|跳跃]]，随后过几帧再按住上方向键，就能做出[[polemomentumjump|杆上动量跳]]。蛞蝓猫会浮在杆顶之上，从而让[[airjump|空中跳跃]]多出约 1 格高度。
 
-## Notes
-It is unclear what causes slugcat's feet to not snap to the pole, as this is a significant problem for a lot of [[slidepolemomentumjump]] timings too.
+## 备注
+目前尚不清楚是什么让蛞蝓猫的双脚没有吸附到杆上——同样的吸附问题在很多[[slidepolemomentumjump|滑行杆上动量跳]]的时机里也造成了很大困扰。
 
-## Performed from
-
-
-## Allows for
+## 前置动作
 
 
-## Chains to
+## 可实现
+
+
+## 可接续至
 
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[jumppolemomentumjump_0.gif]]
 ![[jumppolemomentumjump_1.gif]]
 ![[jumppolemomentumjump_2.gif]]

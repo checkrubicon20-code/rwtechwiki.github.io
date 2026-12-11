@@ -1,5 +1,5 @@
 ---
-title: Charge-Hop
+title: 蓄力前扑
 tags:
   - fundamentals
   - intended
@@ -7,7 +7,7 @@ tags:
   - variant
   - vanilla
 socialImage: embedHeaders/chargehop_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 <div class="hidden-alts">
 pounce
@@ -16,26 +16,26 @@ superjump
 </div>
 
 ![[chargehop_header.gif]]
-## Description
-By holding jump for at least 20 ticks when crouching, slugcat's back arches and horizontal inputs are restricted until the jump button is released. Slugcat will then leap forward with a longer arc than a normal jump, allowing it to cross further gaps.
+## 描述
+蹲伏时按住跳跃键至少 20 刻，蛞蝓猫会弓起背部，并且在松开跳跃键之前，水平方向输入会受到限制。随后蛞蝓猫会以比普通跳跃更长的弧线向前跃出，从而越过更远的缺口。
 
-## Notes
-The game checks if the player can do a pounce by using the variable superLaunchJump, which while crouched and holding jump increases by 1 per tick up to 20. This move does not use a fixed arc, so holding forward from the very start of the hop is important for maximizing distance traveled. Any horizontal input can be safely held if the variable superLaunchJump is 11 or more, as the game will only start reading the input once jump is released. Releasing jump early makes you do a small hop in place, holding any directional inputs before the 11 ticks or any vertical after decreases the superLaunchJump variable by 1 per tick, so with the correct timing it's possible to move while storing the charge as long as it's below 11, though it is generally useless due to being very slow.
+## 备注
+游戏通过 superLaunchJump 这个变量来判断玩家能否执行飞扑：蹲伏并按住跳跃键时，该变量每刻加 1，最高到 20。该动作不使用固定的弧线，因此从起跳的最开始就按住前进方向键，对最大化位移距离非常重要。当 superLaunchJump 的值为 11 或更高时，可以安全地按住任意水平方向输入，因为游戏只在松开跳跃键之后才开始读取输入。过早松开跳跃键只会让你原地做一次小跳；在 11 刻之前按住任意方向输入，或在 11 刻之后按住任意竖直方向输入，都会让 superLaunchJump 每刻减 1，所以只要数值低于 11，时机正确时也能一边蓄力一边移动，不过由于速度极慢，这样做通常毫无意义。
 
-Like all [[hoptype]] moves, it is possible to input up to [[airorient|orient]] slugcat into the standing state midair. This allows for a [[ledgepullup]] or [[polebounce]], helping with certain long jumps.
+与所有[[hoptype|小跳类]]动作一样，可以在空中按上方向键来[[airorient|调整空中姿态]]，让蛞蝓猫进入站立状态。这样可以接出[[ledgepullup|边缘上拉]]或[[polebounce|杆上弹跳]]，有助于完成某些远距离跳跃。
 
-## Performed from
+## 前置动作
 
 
-## Allows for
-[[airorient]]
+## 可实现
+[[airorient|空中定向]]
 
-## Chains to
-[[chargehopcoyote]], [[momentumhop]]
+## 可接续至
+[[chargehopcoyote|蓄力前扑土狼跳]]、[[momentumhop|动量小跳]]
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[chargehop_0.gif]]
 ![[chargehop_1.gif]]
 ![[chargehop_2.gif]]

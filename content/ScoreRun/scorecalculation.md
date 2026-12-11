@@ -1,12 +1,12 @@
 ---
-title: Score Calculation
+title: 得分计算
 tags:
   - score
   - spoilers
 socialImage: 
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
-At the end of a [[huntermode|Score Run]], a player's score is calculated using the following formula:
+在[[huntermode|得分流程]]结束时，玩家的得分按以下公式计算：
 
 ```
 Final Score = (1 + Passages) * {  
@@ -15,17 +15,17 @@ Final Score = (1 + Passages) * {
 }
 ```
 
-To simplify it, everything inside the curly brackets is added up, then multiplied by 1 plus the number of passages obtained in game. Each value from the formula is explained below.
+简化来说：先把大括号内的所有内容相加，再乘以"1 加上本次流程中获得的通道数量"。公式中的每一项解释如下。
 
-- [[passages|Passages]]: the amount of Passages the player has achieved in the run.
-- Food: the amount of food the player has consumed during the run.
-- Survives: the amount of cycles the player has succesfully completed in the run.
-- Deaths: the amount of times the player has died during the run.
-- Quits: the amount of times the player has quit the game during the run.
-- Minutes: the total gameplay time in minutes (does not include menus).
-- [[pointstable|KillScore]]: the total amount of points gained through killing creatures during the run.
-- [[hunterobjectives|Delivered Payload?]]: if the player gave the green neuron to Looks to the Moon, this is a value of 1. Otherwise, it's 0.
-- [[hunterobjectives|Helped Five Pebbles?]]: if the player showed the green neuron to Five Pebbles, this is a value of of 1. Otherwise, it's 0.
-- [[hunterobjectives|Ascended?]]: if the player was able to enter the void sea and ascend, this is a value of 1. Otherwise, it's 0.
+- [[passages|通道（Passages）]]：玩家在本次流程中取得的通道数量。
+- 食物（Food）：玩家在本次流程中吃下的食物总量。
+- 存活（Survives）：玩家在本次流程中成功完成的雨循环数量。
+- 死亡（Deaths）：玩家在本次流程中死亡的次数。
+- 退出（Quits）：玩家在本次流程中退出游戏的次数。
+- 分钟（Minutes）：总游戏时长（以分钟计，不含菜单）。
+- [[pointstable|击杀分（KillScore）]]：本次流程中通过击杀生物获得的总分。
+- [[hunterobjectives|送达货物？]]：若玩家把绿色神经元交给了望月（Looks to the Moon），取值为 1，否则为 0。
+- [[hunterobjectives|帮助了卵石？]]：若玩家向五卵石（Five Pebbles）展示了绿色神经元，取值为 1，否则为 0。
+- [[hunterobjectives|已飞升？]]：若玩家成功进入虚空海并飞升，取值为 1，否则为 0。
 
-In conclusion, killing creatures, eating, surviving cycles, obtaining Passages and completing story objectives increases a player's score, while dying, quitting the game and taking too long decreases it. 
+总之，击杀生物、进食、存活雨循环、取得通道与完成剧情目标都会提高玩家得分，而死亡、退出游戏与耗时过长则会降低得分。

@@ -1,5 +1,5 @@
 ---
-title: Pounce-Roll
+title: 扑接翻滚
 tags:
   - fundamentals
   - intended
@@ -8,27 +8,27 @@ tags:
   - initiator
   - vanilla
 socialImage: embedHeaders/pounceroll_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 ![[pounceroll_header.gif]]
-## Description
-It is possible to [[roll]] from a [[pounce]] by holding down and left/right for enough frames before landing. 
+## 描述
+在[[pounce|飞扑]]落地前足够多的刻数里按住向下键与左/右方向，就能在落地时[[roll|翻滚]]。
 
-## Notes
-This does not work for [[rollpounce]], and so requires falling from high enough off the ground in order to [[droproll]] from that move.
+## 备注
+这对[[rollpounce|滚扑]]不成立，因此想从该动作接出滚动，必须从足够高的地方落下以做出[[droproll|落滚]]。
 
-## Performed from
-[[pounce]]
+## 前置动作
+[[pounce|飞扑]]
 
-## Allows for
+## 可实现
 
 
-## Chains to
-[[roll]]
+## 可接续至
+[[roll|翻滚]]
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[pounceroll_0.gif]]
 ![[pounceroll_1.gif]]
 ![[pounceroll_2.gif]]

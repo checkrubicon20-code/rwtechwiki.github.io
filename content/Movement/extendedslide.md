@@ -1,5 +1,5 @@
 ---
-title: Extended-Slide / Eslide
+title: 超级滑行（Eslide）
 tags:
   - fundamentals
   - intended
@@ -8,43 +8,43 @@ tags:
   - variant
   - vanilla
 socialImage: embedHeaders/extendedslide_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
  <div class="hidden-alts">
 eslide
 </div>
 
 ![[extendedslide_header.gif]]
-## Description
-There is a window to extend a [[slide]] by throwing a weapon item backwards during ticks 11 through 16 of the slide. The extended slide lasts considerably longer, and has a slightly larger window to perform the corresponding [[extendedslidepounce]] and [[extendedslidespin]].
+## 描述
+在[[slide|滑行]]的第 11 至 16 刻向后投掷武器类物品，就能延展这次滑行。超级滑行的持续时间长得多，做出对应的[[extendedslidepounce|滑铲飞扑]]与[[extendedslidespin|滑铲翻转]]的窗口也略大一些。
 
-## Notes
-Unlike normal slides, extended slides are not stopped by slugcat becoming airborn. This allows for any extendedslide-exiting move to be performed after dropping down to a lower floor, and for the ending pop-up of the extendedslide to occur midair.
+## 备注
+与普通滑行不同，超级滑行不会因为蛞蝓猫离地而中断。因此即使落到更低的地面，仍能接出各种由超级滑行衍生出的动作；超级滑行结束时的弹起也可以发生在空中。
 
-At the end of a max-length extended slide, slugcat is popped upright out of crouching state. It is possible to use this to perform an [[extendedslideairjump]].
+在最长超级滑行结束时，蛞蝓猫会从蹲伏状态被弹起为直立状态。可以利用这一点做出[[extendedslideairjump|超级滑行空中跳]]。
 
-As the extended slide starts, slugcat has a very high speed, however after a few ticks on the ground the speed becomes the same as a regular slide.
+超级滑行刚开始时蛞蝓猫的速度非常高，但在接触地面几刻之后，速度就会降到与普通滑行相同。
 
-There is a window to [[extendedslideinstantpounce]] by pressing jump on the same tick as throw, and returning directional input to forwards the tick after. This only works if the extended slide begins on tick 15 or 16 of the slide. Doing it on tick 17 does an [[extendedslideinstantspin]] instead.
+在投掷的同一刻按跳跃键、并在下一刻把方向输入切回前进，就能进入[[extendedslideinstantpounce|滑铲瞬间飞扑]]的窗口。这只有在滑行的第 15 或 16 刻起手超级滑行时才成立；在第 17 刻做则会变成[[extendedslideinstantspin|滑铲瞬间翻转]]。
 
-There is a window to [[extendedslidejump]] by pressing jump during ticks 2 through 26 (after the throw input).
+在（投掷之后）第 2 至 26 刻按跳跃键，可以进入[[extendedslidejump|滑铲跳]]的窗口。
 
-There is a window to [[extendedslidepounce]] or [[extendedslidespin]] by pressing jump during ticks 27 through 31 (after the throw input).
+在（投掷之后）第 27 至 31 刻按跳跃键，可以进入[[extendedslidepounce|滑铲飞扑]]或[[extendedslidespin|滑铲翻转]]的窗口。
 
-There is a window to [[slidethrow]] by throwing an item forwards on ticks 2 through 6(after the throw).
+在（投掷之后）第 2 至 6 刻向前投掷物品，可以进入[[slidethrow|滑行投掷]]的窗口。
 
-## Performed from
-[[slide]]
+## 前置动作
+[[slide|滑行]]
 
-## Allows for
-[[slidethrow]]
+## 可实现
+[[slidethrow|滑行投掷]]
 
-## Chains to
-[[extendedslidejump]], [[extendedslidespin]], [[extendedslideinstantpounce]], [[extendedslidepounce]], [[extendedslideinstantjump]], [[extendedslideinstanthop]]
+## 可接续至
+[[extendedslidejump|滑铲跳]]、[[extendedslidespin|滑铲翻转]]、[[extendedslideinstantpounce|滑铲瞬间飞扑]]、[[extendedslidepounce|滑铲飞扑]]、[[extendedslideinstantjump|滑铲瞬间跳]]、[[extendedslideinstanthop|滑铲瞬间小跳]]
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[extendedslide_0.gif]]
 ![[extendedslide_1.gif]]
 ![[extendedslide_2.gif]]

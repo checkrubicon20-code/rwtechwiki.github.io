@@ -1,25 +1,26 @@
 ---
-title: Contributing
+title: 参与贡献
 socialImage:
-socialDescription: One of the wikis in Rain World 3
+socialDescription: 《雨世界》维基之一
 ---
-In order to contribute to the wiki, the first thing you will need is [Obsidian](https://obsidian.md/download).
+想要为本维基做贡献，你首先需要 [Obsidian](https://obsidian.md/download)。
 
-Next you will need a Github account (very easy to [set up](https://github.com/signup)).
+其次你需要一个 GitHub 账号（[注册](https://github.com/signup)非常简单）。
 
-You will also need some kind of Git interface, if you are familiar with Git, you can move along, otherwise we recommend [TortoiseGit](https://tortoisegit.org/download/) and [Git for Windows](https://gitforwindows.org/).
+你还需要某种 Git 界面工具；若你熟悉 Git 就可跳过这段，否则我们推荐 [TortoiseGit](https://tortoisegit.org/download/) 与 [Git for Windows](https://gitforwindows.org/)。
 
-1. Go to the GitHub repository and in the top right, click "Fork". This will create a version of the repository that you can work with (only need v4 branch)
-2. Right click wherever you want to setup your local version of your new repository and click "Git Clone"
-3. In the URL section, paste in the URL of your GitHub repository. This might take a while to download.
-4. Now you can create, delete or modify files to build the wiki (information for understanding the wiki structure can be found [here](wikistructure.md) as well as how to add new entries [here](newnotes.md))
-5. Once you are done, right click on the local repository's folder and click on "Git Commit -> main"
-6. Click ok and click the "Push" button on the top left. You can also right click again, hover over "TortoiseGit" and select "Push" if you closed the window
-7. Click OK and now your changes will be uploaded to your repository
-8. To suggest those changes to the main repository, go to your repository in GitHub, select "Pull Requests" and click "New Pull Request"
-9. Make sure that the selected repositories below "Compare changes" look like this: rwtechwiki/rwtechwiki.github.io|v4 <- MyUsername/rwtechwiki.github.io|v4
-10. In the message box, write a general idea of what you changed
-11. Lastly, click on "Create Pull Request". This will send your changes to the collaborators who will review and add them
+1. 进入 GitHub 仓库，点击右上角的 "Fork"。这会创建一份你可以自由修改的仓库副本（只需要 v4 分支）
+2. 在你想要存放本地仓库的位置右键，点击 "Git Clone"
+3. 在 URL 一栏粘贴你 GitHub 仓库的地址。下载可能需要一些时间。
+4. 现在你就可以创建、删除或修改文件来完善维基了（了解维基结构的信息见[这里](wikistructure.md)，如何新增条目的说明见[这里](newnotes.md)）
+5. 完成后，在本地仓库文件夹上右键，点击 "Git Commit -> main"
+6. 点击 OK，然后点击左上角的 "Push" 按钮。若你已关闭该窗口，也可以再次右键，将鼠标悬停在 "TortoiseGit" 上并选择 "Push"
+7. 点击 OK，你的改动就上传到了自己的仓库
+8. 要把这些改动提交给主仓库，请打开你在 GitHub 上的仓库，选择 "Pull Requests" 并点击 "New Pull Request"
+9. 确认 "Compare changes" 下方选中的仓库形如：rwtechwiki/rwtechwiki.github.io|v4 <- MyUsername/rwtechwiki.github.io|v4
+10. 在消息框中简要说明你改了什么
+11. 最后点击 "Create Pull Request"。你的改动会发送给协作者，由他们审核并合并
+
 
 
 

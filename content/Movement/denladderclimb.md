@@ -1,5 +1,5 @@
 ---
-title: Den Ladder-Climb
+title: 巢穴攀梯
 tags:
   - unintended
   - wall
@@ -7,26 +7,26 @@ tags:
   - variant
   - vanilla
 socialImage:
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
-## Description
+## 描述
 
 
-## Notes
+## 备注
 
 
-## Performed from
+## 前置动作
 
 
-## Allows for
+## 可实现
 
 
-## Chains to
+## 可接续至
 
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[denladderclimb_0.gif]]
 ![[denladderclimb_1.gif]]
 ![[denladderclimb_2.gif]]

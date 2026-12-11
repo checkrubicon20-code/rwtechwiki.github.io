@@ -1,5 +1,5 @@
 ---
-title: Wall-Slide
+title: 墙面滑行
 tags:
   - fundamentals
   - intended
@@ -7,27 +7,27 @@ tags:
   - move
   - vanilla
 socialImage: embedHeaders/wallslide_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 ![[wallslide_header.gif]]
-## Description
-By holding towards a wall while off the ground, slugcat will slide slowly downwards against the wall.
+## 描述
+在离地状态下按住朝墙的方向，蛞蝓猫就会贴着墙缓慢下滑。
 
-## Notes
-
-
-## Performed from
+## 备注
 
 
-## Allows for
-[[regrabwallclimb]]
+## 前置动作
 
-## Chains to
-[[walljump]], [[coyotewalljump]], [[throwdoublewalljump]], [[ledgepullup]]
+
+## 可实现
+[[regrabwallclimb|重置攀墙]]
+
+## 可接续至
+[[walljump|蹬墙跳]]、[[coyotewalljump|蹬墙土狼跳]]、[[throwdoublewalljump|投掷双蹬墙跳]]、[[ledgepullup|边缘上拉]]
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[wallslide_0.gif]]
 ![[wallslide_1.gif]]
 ![[wallslide_2.gif]]

@@ -1,6 +1,6 @@
 ---
-title: Wiggle Swimming
+title: 扭动游泳
 tags:
 socialImage: 
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---

@@ -1,32 +1,32 @@
 ---
-title: Air-Orient
+title: 空中定向
 tags:
   - fundamentals
   - intended
   - move
   - vanilla
 socialImage: embedHeaders/airorient_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 ![[airorient_header.gif]]
-## Description
-When mid-air after [[jumptype]] or [[hoptype]] moves, it is possible to [[stand]] or [[crouch]] using the up and down inputs. 
+## 描述
+在完成[[jumptype|跳跃类]]或[[hoptype|小跳类]]动作后处于空中时，可以通过上、下方向键让蛞蝓猫[[stand|站立]]或[[crouch|蹲伏]]。
 
-## Notes
-This allows for maintaining momentum from a [[chargehop]] or [[hop]], by [[jumptype|jumping]] or [[polebounce|poleskipping]].
+## 备注
+这样可以借助[[jumptype|跳跃]]或[[polebounce|杆上弹跳]]，保留来自[[chargehop|蓄力前扑]]或[[hop|小跳]]的动量。
 
-## Performed from
-[[jumptype]]
+## 前置动作
+[[jumptype|跳跃类动作]]
 
-## Allows for
-[[jump]], [[polebounce]]
+## 可实现
+[[jump|跳跃]]、[[polebounce|杆上弹跳]]
 
-## Chains to
+## 可接续至
 
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[airorient_0.gif]]
 ![[airorient_1.gif]]
 ![[airorient_2.gif]]

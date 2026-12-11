@@ -1,33 +1,33 @@
 ---
-title: Roll-Pickup
+title: 翻滚拾取
 tags:
   - unintended
   - roll
   - move
   - vanilla
 socialImage:
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
-## Description
-It is possible to pick up items from the [[roll]] state by letting go of the down input, quickly pressing grab then re-inputting down.
+## 描述
+在[[roll|翻滚]]状态下松开向下键、快速按一下抓取键再立刻重新输入向下，就能捡起物品。
 
-## Notes
-This only seems to work when slugcat is in certain orientations in the roll, as sometimes letting go of down will instantly put slugcat into the standing or crouching state.
+## 备注
+这似乎只在蛞蝓猫处于翻滚中的某些朝向时才成立——有时一松开向下键，蛞蝓猫就会立刻进入站立或蹲伏状态。
 
-From a [[fastroll]], it is always possible to pick up items, as the controller angle isn't simulating the down input which would change the grab input into a drop input.
+从[[fastroll|快速翻滚]]中则总能捡起物品，因为此时的摇杆角度并不会模拟向下输入，从而不会把抓取输入变成放下输入。
 
-## Performed from
-[[roll]]
+## 前置动作
+[[roll|翻滚]]
 
-## Allows for
+## 可实现
 
 
-## Chains to
+## 可接续至
 
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[rollpickup_0.gif]]
 ![[rollpickup_1.gif]]
 ![[rollpickup_2.gif]]

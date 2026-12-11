@@ -1,20 +1,20 @@
 ---
-title: Hunter Mode
+title: 猎手模式
 tags:
   - score
   - spoilers
 socialImage: 
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
-After beating Rain World with either Survivor or Monk, your save file will now have the Hunter character available. While playing as Hunter, besides the [[slugcatstats|stat changes]], there are two main mechanical differences which will be relevant for this note:
+在用生还者或僧侣通关《雨世界》之后，你的存档就会解锁猎手角色。以猎手游玩时，除了[[slugcatstats|属性变化]]之外，还有两点主要的机制差异与本篇内容相关：
 
-- [[huntercycles|Hunter has a 19 cycle limit]]. After 20 cycles have passed, death is now permanent and each survived cycle becomes exponentially more difficult to survive.
-- Everything done during the game is being tracked to [[scorecalculation|tally up a score]] at the end of the playthrough. The main way to to raise this score is by killing creatures and getting Passages.
+- [[huntercycles|猎手只有 19 个雨循环的时限]]。经过 20 个雨循环之后，死亡将变得永久不可挽回，且每一个存活的雨循环都会呈指数级变得更难撑过。
+- 游戏过程中的一切都会被记录，用于在通关时[[scorecalculation|结算得分]]。提升这一得分的主要方式是击杀生物与取得通道。
 
-While playing Hunter Mode, there are also [[hunterobjectives|3 story objectives]] that can be completed during a run. The first two are related to the **green neuron** that you start the game with. Delivering the neuron to FIve Pebbles and to Looks to the Moon will complete the "Helped Pebbles" and "Delivered Payload", repsectively. The third and last one is simply ascending at the end of the run, which will complete the "Ascended" objective. Completing the objectives is optional, however they will contribute to the final score.
+游玩猎手模式时，还有[[hunterobjectives|3 个剧情目标]]可以在流程中完成。前两个与你开局携带的**绿色神经元**有关：把神经元交给五卵石（Five Pebbles）与望月（Looks to the Moon），将分别完成"帮助了卵石"与"送达货物"。第三个也是最后一个目标，就是在流程末尾飞升，完成后即计入"已飞升"。这些目标都是可选的，但会为最终得分做出贡献。
 
-The same can be said about [[passages|Passages]]: in-game achievements that can be completed during a run and, in Hunter Mode, multiply the player's score. These Passages are the same ones that can be obtained in the Survivor and Monk game modes.
+[[passages|通道]]也是如此：它们是可在流程中完成的游戏内成就，而在猎手模式中会乘算玩家的得分。这些通道与生还者、僧侣模式中可获得的通道完全相同。
 
-Finally, a playthrough of the Hunter Mode is generally referred to as a Score Run. Even though Hunter can be played with the same dynamics as Survivor, these notes will focus on the concept of playing a run while attempting to get the maximum possible score at the end of the run. 
+最后，猎手模式的一次完整流程通常被称作"得分流程"（Score Run）。虽然猎手也可以按照生还者那样的玩法随意游玩，但本系列笔记关注的是以"在流程结束时拿到尽可能高的分数"为目标来游玩。
 
-Much like any kind of competition, to submit a Score Run to the official leaderboard, there are some [[scorerunrules|rules]] that should be followed during gameplay. The game can be freely played without following these rules, however doing so will disqualify a run from being added to the leaderboards.
+如同任何竞技项目一样，若要把得分流程提交到官方排行榜，在游玩过程中需要遵守一些[[scorerunrules|规则]]。你可以完全不遵守这些规则自由游玩，但那样做会使该次流程失去上排行榜的资格。

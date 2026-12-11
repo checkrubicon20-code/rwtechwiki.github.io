@@ -1,5 +1,5 @@
 ---
-title: Roll-Slide
+title: 翻滚接滑
 tags:
   - intended
   - roll
@@ -7,27 +7,27 @@ tags:
   - initiator
   - vanilla
 socialImage: embedHeaders/rollslide_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 ![[rollslide_header.gif]]
-## Description
-There is a window at the very end of a [[roll]] in which a jump input produces a [[slide]] without needing to re-press down and forward.
+## 描述
+在[[roll|翻滚]]的最后一刻有一个窗口，此时按跳跃键就能接出[[slide|滑行]]，而无需重新按下向下与前进方向。
 
-## Notes
-
-
-## Performed from
-[[roll]]
-
-## Allows for
+## 备注
 
 
-## Chains to
-[[slide]]
+## 前置动作
+[[roll|翻滚]]
+
+## 可实现
+
+
+## 可接续至
+[[slide|滑行]]
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[rollslide_0.gif]]
 ![[rollslide_1.gif]]
 ![[rollslide_2.gif]]

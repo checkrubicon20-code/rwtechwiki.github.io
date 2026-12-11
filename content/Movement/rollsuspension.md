@@ -1,30 +1,30 @@
 ---
-title: Roll-Suspension / rollsus
+title: 翻滚悬停（rollsus）
 tags:
   - unintended
   - roll
   - move
 socialImage: 
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
-## Description
+## 描述
 
 
-## Notes
+## 备注
 
 
-## Performed from
+## 前置动作
 
 
-## Allows for
+## 可实现
 
 
-## Chains to
+## 可接续至
 
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[rollsuspension_0.gif]]
 ![[rollsuspension_1.gif]]
 ![[rollsuspension_2.gif]]

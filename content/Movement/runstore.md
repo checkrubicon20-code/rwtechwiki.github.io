@@ -1,33 +1,33 @@
 ---
-title: Run-Store
+title: 奔跑存储
 tags:
   - unintended
   - move
   - storage
   - vanilla
 socialImage:
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 <div class="hidden-alts">
 rs
 </div>
 
 ![[runstore_header.gif]]
-## Description
-The slugcat's [[run]] counter is only updated when the slugcat is in contact the ground and not crouched.
+## 描述
+蛞蝓猫的[[run|奔跑]]计数器只在它接触地面且未蹲伏时才会更新。
 
-## Notes
-The most common way to store a run is by either crouching while moving in a direction on flat ground or by jumping using short term run storage to gain enough to preform a [[turnflip]] or otherwise to get a [[turn]].
+## 备注
+储存奔跑最常见的做法是：在平地上朝某个方向移动时蹲伏，或利用短时的奔跑存储起跳，以便攒够数值做出[[turnflip|急转空翻]]，或者取得一次[[turn|急转]]。
 
-## Performed from
-[[run]]
+## 前置动作
+[[run|奔跑]]
 
-## Chains to
- [[turn]], [[turnstore]], [[dashturn]]
+## 可接续至
+ [[turn|急转]]、[[turnstore|急转存储]]、[[dashturn|冲刺转身]]
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[runstore_0.gif]]
 ![[runstore_1.gif]]
 ![[runstore_2.gif]]

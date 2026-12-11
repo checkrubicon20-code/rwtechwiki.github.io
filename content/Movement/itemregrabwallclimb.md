@@ -1,5 +1,5 @@
 ---
-title: Item-Regrab Wallclimb
+title: 物品重置攀墙
 tags:
   - unintended
   - throw
@@ -8,28 +8,28 @@ tags:
   - vanilla
   - wall
 socialImage:
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
-## Description
-It is possible to slow or even reverse a [[wallslide]] by repeatedly throwing a [[lightitem]] towards the wall and regrabbing it. The move is best performed with a bubble fruit with one bite taken from it, then slightly worse with a vulture grub or blue fruit.
+## 描述
+反复朝墙面投掷[[lightitem|轻物]]再把它们抓回来，就能减慢甚至逆转[[wallslide|墙面滑行]]。用咬过一口的泡泡果效果最好，其次是秃鹫蛆或蓝果，效果略差一些。
 
-## Notes
-It is possible to just simultaneously spam the throw and grab keys to remove the timing aspect.
+## 备注
+也可以干脆同时狂按投掷键与抓取键，这样就完全不用管时机。
 
-This move is possible with some other [[lightitem|lightitems]] to limited success.
+用其他一些[[lightitem|轻物]]也能做出该动作，但成功率有限。
 
-## Performed from
-[[wallslide]]
+## 前置动作
+[[wallslide|墙面滑行]]
 
-## Allows for
+## 可实现
 
 
-## Chains to
+## 可接续至
 
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[itemregrabwallclimb_0.gif]]
 ![[itemregrabwallclimb_1.gif]]
 ![[itemregrabwallclimb_2.gif]]

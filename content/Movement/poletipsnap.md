@@ -1,32 +1,32 @@
 ---
-title: Pole-Tip Snap
+title: 杆尖吸附
 tags:
   - intended
   - pole
   - move
   - vanilla
 socialImage: embedHeaders/poletipsnap_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 ![[poletipsnap_header.gif]]
-## Description
-It is possible to snap slugcats feet onto the tip of a vertical pole while airborn in the standing state, by tapping up as they are within a short distance.
+## 描述
+在站立状态下处于空中时，只要在距离够近时轻点上方向键，就能让蛞蝓猫的双脚吸附到垂直杆子的顶端。
 
-## Notes
-
-
-## Performed from
+## 备注
 
 
-## Allows for
+## 前置动作
 
 
-## Chains to
+## 可实现
+
+
+## 可接续至
 
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[poletipsnap_0.gif]]
 ![[poletipsnap_1.gif]]
 ![[poletipsnap_2.gif]]

@@ -1,5 +1,5 @@
 ---
-title: Crawl-Turn Cancel Tumble / CTCT(R)
+title: 爬转取消跌滚（CTCT）
 tags:
   - unintended
   - crawlturn
@@ -8,31 +8,31 @@ tags:
   - initiator
   - vanilla
 socialImage: embedHeaders/crawlturncanceltumble_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 <div class="hidden-alts">
 ctct
 </div>
 
 ![[crawlturncanceltumble_header.gif]]
-## Description
-With precise timing, it is possible to tumble over from a [[crawlturncancel]] such that if down diagonal inputs are maintained, slugcat will perform a [[crawlturnroll]].
+## 描述
+只要时机精准，就能在[[crawlturncancel|爬行转身取消]]中翻倒出去；此时若持续保持斜下方向输入，蛞蝓猫就会接出[[crawlturnroll|爬转翻滚]]。
 
-## Notes
-
-
-## Performed from
-[[crawlturncancel]]
-
-## Allows for
+## 备注
 
 
-## Chains to
-[[crawlturnroll]]
+## 前置动作
+[[crawlturncancel|爬行转身取消]]
+
+## 可实现
+
+
+## 可接续至
+[[crawlturnroll|爬转翻滚]]
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[crawlturncanceltumble_0.gif]]
 ![[crawlturncanceltumble_1.gif]]
 ![[crawlturncanceltumble_2.gif]]

@@ -1,5 +1,5 @@
 ---
-title: Mouth-Spear
+title: 嘴含矛
 tags:
   - fundamentals
   - intended
@@ -8,27 +8,27 @@ tags:
   - move
   - vanilla
 socialImage: embedHeaders/mouthspear_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 ![[mouthspear_header.gif]]
-## Description
-If a thrown spear is travelling downwards towards a lizard's mouth, while it is open, the spear will embed in the head chunk rather than bouncing off. This deals 1.5x damage to the lizard and will stun it for significant time.
+## 描述
+如果投出的矛向下飞向蜥蜴张开的嘴，它就不会被弹开，而是直接嵌进头部判定块。这会对蜥蜴造成 1.5 倍伤害，并使它被震晕相当长的时间。
 
-## Notes
-
-
-## Performed from
-[[slidethrow]], [[crouchthrow]]
-
-## Allows for
+## 备注
 
 
-## Chains to
+## 前置动作
+[[slidethrow|滑行投掷]]、[[crouchthrow|蹲伏投掷]]
+
+## 可实现
+
+
+## 可接续至
 
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[mouthspear_0.gif]]
 ![[mouthspear_1.gif]]
 ![[mouthspear_2.gif]]

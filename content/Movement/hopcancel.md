@@ -1,5 +1,5 @@
 ---
-title: Hop-Cancel
+title: 小跳取消
 tags:
   - unintended
   - storage
@@ -7,27 +7,27 @@ tags:
   - initiator
   - vanilla
 socialImage: embedHeaders/hopcancel_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 ![[hopcancel_header.gif]]
-## Description
-It is possible to gain 6 jump-boost when grounded by inputting down to [[crouch]], and pressing and releasing jump before slugcat fully enters the crouch state.
+## 描述
+在地面状态下按向下键[[crouch|蹲伏]]，并在蛞蝓猫完全进入蹲伏状态之前按下再松开跳跃键，就能获得 6 点跳跃加成（jump-boost）。
 
-## Notes
-This move exploits the 6 jump-boost slugcat gains at the start of a [[hop]], which is given as long as jump is pressed and released, when slugcat is not standing up. Usually the jump-boost would be lost, because a jump when fully crouching guarantees slugcat to become airborn.
+## 备注
+该动作利用了[[hop|小跳]]开始时给予的 6 点跳跃加成：只要蛞蝓猫没有完全站直，按下并松开跳跃键就能拿到这份加成。通常这份加成会白白流失，因为在完全蹲伏时跳跃必然会让蛞蝓猫离地。
 
-## Performed from
-[[crouch]]
+## 前置动作
+[[crouch|蹲伏]]
 
-## Allows for
+## 可实现
 
 
-## Chains to
-[[jumpstore]]
+## 可接续至
+[[jumpstore|储跳]]
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[hopcancel_0.gif]]
 ![[hopcancel_1.gif]]
 ![[hopcancel_2.gif]]

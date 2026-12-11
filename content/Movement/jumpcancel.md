@@ -1,5 +1,5 @@
 ---
-title: Jump Cancel
+title: 跳跃取消
 tags:
   - unintended
   - storage
@@ -7,26 +7,26 @@ tags:
   - initiator
   - vanilla
 socialImage:
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
-## Description
-It is possible to return slugcat to the ground the same tick a jump input is pressed. This allows for 8 [[jumpstore]] from the beginning of a floor slope, a ceiling slope 1 tile off the ground, pressing jump 1 tick before entering corridorClimb bodymode, jumping when a fruit or other similar physics object lands on your head among other things.
+## 描述
+可以在按下跳跃输入的同一刻就把蛞蝓猫送回地面，从而获得 8 点[[jumpstore|储跳]]（js）。例如从地面斜坡的起点处起跳、在离地 1 格高的天花板斜面处起跳、在进入 corridorClimb 身体模式前 1 刻按跳跃，或是在水果之类的物理物体落到头上时起跳等情形。
 
-## Notes
+## 备注
 
 
-## Performed from
-[[jumptype]]
+## 前置动作
+[[jumptype|跳跃类]]
 
-## Allows for
-[[jumpstore]]
+## 可实现
+[[jumpstore|储跳]]
 
-## Chains to
+## 可接续至
 
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[jumpcancel_0.gif]]
 ![[jumpcancel_1.gif]]
 ![[jumpcancel_2.gif]]

@@ -1,5 +1,5 @@
 ---
-title: Wall Pounce
+title: 蹬墙飞扑
 tags:
   - fundamentals
   - intended
@@ -7,34 +7,34 @@ tags:
   - move
   - downpour
 socialImage:
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
-## Description
-With the slugcat approching any vertical wall or terrain with enough horizontal speed, holding forward and pressing jump roughly within 3 pixels from the wall will make the slugcat bounce off the terrain in the opposite direction with considerable height and speed.
+## 描述
+当蛞蝓猫带着足够高的水平速度接近任意垂直墙面或地形时，按住前进方向并在距墙约 3 像素内按下跳跃键，就能让蛞蝓猫以相当的高度与速度朝相反方向从地形上弹出去。
 
-## Notes
-There are two conditions for a wallpounce to trigger from the jump input:
-1. The slugcat needs to have a horizontal speed over 7.5
-2. The slugcat's upper body needs to hit the wall before the lower body
+## 备注
+要由跳跃输入触发蹬墙飞扑，需满足两个条件：
+1. 蛞蝓猫的水平速度需高于 7.5
+2. 蛞蝓猫的上半身必须先于下半身撞到墙面
 
-As long as both conditions are met, pressing jump at the right timing will always trigger a wall pounce, no matter the source of the initial motion. Some examples for setting up a wallpounce are: [[chargehop]], [[rollpounce]].
+只要这两个条件都满足，在正确时机按下跳跃键就必定会触发蹬墙飞扑，无论初始运动来自哪里。一些可用于铺垫蹬墙飞扑的起手方式有：[[chargehop|蓄力前扑]]、[[rollpounce|滚扑]]。
 
-Successfully triggering a wall pounce creates a spark-like visual effect.
+成功触发蹬墙飞扑时会产生类似火花的效果。
 
-The jump input can be buffered a few frames before hitting the wall.
+跳跃输入可以在撞墙前几帧预先缓冲。
 
-The slugcat's movement becomes unresponsive to directional inputs after a wallpounce, meaning that wallpounces always have a fixed trajectory, regardless of the speed when approaching the wall.
+蹬墙飞扑之后，蛞蝓猫的动作不再响应方向输入，也就是说无论接近墙面时的速度如何，蹬墙飞扑的轨迹总是固定的。
 
-If the slugcat is grounded when triggering a wallpounce, the wallpounce becomes a [[spring]], which has different properties and is generally higher.
+如果在触发蹬墙飞扑时蛞蝓猫处于着地状态，蹬墙飞扑就会变成[[spring|弹跳]]：性质不同，且通常更高。
 
-Wallpounces can be chained together if both sides are enclosed by walls. This allows quick ascension in chimney type of terrains.
+如果两侧都有墙，蹬墙飞扑可以连续接续，从而在烟囱状地形中快速上升。
 
-## Performed from
-[[chargehop]], [[rollpounce]], [[turnflip]]
+## 前置动作
+[[chargehop|蓄力前扑]]、[[rollpounce|滚扑]]、[[turnflip|急转空翻]]
 
-## Chains to
-[[wallpounce]]
+## 可接续至
+[[wallpounce|蹬墙飞扑]]
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集

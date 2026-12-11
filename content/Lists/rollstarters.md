@@ -1,28 +1,28 @@
 ---
-title: Roll Starters
+title: 可起手翻滚的动作
 tags:
   - list
   - roll
 socialImage: 
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
-[[droproll]]
+[[droproll|落滚]]
 ![[droproll_header.gif]]
-[[fliproll]]
+[[fliproll|空翻接滚]]
 ![[fliproll_header.gif]]
-[[pounceroll]]
+[[pounceroll|扑接翻滚]]
 ![[pounceroll_header.gif]]
-[[ledgedroproll]]
+[[ledgedroproll|边缘落滚]]
 ![[ledgedroproll_header.gif]]
-[[crawlturnroll]]
+[[crawlturnroll|爬转翻滚]]
 ![[crawlturnroll_header.gif]]
-[[crouchtumble]]
+[[crouchtumble|蹲伏翻滚]]
 ![[crouchtumble_header.gif]]
-[[jumptumble]]
+[[jumptumble|跳跃翻滚]]
 ![[jumptumble_header.gif]]
-[[throwtumble]]
+[[throwtumble|投掷跌滚]]
 ![[throwtumble_header.gif]]
-[[crawlturncanceltumble]]
+[[crawlturncanceltumble|爬转取消翻滚]]
 ![[crawlturncanceltumble_header.gif]]
 
-\[I haven't checked the states for all the tumble rolls to make sure they are all just means of beginning a crawl-turn roll, but it seems that way]
+\[我还没有逐一核对所有翻滚所对应的状态，无法确定它们是否都只是起手爬转翻滚的方式，但看起来确实如此]

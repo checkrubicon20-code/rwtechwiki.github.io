@@ -1,32 +1,32 @@
 ---
-title: Stand
+title: 站立
 tags:
   - fundamentals
   - intended
   - move
   - vanilla
 socialImage: embedHeaders/stand_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 ![[stand_header.gif]]
-## Description
-By pressing up, slugcat switches from a crouching to a standing position, where it can [[run]] around and begin moves like the [[slide]] or [[ledgepullup]].
+## 描述
+按下上方向键，蛞蝓猫就会从蹲伏姿势切换为站立姿势，此时可以四处[[run|奔跑]]，并起手[[slide|滑行]]或[[ledgepullup|边缘上拉]]之类的动作。
 
-## Notes
-
-
-## Performed from
+## 备注
 
 
-## Allows for
+## 前置动作
 
 
-## Chains to
-[[run]]
+## 可实现
+
+
+## 可接续至
+[[run|奔跑]]
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[stand_0.gif]]
 ![[stand_1.gif]]
 ![[stand_2.gif]]

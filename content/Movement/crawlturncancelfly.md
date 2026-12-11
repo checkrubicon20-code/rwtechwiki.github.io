@@ -1,5 +1,5 @@
 ---
-title: Crawl-Turn Cancel Flight / CTCF
+title: 爬转取消飞行（CTCF）
 tags:
   - crawlturn
   - fly
@@ -7,7 +7,7 @@ tags:
   - move
   - vanilla
 socialImage: embedHeaders/crawlturncancelflight_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
  <div class="hidden-alts">
 ctcf
@@ -16,13 +16,14 @@ wiggleflight
 </div>
 
 ![[crawlturncancelflight_header.gif]]
-## Description
-By doing a crawl turn cancel followed by repeating 2 tick forwards and backwards inputs without any neutral inputs it's possible to fly by abusing an oversight in the [[crawlturn]] animation. By getting [[jumpstore|jumpstorage]] and not letting go of jump it's possible to increase the starting speed of the flight.
+## 描述
+先做一次爬行转身取消，随后持续以 2 刻为一组交替输入前进与后退、中间不留中立帧，就能利用[[crawlturn|爬行转身]]动画的一处疏漏实现飞行。若事先获得[[jumpstore|储跳]]并不松开跳跃键，还能提高飞行的起始速度。
 
-## Notes
+## 备注
 
-## Inputs
-Starting from a crouched position inputs:
+
+## 输入
+从蹲伏姿势开始，输入为：
 ```
 B~1
 BU~4
@@ -33,7 +34,7 @@ F~2
 >repeat
 ```
 
-Starting from a standing position the 6js variation inputs:
+从站立姿势开始的 6 储跳变式，输入为：
 ```
 DJ~2
 J~10
@@ -45,18 +46,18 @@ B~2
 F~2
 >repeat
 ```
-## Performed from
-[[crawlturncancel]]
+## 前置动作
+[[crawlturncancel|爬行转身取消]]
 
-## Allows for
-[[jumpstoredboost]]
+## 可实现
+[[jumpstoredboost|储跳加速]]
 
-## Variants
-[[crawlturnfly]]
+## 变体
+[[crawlturnfly|爬转飞行]]
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[{{title}}_0.gif]]
 ![[{{title}}_1.gif]]
 ![[{{title}}_2.gif]]

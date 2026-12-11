@@ -1,28 +1,28 @@
 ---
-title: NAMEPLACEHOLDER
+title: 名称占位符（NAMEPLACEHOLDER）
 tags:
   - variable
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 <div class="hidden-alts">
 altname
 </div>
-## Description
+## 描述
 
 
-## Notes
+## 备注
 
 
-## Used by
+## 用于
 
 
-## Allows for
+## 可实现
 
 
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[{{title}}_0.gif]]
 ![[{{title}}_1.gif]]
 ![[{{title}}_2.gif]]

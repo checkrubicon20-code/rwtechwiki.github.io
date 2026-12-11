@@ -1,31 +1,31 @@
 ---
-title: Tunnel-Flop
+title: 隧道扑倒
 tags:
   - unintended
   - tunnel
   - move
   - vanilla
 socialImage:
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
-## Description
-It is possible to gain significant height above a wall-tunnel by poking slugcat's head into the tunnel, inputting upwards, releasing forwards, then pressing jump. Slugcat will pop upwards against the wall upside down, and another up input will switch it to standing state.
+## 描述
+把蛞蝓猫的头部探进墙壁上的隧道、输入上方向、松开前进方向，然后按下跳跃键，就能在墙壁隧道上方获得可观的高度。蛞蝓猫会倒挂着沿墙向上窜起，再按一次上方向键就能切换为站立状态。
 
-## Notes
-It is possible to be stuck upside down if forward is repressed such that slugcat [[wallslide|wallslides]] before the up input.
+## 备注
+如果在按上方向键之前重新按住前进方向、让蛞蝓猫先进入[[wallslide|墙面滑行]]，就有可能卡在倒挂状态。
 
-## Performed from
-
-
-## Allows for
+## 前置动作
 
 
-## Chains to
+## 可实现
+
+
+## 可接续至
 
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[tunnelflop_0.gif]]
 ![[tunnelflop_1.gif]]
 ![[tunnelflop_2.gif]]

@@ -1,12 +1,12 @@
 ---
-title: Crawl-Turn Vault / CTV
+title: 爬转翻越（CTV）
 tags:
   - unintended
   - crawlturn
   - move
   - vanilla
 socialImage: embedHeaders/crawlturnvault_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 <div class="hidden-alts">
 ctv
@@ -16,36 +16,36 @@ crawlturncancelvault
 </div>
 
 ![[crawlturnvault_header.gif]]
-## Description
-After performing a second-tick [[crawlturncancel]], there is a window exactly 4 ticks later to input down, forwards and jump, to jump 119.4 units / ~6 tiles into the air.
+## 描述
+做完第 2 刻的[[crawlturncancel|爬行转身取消]]之后，正好再过 4 刻有一个窗口：按下向下键、前进方向与跳跃键，就能向上窜起 119.4 单位、约 6 格。
 
-## Notes
-The start of this move doesn't set jump-boost so you can gain extra height by having js so the 1 tick it takes the jump to activate and overwrite any js gives extra height, using this with 6[[jumpstore|js]] can reach up to 168 units / 8.4 tiles , and 191 units / 9.5 tiles with 8[[jumpstore|js]].
+## 备注
+该动作的起手不会设置 jump-boost，所以身上带着储跳时可以额外获得高度：跳跃在这 1 刻内生效并覆写储跳，从而多出一段高度。搭配 6 点[[jumpstore|储跳]]（js）最高可达 168 单位、8.4 格；8 点储跳则可达 191 单位、9.5 格。
 
-Slugcat ends this move in the crouch state, so an additional up input to [[airorient]] is required to [[ledgepullup]] an additional 2 tiles.
+蛞蝓猫会以蹲伏状态结束该动作，因此想再[[ledgepullup|边缘上拉]]多 2 格，还需要额外按一下上方向键来[[airorient|调整空中姿态]]。
 
-## Inputs
-Explanation video on all input timings for perfect ctv and a few others timings as well as [[hopvault]] timings.
+## 输入
+讲解视频，涵盖完美 CTV 的全部输入时机、若干其他时机，以及[[hopvault|小跳翻越]]的时机。
 
 ![[https://www.youtube.com/watch?v=siLQ4sK89Cw]]
 
-## Performed from
-[[crawlturncancel]]
+## 前置动作
+[[crawlturncancel|爬行转身取消]]
 
-## Allows for
-[[jumpstoredboost]]
+## 可实现
+[[jumpstoredboost|储跳加速]]
 
-## Variants
-[[hopvault]]
+## 变体
+[[hopvault|小跳翻越]]
 
 
 ___
-# Gifs
-## No JS Alternate
+# 动图
+## 无储跳变式
 ![[crawlturnvault_noJS.gif]]
-## 8JS Alternate
+## 8 储跳变式
 ![[crawlturnvault_8JS]]
-## Bulk
+## 合集
 ![[crawlturnvault_0.gif]]
 ![[crawlturnvault_1.gif]]
 ![[crawlturnvault_2.gif]]

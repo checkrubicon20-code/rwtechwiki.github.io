@@ -1,25 +1,25 @@
 ---
-title: Jump-Type
+title: 跳跃类
 tags:
   - fundamentals
   - intended
   - movetype
   - vanilla
 socialImage:
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
-## Description
-Outside certain slide windows and tunnels/poles, jump inputs usually allow for slugcat to propel itself around 2 tiles off the ground.
+## 描述
+除了某些滑行窗口以及隧道、杆子之类的情形之外，按下跳跃键通常能让蛞蝓猫离开地面约 2 格。
 
-## Notes
-It is possible to press up or down to set slugcats [[airorient|orientation]] midair in the jumptype state. Due to this, slugcat can either land into the standing or crouching state based on player choice.
+## 备注
+在跳跃类状态下，可以用上、下方向键在空中设定蛞蝓猫的[[airorient|朝向]]，因此蛞蝓猫可以按玩家的选择以站立或蹲伏状态落地。
 
-## Variants
-[[jump]], [[extendedslidejump]], [[turnjump]], [[airjump]]
+## 变体
+[[jump|跳跃]]、[[extendedslidejump|滑铲跳]]、[[turnjump|急转跳]]、[[airjump|空中跳跃]]
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[jumptype_0.gif]]
 ![[jumptype_1.gif]]
 ![[jumptype_2.gif]]

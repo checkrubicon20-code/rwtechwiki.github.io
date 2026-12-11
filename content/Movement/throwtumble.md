@@ -1,5 +1,5 @@
 ---
-title: Throw-Tumble
+title: 投掷跌滚
 tags:
   - unintended
   - throw
@@ -8,27 +8,27 @@ tags:
   - initiator
   - vanilla
 socialImage: embedHeaders/throwtumble_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 ![[throwtumble_header.gif]]
-## Description
-It is possible to rotate slugcat forward from the crouch position midair by [[throw|throwing]] a single [[heavyitem]]. This can allow for a [[crawlturnroll]] from [[hoptype]] moves at a certain height, using an [[airorient]] where required.
+## 描述
+在空中时，只需[[throw|投掷]]一件[[heavyitem|重物]]，就能让蹲伏姿势的蛞蝓猫向前旋转。借此可以在特定高度从[[hoptype|小跳类]]动作接出[[crawlturnroll|爬转翻滚]]，必要时配合[[airorient|调整空中姿态]]。
 
-## Notes
-
-
-## Performed from
-[[jumptype]]
-
-## Allows for
+## 备注
 
 
-## Chains to
-[[crawlturnroll]]
+## 前置动作
+[[jumptype|跳跃类]]
+
+## 可实现
+
+
+## 可接续至
+[[crawlturnroll|爬转翻滚]]
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[throwtumble_0.gif]]
 ![[throwtumble_1.gif]]
 ![[throwtumble_2.gif]]

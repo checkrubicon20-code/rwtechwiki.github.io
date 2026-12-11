@@ -1,5 +1,5 @@
 ---
-title: Extended-Slide Spin/ ESspin
+title: 滑铲翻转（ESspin）
 tags:
   - intended
   - slide
@@ -7,7 +7,7 @@ tags:
   - variant
   - vanilla
 socialImage: embedHeaders/extendedslidespin_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
  <div class="hidden-alts">
 esspin
@@ -15,24 +15,24 @@ eslidespin
 </div>
 
 ![[extendedslidespin_header.gif]]
-## Description
-A variant of a [[flip]], produced by pressing backwards and jump during ticks 27 through 31 (after the throw input) of an [[extendedslide]]. It is always possible to [[fliproll]] from this move.
+## 描述
+[[flip|空翻]]的一个变体：在[[extendedslide|超级滑行]]（投掷输入之后）的第 27 至 31 刻按下后退方向键与跳跃键即可做出。从该动作总是可以[[fliproll|接出翻滚]]。
 
-## Notes
+## 备注
 
 
-## Performed from
-[[extendedslide]]
+## 前置动作
+[[extendedslide|超级滑行]]
 
-## Allows for
-[[downthrow]]
+## 可实现
+[[downthrow|下插矛]]
 
-## Chains to
-[[fliproll]]
+## 可接续至
+[[fliproll|空翻接滚]]
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[extendedslidespin_0.gif]]
 ![[extendedslidespin_1.gif]]
 ![[extendedslidespin_2.gif]]

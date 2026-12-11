@@ -1,5 +1,5 @@
 ---
-title: Roll
+title: 翻滚
 tags:
   - fundamentals
   - intended
@@ -7,52 +7,52 @@ tags:
   - move
   - vanilla
 socialImage: embedHeaders/roll_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 ![[roll_header.gif]]
-## Description
-It is possible to roll under certain conditions by holding down and left/right. A roll can last between 15-60 ticks (140 with [mushrooms](https://rainworld.miraheze.org/wiki/Mushroom)). From a roll, a jump input will produce a variable-height [[rollpounce]].
+## 描述
+在某些条件下按住向下键与左/右方向，就能翻滚。一次翻滚可以持续 15 至 60 刻（食用[蘑菇](https://rainworld.miraheze.org/wiki/Mushroom)时可达 140 刻）。翻滚过程中按跳跃键，会产生高度可变的[[rollpounce|滚扑]]。
 
-## Notes
-To start a roll the following conditions need to be met:
-- holding [[downdiagonal|down diagonal]]
-- not already being rolling animation
-- either:
-	- having speed above 12
-	- being in [[flip]] animation
-	- being in [[slidepounce| slide pounce]] state
-- colliding with a floor instead of a wall/ceiling
-- allowRoll variable being above 0
-	- gets set to 15 if tile below is empty otherwise decrements by 1 per tick
-- having held the same down diagonal for at least 7 ticks (decreased to 2 ticks if speed is above 24) 
+## 备注
+要起手翻滚，需要满足以下条件：
+- 按住[[downdiagonal|下斜向]]
+- 当前不在翻滚动画中
+- 满足以下任一条件：
+	- 速度高于 12
+	- 处于[[flip|空翻]]动画中
+	- 处于[[slidepounce|滑行飞扑]]状态
+- 撞到的是地面，而不是墙面或天花板
+- allowRoll 变量大于 0
+	- 若下方一格为空则会被设为 15，否则每刻减 1
+- 同一个下斜向已经按住至少 7 刻（速度高于 24 时减少为 2 刻）
 
-Rolling stops when any of the following are true:
-- the head is above the body and either of the following is true:
-	- the roll has lasted for over 15 ticks and down isn't being held
-    - the roll has lasted for over 30 ticks (mushroom effect extends it up to 110 ticks)
-- the roll has lasted for over 60 ticks (mushroom effect extends it up to 140 ticks)
-- stopRollingCounter is over 6, which is incremented once per tick if either of the following is true, otherwise it's set to 0:
-	- the slugcat is touching a forwards wall, but not if there is a wall on the immediate forwards tile and not in the top forwards as long as the immediate top tile is empty
-	- the slugcat isn't touching a floor and neither of the two tiles below it are solid
+满足以下任一条件时，翻滚就会停止：
+- 头部位于身体上方，并且满足以下任一条件：
+	- 翻滚已持续超过 15 刻，且没有按住向下键
+    - 翻滚已持续超过 30 刻（蘑菇效果可延长至 110 刻）
+- 翻滚已持续超过 60 刻（蘑菇效果可延长至 140 刻）
+- stopRollingCounter 大于 6。满足以下任一条件时该值每刻加 1，否则会被设为 0：
+	- 蛞蝓猫正贴着前方的墙（但若紧邻的前方格有墙、紧邻的上方格为空，且上方前方格没有墙，则不算）
+	- 蛞蝓猫没有贴地，且它下方的两格都不实心
 
 
 
-Rolls can ascend 1-tile differences in floor geometry.
+翻滚可以爬上 1 格高的地面高度差。
 
-There is a window at the very end of the roll in which a jump input produces a [[rollslide]] without needing to re-press down and forward.
+在翻滚的最后一刻有一个窗口，此时按跳跃键可以做出[[rollslide|翻滚接滑]]，而无需重新按下向下与前进方向。
 
-## Performed from
-[[droproll]], [[crawlturnroll]], [[crouchtumble]], [[jumptumble]], [[pounceroll]], [[fliproll]]
+## 前置动作
+[[droproll|落滚]]、[[crawlturnroll|爬转翻滚]]、[[crouchtumble|蹲伏跌滚]]、[[jumptumble|跳跃跌滚]]、[[pounceroll|扑接翻滚]]、[[fliproll|空翻接滚]]
 
-## Allows for
-[[rollpickup]], [[fastroll]]
+## 可实现
+[[rollpickup|翻滚拾取]]、[[fastroll|快速翻滚]]
 
-## Chains to
-[[rollslide]], [[rollpounce]]
+## 可接续至
+[[rollslide|翻滚接滑]]、[[rollpounce|滚扑]]
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[roll_0.gif]]
 ![[roll_1.gif]]
 ![[roll_2.gif]]

@@ -1,41 +1,41 @@
 ---
-title: Passages
+title: 通道
 tags:
   - list
   - score
 socialImage: 
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
-Passages are in-game objectives that can be completed during a playthrough of Rain World. Normally, completing a Passage gives a slugcat the ability to travel instantly to any shelter, but in [[huntermode|Hunter Mode]], each Passage works as a score multiplier instead.
+通道是一类可在《雨世界》通关过程中完成的游戏内目标。通常，完成一个通道能让蛞蝓猫获得瞬间移动到任意避难所的能力；但在[[huntermode|猎手模式]]中，每个通道改为充当得分倍率。
 
-There are a total of ten passages that can be obtained.
+游戏中一共有十个可获得通道。
 
-### Survivor
-Rest 5 times at max Karma level. **This Passage must be completed for any other Passage progression to be made.**
+### 生还者
+在满业力等级下休息 5 次。**必须完成该通道，其他通道的进度才能推进。**
 
-### Wanderer
-Enter and rest in every region.
+### 漫游者
+进入并在地图的每个区域休息一次。
 
-### Outlaw
-Kill enough creatures that cannot be eaten by Survivor or Monk. Deaths reduce Passage progress and not killing valid creatures during a cycle resets it.
+### 亡命之徒
+击杀足够多生还者与僧侣无法食用的生物。死亡会减少通道进度，而一个雨循环内没有击杀有效生物则会重置进度。
 
-### Chieftain
-Reach maximum scavenger reputation. This Passage can be lost if scavenger reputation drops.
+### 酋长
+将拾荒者声望提升到最大值。若拾荒者声望下降，该通道可能丢失。
 
-### Hunter
-Eat only [[foodtypes|meat]] for 5 cycles in a row (12 points at 2 points per cycle). Dying counts as -1. Eating *vegetarian food* resets the Passage progress.
+### 猎手
+连续 5 个雨循环只吃[[foodtypes|肉食]]（每个雨循环 2 点，共 12 点）。死亡计为 -1。食用*素食*会重置通道进度。
 
-### Friend
-Rest with a friendly lizard 3 cycles in a row. Resting without a friendly lizard resets progress.
+### 友伴
+连续 3 个雨循环与一只友好好感的蜥蜴一同休息。没有友好蜥蜴陪同休息会重置进度。
 
-### Monk
-Eat only [[foodtypes|vegetarian food]] for 5 cycles in a row (10 points at 2 points per cycle). Dying counts as -1. Eating *meat* resets the Passage progress.
+### 僧侣
+连续 5 个雨循环只吃[[foodtypes|素食]]（每个雨循环 2 点，共 10 点）。死亡计为 -1。食用*肉食*会重置通道进度。
 
-### Saint
-Do not take aggressive action against any creature for 6 cycles in a row (12 points at 2 points per cycle). Any aggressive action resets progress. Throwing rocks or sticks near creatures can count as an aggressive action. Dying is -1.
+### 圣徒
+连续 6 个雨循环不对任何生物采取攻击行为（每个雨循环 2 点，共 12 点）。任何攻击行为都会重置进度。在生物附近投掷石块或矛也可能被算作攻击行为。死亡计为 -1。
 
-### Scholar
-Touch 3 of the colored pearls in the game. 
+### 学者
+触摸游戏中的 3 颗彩色珍珠。
 
-### Dragon Slayer
-Kill one of each of the following lizards: Green, Pink, Blue, White, Black and Yellow.
+### 屠龙者
+各击杀一只以下蜥蜴：绿蜥蜴、粉蜥蜴、蓝蜥蜴、白蜥蜴、黑蜥蜴与黄蜥蜴。

@@ -1,5 +1,5 @@
 ---
-title: Throw Double-Walljump / TDwalljump
+title: 投掷双蹬墙跳（TDwalljump）
 tags:
   - unintended
   - throw
@@ -7,27 +7,27 @@ tags:
   - variant
   - vanilla
 socialImage: embedHeaders/throwdoublewalljump_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 ![[throwdoublewalljump_header.gif]]
-## Description
-By inputting throw the frame after a [[walljump]], still holding towards the wall, it is possible regain the ability to wall-jump midair for 15 frames after the first.
+## 描述
+在[[walljump|蹬墙跳]]之后的下一帧输入投掷键，同时仍按住朝墙的方向，就能在第一次蹬墙跳之后的 15 帧内重新获得空中蹬墙跳的能力。
 
-## Notes
-
-
-## Performed from
-[[wallslide]]
-
-## Allows for
+## 备注
 
 
-## Chains to
+## 前置动作
+[[wallslide|墙面滑行]]
+
+## 可实现
+
+
+## 可接续至
 
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[throwdoublewalljump_0.gif]]
 ![[throwdoublewalljump_1.gif]]
 ![[throwdoublewalljump_2.gif]]

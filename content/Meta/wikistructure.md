@@ -1,32 +1,33 @@
 ---
-title: Wiki Structure
+title: 维基结构
 socialImage:
-socialDescription: One of the wikis in Rain World 3
+socialDescription: 《雨世界》维基之一
 ---
-If all you would like to do is edit the pages in the wiki, everything you need is in the `content` folder. Open `content` as a vault in obsidian and go to town.
+如果你只想编辑维基里的页面，那么你需要的东西全都在 `content` 文件夹里。把 `content` 作为仓库（vault）在 Obsidian 中打开即可开始。
 
-If you are adding new pages to the wiki or changing header gifs for pages, it is very important that you add the new header gif to `static/embedHeaders` as this is where all of the references for embed images come from!
+如果你要新增页面或更换页面的头部 gif，请务必把新的头部 gif 放进 `static/embedHeaders`，因为所有预览图的引用都来自这里！
 
-If you want to preview your changes, things get a bit more technical but you can skip the next couple paragraphs and go to [[#Building the wiki locally]].
+如果你想预览自己的改动，事情会稍微技术性一些，你可以跳过接下来两段，直接看[[#本地构建维基]]。
 
-## Important Quartz things
-The next part is a lot more technical but it explains the inner workings of the wiki.
+## Quartz 相关要点
+接下来这部分技术性更强，但会解释维基的内部运作方式。
 
-The wiki is built using [Quartz](https://quartz.jzhao.xyz/) which takes the vault of markdown files and converts them into web pages. At the root of the `wiki` repository there are a few things to focus on:
-1. The `content` folder, this is where all of the pages that become the site end up
-2. The `quartz` folder, this is where all of the inner workings for quartz are housed, most notably `quartz/static` (where all static site images are held; so embeds and the favicon) and `quartz/styles` (where all the css for styling the wiki can be found, you will only ever need to edit `custom.scss`)
-3. `quartz.config.ts`, this is where the two themes (light and dark) for the site are declared as well as fonts and broader page information as well as plugins (the magic sauce of Quartz that gives us like, everything cool about the pages)
-4. `quartz.layout.ts`, rarely needs touching but has the footer links
+本维基由 [Quartz](https://quartz.jzhao.xyz/) 构建，它把 Markdown 仓库转换为网页。在 `wiki` 仓库根目录中，有几处需要重点关注：
+1. `content` 文件夹，所有最终成为站点的页面都在这里
+2. `quartz` 文件夹，Quartz 的所有内部实现都在这里，其中最值得注意的是 `quartz/static`（存放所有站点静态图片，即预览图与 favicon）与 `quartz/styles`（存放维基的全部样式 css，你通常只需要编辑 `custom.scss`）
+3. `quartz.config.ts`，这里声明站点的两套主题（亮色与暗色）、字体与整体页面信息，以及各种插件（正是 Quartz 的"魔法配方"，页面所有酷炫之处都来自它们）
+4. `quartz.layout.ts`，很少需要改动，其中包含页脚链接
 
-The keen eyed of you will notice the hints of Node around the place. Quartz comes packaged with several incredibly useful commands for syncing changes with the main repository as well as building and locally testing the wiki (THIS IS SUPER COOL!).
+眼尖的你大概会注意到到处都是 Node 的痕迹。Quartz 自带若干极其实用的命令，可用于与主仓库同步改动，以及在本地构建并测试维基（这非常酷！）。
 
-## Building the wiki locally
-If you want to go beyond editing the pages in the wiki, or if you want to preview your page changes locally, you'll first need both [Node](https://nodejs.org/en) (version 22 at least) and npm (version 10.9.2 at least, this should come as part of Node).
+## 本地构建维基
+如果你想做的不仅是编辑维基页面，或者想在本地预览页面改动，你首先需要 [Node](https://nodejs.org/en)（至少 22 版）与 npm（至少 10.9.2 版，通常随 Node 一并安装）。
 
-Once you have those two pieces of software, you'll need to open the root `wiki` folder in a terminal, if you are on Windows, open the folder in file explorer, right click the background and press open in terminal. If you are on Linux, I trust you can find your way there.
+装好这两个软件后，需要在终端中打开仓库根目录 `wiki` 文件夹；如果你在 Windows 上，可以在文件资源管理器中打开该文件夹，在空白处右键并选择"在终端中打开"。如果你用 Linux，我相信你能找到办法。
 
-Inside the terminal, type `npm i`. This will install all of the packages you need to truly build Quartz.
-Once that is done, you can type `npx quartz build --serve` and this will build the website locally whereupon you can then open `http://localhost:8080/` in any browser to see the site.
+在终端中输入 `npm i`。这会安装真正构建 Quartz 所需的全部依赖包。
+完成后输入 `npx quartz build --serve`，就会在本地构建网站，之后你可以在任意浏览器中打开 `http://localhost:8080/` 查看站点。
 
-## Using Quartz to sync
-Quartz also has commands that interface with Git directly. `npx quartz sync` (once you have run `npm -i`) will push all of your changes to Github without much effort.
+## 用 Quartz 同步
+Quartz 也有直接与 Git 交互的命令。`npx quartz sync`（在运行过 `npm -i` 之后）可以轻松把你的所有改动推送到 GitHub。
+

@@ -1,5 +1,5 @@
 ---
-title: Flip Grapple
+title: 空翻抓取
 tags:
   - unintended
   - creature
@@ -7,26 +7,26 @@ tags:
   - variant
   - vanilla
 socialImage: embedHeaders/slide_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
-## Description
+## 描述
 
 
-## Notes
+## 备注
 
 
-## Performed from
+## 前置动作
 
 
-## Allows for
+## 可实现
 
 
-## Chains to
+## 可接续至
 
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[flipgrapple_0.gif]]
 ![[flipgrapple_1.gif]]
 ![[flipgrapple_2.gif]]

@@ -1,31 +1,31 @@
 ---
-title: Tunnel-Exit-Boost
+title: 隧道出口加速
 tags:
   - intended
   - tunnel
   - move
   - vanilla
 socialImage:
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
-## Description
-It is possible to negate the end-lag of a [[tunnelboost]] by performing the move such that slugcat exits the tunnel, becoming airborn during it. A tunnel-boost doesn't set jump-boost, and so this move can be greatly improved using [[jumpstore|jumpstorage]].
+## 描述
+只要在做[[tunnelboost|隧道加速]]时让蛞蝓猫钻出隧道、并在过程中离地，就能抵消它的收尾僵直。隧道加速不会设置 jump-boost，因此该动作可以靠[[jumpstore|储跳]]大幅增强。
 
-## Notes
-
-
-## Performed from
-[[tunnelboost]]
-
-## Allows for
+## 备注
 
 
-## Chains to
-[[momentumhop]]
+## 前置动作
+[[tunnelboost|隧道加速]]
+
+## 可实现
+
+
+## 可接续至
+[[momentumhop|动量小跳]]
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[tunnelexitboost_0.gif]]
 ![[tunnelexitboost_1.gif]]
 ![[tunnelexitboost_2.gif]]

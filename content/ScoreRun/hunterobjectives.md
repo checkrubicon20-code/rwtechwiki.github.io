@@ -1,23 +1,23 @@
 ---
-title: Hunter Objectives
+title: 猎手目标
 tags:
   - score
   - spoilers
 socialImage: 
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
-During a playthrough of [[huntermode|Hunter Mode]], there are three main objectives that can be completed. Each one of them will [[scorecalculation|reward points]] at the end of the run.
+在游玩[[huntermode|猎手模式]]的过程中，有三个主要目标可以完成。每一个都会在流程结束时[[scorecalculation|给予分数]]。
 
-## Helped Five Pebbles
-- Rank: 40 points
-This objective is completed when Hunter is seen by Pebbles, in his room, while holding the Green Neuron. A hibernation is also required to save the progress. Completing the objective is not related to receiving the extra cycles from Five Pebbles.
-It is also worth mentioning that swallowing the Neuron immediately after Pebbles returns it to the player can lead to the [[neuronduplication|Neuron duplication glitch]]. It is recommended to wait until Hunter has left their chamber to ingest it.
+## 帮助了五卵石
+- 分值：40 分
+当猎手携带绿色神经元、在五卵石的房间里被卵石看见时，该目标即完成。此外还需要休眠一次以保存进度。完成该目标与从五卵石处获得额外雨循环没有关系。
+另外值得一提的是，在卵石把神经元交还给玩家后立刻吞下它，可能会导致[[neuronduplication|神经元复制漏洞]]。建议等猎手离开其房间后再吞下。
 
-## Delivered Payload
-- Rank: 100 points
-This objetive is completed when precisely when the Green Neuron is going towards Looks to the Moon. Basically, this means Hunter is in the same screen as Moon and the neuron is no longer in their hand or stomach, but instead has been floating and went towards the iterator. It is not necessary to watch the entire revival cutscene, but hibernating afterwards to save is required.
-Taking the Neuron during this sequence and swallowing it can lead to the [[infintecycleglitch|infinite cycle glitch]].
+## 送达货物
+- 分值：100 分
+当绿色神经元正交向望月（Looks to the Moon）时，该目标即完成。基本上就是说，猎手与月亮处于同一屏幕，且神经元已不在其手中或胃里，而是漂浮着飞向迭代器。不必看完整个复活过场，但之后必须休眠以保存进度。
+在该过程中拿起神经元并吞下，可能会导致[[infintecycleglitch|无限循环漏洞]]。
 
-## Ascended
-- Rank: 300 points
-This objective is completed when Hunter ascends. This means finishing the game by meeting with the Void Worm in Depths.
+## 已飞升
+- 分值：300 分
+当猎手飞升时该目标即完成。也就是在深渊与虚空蠕虫相遇并以此结束游戏。

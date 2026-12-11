@@ -1,5 +1,5 @@
 ---
-title: Slide
+title: 滑行
 tags:
   - fundamentals
   - intended
@@ -8,51 +8,51 @@ tags:
   - initiator
   - vanilla
 socialImage: embedHeaders/slide_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 <div class="hidden-alts">
 dash
 </div>
 
 ![[slide_header.gif]]
-## Description
-It is possible to slide by pressing down, forwards and jump at roughly the same time, jump can delayed but not pressed early. This animation lasts 17 ticks by holding forward throughout and has several windows throughout its duration to chain to other moves.
+## 描述
+大致同时按下向下键、前进方向与跳跃键即可滑行；跳跃键可以稍晚按下，但不能提前。若全程按住前进方向，这段动画会持续 17 刻，期间存在多个可以接续其他动作的窗口。
 
-## Notes
-There is a window to [[slideinstantpounce]] or [[slideinstantspin]] by pressing jump on tick 3.
+## 备注
+在第 3 刻按跳跃键，可以进入[[slideinstantpounce|滑行瞬间飞扑]]或[[slideinstantspin|滑行瞬间翻转]]的窗口。
 
-There is a window to [[slidepounce]] or [[slidespin]] by pressing jump during ticks 14 through 16.
+在第 14 至 16 刻按跳跃键，可以进入[[slidepounce|滑扑]]或[[slidespin|滑翻]]的窗口。
 
-There is a window to extend the slide into an [[extendedslide]] by throwing a weapon item backwards during ticks 11 through 16.
+在第 11 至 16 刻向后投掷武器类物品，可以把滑行延展为[[extendedslide|超级滑行]]。
 
-There is a window to [[slidethrow]] by throwing an item forwards during ticks 11 through 16.
+在第 11 至 16 刻向前投掷物品，可以[[slidethrow|滑行投掷]]。
 
-It is possible to perform [[slideparkour]] by pressing jump as the slide comes into contact with a wall.
+在滑行接触墙面的瞬间按跳跃键，可以做出[[slideparkour|滑行跑酷]]。
 
-After the first 3 tick of the slide, slugcat will be temporarily airborne, such that any [[jumpstore]] will be lost if the jump key is released or the move will fail due to burning the jump storage if the key is held.
+滑行开头的 3 刻之后，蛞蝓猫会暂时离地；因此此时若松开跳跃键，已有的[[jumpstore|储跳]]就会丢失；若继续按住跳跃键，则会因为把储跳消耗掉而导致该动作失败。
 
-If a slide crosses over a vertical tunnel entrance, it is possible to convert momentum downwards into the tunnel by tapping down. With correct timing, a jump upon entering the tunnel will give slugcat 8[[jumpstore|js]].
+如果滑行经过一个竖直隧道的入口，可以用轻点向下键的方式把动量转为向下进入隧道。时机正确时，进洞后起跳能给蛞蝓猫 8 点[[jumpstore|储跳]]。
 
-Similarly if the slide enters a ground level horizontal tunnel entrance, a well-timed jump will give slugcat 8[[jumpstore|js]].
+同样地，如果滑行进入一个位于地面高度的水平隧道入口，时机恰当的跳跃也能给蛞蝓猫 8 点[[jumpstore|储跳]]。
 
-It is also possible to begin a slide from the crouch state by inputting up, forward and jump for exactly 1 tick before switching to down, forward and jump. This allows for the slide to keep things like [[runstore]] and [[turnstore]] from a crouch position.
+也可以从蹲伏状态起手滑行：先输入上方向、前进与跳跃恰好 1 刻，再切换为向下、前进与跳跃。这样能让滑行保留蹲伏姿势下的[[runstore|奔跑存储]]与[[turnstore|急转存储]]等状态。
 
-A slide uses the bellySlide animation and [[rollcounter]] variable, which are applied on the 2nd tick of the slide due to the 1 tick jump input delay.
+滑行使用 bellySlide 动画与[[rollcounter|翻滚计数器]]变量；由于跳跃输入有 1 刻延迟，它们会在滑行的第 2 刻才被应用。
 
-## Performed from
-[[run]], [[stand]], [[rollslide]]
+## 前置动作
+[[run|奔跑]]、[[stand|站立]]、[[rollslide|翻滚接滑]]
 
-## Allows for
-[[slidethrow]]
+## 可实现
+[[slidethrow|滑行投掷]]
 
-## Chains to
- [[extendedslide]], [[slideinstantspin]], [[slideinstantpounce]], [[slidepounce]], [[slidespin]], [[slideparkour]]
+## 可接续至
+ [[extendedslide|超级滑行]]、[[slideinstantspin|滑行瞬间翻转]]、[[slideinstantpounce|滑行瞬间飞扑]]、[[slidepounce|滑扑]]、[[slidespin|滑翻]]、[[slideparkour|滑行跑酷]]
 
 ___
-# Gifs
-## Crouch Alternate
+# 动图
+## 蹲伏变式
 ![[slide_crouch.gif]]
-## Bulk
+## 合集
 ![[slide_0.gif]]
 ![[slide_1.gif]]
 ![[slide_2.gif]]

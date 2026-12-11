@@ -1,5 +1,5 @@
 ---
-title: Jump Creature-Fling / jumpCF
+title: 跳跃生物甩飞（jumpCF）
 tags:
   - unintended
   - creature
@@ -7,26 +7,26 @@ tags:
   - variant
   - vanilla
 socialImage: embedHeaders/jumpcreaturefling_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
-## Description
+## 描述
 
 
-## Notes
+## 备注
 
 
-## Performed from
+## 前置动作
 
 
-## Allows for
+## 可实现
 
 
-## Chains to
+## 可接续至
 
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[jumpcreaturefling_0.gif]]
 ![[jumpcreaturefling_1.gif]]
 ![[jumpcreaturefling_2.gif]]

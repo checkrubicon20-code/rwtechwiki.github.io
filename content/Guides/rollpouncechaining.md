@@ -1,6 +1,6 @@
 ---
-title: Roll Pounce Chaining
+title: 滚扑连段
 tags:
 socialImage: 
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---

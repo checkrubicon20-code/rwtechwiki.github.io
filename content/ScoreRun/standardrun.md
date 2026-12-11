@@ -1,8 +1,8 @@
 ---
-title: General Score Run Reference
+title: 得分流程通用参考
 tags:
   - score
   - spoilers
 socialImage: 
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---

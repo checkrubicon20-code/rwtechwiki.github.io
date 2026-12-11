@@ -1,5 +1,5 @@
 ---
-title: Pounce Creature-Fling / pounceCF
+title: 飞扑生物甩飞（pounceCF）
 tags:
   - unintended
   - creature
@@ -7,26 +7,26 @@ tags:
   - variant
   - vanilla
 socialImage:
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
-## Description
+## 描述
 
 
-## Notes
+## 备注
 
 
-## Performed from
+## 前置动作
 
 
-## Allows for
+## 可实现
 
 
-## Chains to
+## 可接续至
 
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[pouncecreaturefling_0.gif]]
 ![[pouncecreaturefling_1.gif]]
 ![[pouncecreaturefling_2.gif]]

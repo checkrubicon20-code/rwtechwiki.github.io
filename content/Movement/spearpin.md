@@ -1,5 +1,5 @@
 ---
-title: Spear-Pin
+title: 矛钉
 tags:
   - fundamentals
   - intended
@@ -9,31 +9,31 @@ tags:
   - move
   - vanilla
 socialImage: embedHeaders/spearpin_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 ![[spearpin_header.gif]]
-## Description
-It is possible to stick a creature to a wall, floor or ceiling by [[throw|throwing]] a spear at its chunk towards the surface.
+## 描述
+把矛朝生物的判定块、朝着某个表面[[throw|投掷]]出去，就能把该生物钉在墙面、地面或天花板上。
 
-## Notes
-
-
-## Performed from
-[[throw]]
-
-## Allows for
+## 备注
 
 
-## Chains to
+## 前置动作
+[[throw|投掷]]
+
+## 可实现
+
+
+## 可接续至
 
 
 ___
-# Gifs
-## Down-Throw Alternate
-[[downthrow]]
+# 动图
+## 下投变式
+[[downthrow|下插矛]]
 ![[spearpin_down0.gif]]
 ![[spearpin_down1.gif]]
-## Bulk
+## 合集
 ![[spearpin_0.gif]]
 ![[spearpin_1.gif]]
 ![[spearpin_2.gif]]

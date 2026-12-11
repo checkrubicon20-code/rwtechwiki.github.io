@@ -1,47 +1,47 @@
 ---
-title: Official Score Run Rules
+title: 官方得分流程规则
 tags:
   - score
   - spoilers
-socialImage: 
-socialDescription: One of the moves in Rain World 3
+socialImage:
+socialDescription: 《雨世界》身法之一
 ---
-To submit a score to the official leaderboards, there are some rules that should be followed during gameplay.
+若要向官方排行榜提交分数，在游玩过程中需要遵守一些规则。
 
-These rules are not definitive and are subject to change in the future.
+这些规则并非最终定论，日后可能会发生改动。
 
-## Rule History
-Before stating the rules themselves, it's important to note that for a long time, there were no strictly-defined rules. Score Running was pioneered by three players (Wobbles, RobLttM and Lugiacrus) which had unspoken rules between them and therefore no documentation was available. 
+## 规则历史
+在列出规则本身之前，有必要说明的是：很长一段时间内并没有严格定义的规则。得分流程是由三位玩家（Wobbles、RobLttM 与 Lugiacrus）开创的，他们之间只有口口相传的默契规则，因此没有留下任何文档。
 
-As hunting became more popular and an effort was made to document strategies, so came the need to establish rules more clearly for new runners. Icetoblerones wrote down the [WIP Rain World Score Run Guide](https://docs.google.com/document/d/1_fP-85obaupjDmyc-vxLm72vUR4bxcdgKDclxfP_EOs/edit?usp=sharing) with a reasonably concise set of rules, which will be partially transcribed on this note.
+随着猎手玩法愈发流行，以及人们在记录策略上投入了精力，为新加入的跑者更清晰地确立规则也就变得必要。Icetoblerones 写下了[《雨世界得分流程指南》（WIP）](https://docs.google.com/document/d/1_fP-85obaupjDmyc-vxLm72vUR4bxcdgKDclxfP_EOs/edit?usp=sharing)，其中列出的一套规则相当简明，本篇会部分转录其中的内容。
 
-## Preamble to rule definition
-Score running is an exercise in superiority over a game that is designed to be brutally difficult and unforgiving. While the technical objective is to raise the score to the maximum, using exploits that avoid the game’s difficulty or distort the gameplay are not in “the spirit of the run” and the expert runners have agreed to not use such strategies.
+## 规则定义的前言
+得分流程是一场针对一款刻意做得极其严酷、毫不留情的游戏的"碾压"练习。虽然技术上的目标是尽可能提高分数，但利用漏洞去规避游戏难度或扭曲玩法并不符合"这次流程的精神"，资深跑者们已达成共识：不使用这类策略。
 
-An easy example for this are the neurons in Five Pebbles. These neurons can be consumed seemingly infinitely for infinite score which will defeat any other (more enjoyable strategy) if a player is stubborn enough.
+一个简单的例子是五卵石（Five Pebbles）里的神经元。这些神经元似乎可以被无限食用，从而获得无限分数；只要玩家足够固执，它就能压过其他任何（更有趣的）策略。
 
-An additional concept worth mentioning is that the starvation mechanic in the game is exploitable in several ways. Some specific examples of exploits are allowed in the run because they are still challenging to complete and require “playing the game.”
+另一个值得提及的概念是：游戏中的饥饿机制在多个方面都可被利用。某些具体的漏洞利用在流程中是被允许的，因为它们完成起来仍有挑战性，并且需要"真的在玩游戏"。
 
-## Rules
-### General Guidelines
-- A Score Run is a test of skill for traditional Rain World gameplay.
-- All runs should be submitted with a full screenshot of the 'statistics' screen.
-- Runs with a score above 50k must be recorded in video and made available somewhere for evaluation.
-- Starving is not allowed unless a rule states otherwise.
+## 规则
+### 通用准则
+- 得分流程是对传统《雨世界》玩法的技术考验。
+- 所有流程提交时都应附上"统计"界面的完整截图。
+- 分数超过 50k 的流程必须以视频形式录制，并在某处公开以供评估。
+- 除非规则另有说明，否则不允许饥饿。
 
-### Specific Rules
-- No modifications to the game are permitted. Current PC version is 1.5. Consoles’ version is 1.8.
-- No reading the save file to reveal hidden information. Using the [Hunter Tracker](https://jaclynonacloud.github.io/rainworld-tracker/) is allowed.
-- No quitting, especially before the end of the 30 second grace period. Deaths should be taken instead of quits in these cases. This avoids karma caching, and waiting for good cycle lengths.
-- No infinite points strategies (Five Pebbles exploit).
-- No [[deathduplication|kill-duplication glitch]].
+### 具体规则
+- 不允许对游戏做任何修改。当前 PC 版本为 1.5，主机版本为 1.8。
+- 不允许读取存档文件以获取隐藏信息。允许使用[猎手追踪器](https://jaclynonacloud.github.io/rainworld-tracker/)。
+- 不允许退出游戏，尤其是在 30 秒宽限期结束之前。这些情况下应当选择死亡而不是退出。这样可以避免业力缓存，以及等待理想雨循环长度的行为。
+- 不允许无限得分策略（五卵石漏洞）。
+- 不允许[[deathduplication|击杀复制漏洞]]。
 
-### Starving Rules
-- A starve is permissible to activate the double spawn glitch.
-- A starve may be taken, if an echo is taken on the following cycle to gain Passage progress in Saint, Monk, Wanderer, or Friend. 
-- Any passage progress that occurs on a starve cycle, which results in death, must be repeated on a valid cycle (e.g. yellow lizard kill for Dragon Slayer, Wanderer pips). 
-- No auxiliary passage progress (Wanderer regions, Dragon Slayer Yellow, etc) is allowed before cycle 13. I.E. no advantage from dying on starve to gain the Survivor passage early. Some passages such as Outlaw or Hunter are allowed.
-- No intentional deaths on starve cycles.
+### 饥饿相关规则
+- 为触发双生（double spawn）漏洞，允许饥饿。
+- 若下一个雨循环会去会见回响，以获取圣徒、僧侣、漂泊者或朋友的通道进度，则允许饥饿。
+- 在饥饿雨循环中取得、但随后以死亡告终的任何通道进度，必须在合规的雨循环中重新完成（例如为"屠龙者"击杀黄蜥蜴、漂泊者的进度格）。
+- 在雨循环 13 之前不允许取得任何辅助通道进度（漂泊者的区域、屠龙者的黄蜥蜴等）。也就是说，不能通过在饥饿时死亡来提前获取生还者通道而获益。亡命徒或猎手等部分通道是允许的。
+- 不允许在饥饿雨循环中故意死亡。
 
-## Current leaderboards
-The current leaderboards are available [here](https://docs.google.com/document/d/1-4e_coQFiKok5UAmI9e_AXSGvITqZ9HTeH6n380SZXY/). This document also contains relevant run history and the single-cycle leaderboards.
+## 当前排行榜
+当前排行榜可在[此处](https://docs.google.com/document/d/1-4e_coQFiKok5UAmI9e_AXSGvITqZ9HTeH6n380SZXY/)查看。该文档还包含相关的流程历史与单雨循环排行榜。

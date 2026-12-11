@@ -1,100 +1,114 @@
 ---
-title: Saint and monk Passages as Hunter
+title: 以猎手完成僧侣与圣徒通道
 tags:
   - score
   - spoilers
-socialImage: 
-socialDescription: One of the moves in Rain World 3
+socialImage:
+socialDescription: 《雨世界》身法之一
 ---
-During Score Runs, the player is always trying to maximize the amount of kills during each cycle, so spending 5 and 6 cycles doing the Monk and Saint Passages - respectively - can significantly lower the final score. To avoid this, most runs will use the [[passagestorage|passage storage glitch]] to get both Passages at the same time, without wasting any cycles and also getting some Wanderer progress.
+在得分流程中，玩家总是在设法最大化每个雨循环的击杀数，因此分别花上 5 个和 6 个雨循环去完成僧侣与圣徒通道，会明显拉低最终得分。为避免这种情况，大多数流程会使用[[passagestorage|通道存储漏洞]]，在不浪费任何雨循环的同时取得这两个通道，并顺带积累一些漂泊者进度。
 
-As explained in in the [[passages|Passages]] page, achieving Monk means eating only "vegetarian" food for 5 cycles, while achieving Saint requires spending 6 cycles without harming any other creature.
+正如[[passages|通道]]页面所述，达成僧侣意味着连续 5 个雨循环只吃"素食"食物，而达成圣徒则要求连续 6 个雨循环不伤害其他任何生物。
 
-## Starting conditions
-It doesn't matter too much at what point in a run the player decides to start doing the Saint/Monk cycles. As long as Hunter has the ability to meet echoes and the Survivor Passage has already been completed, hibernating while fulfilling the Passages' conditions will start Saint/Monk progress. It is also worth noting that Hunter does not need to priorly go to an Echo's location to "prime it" like Survivor does.
+## 起始条件
+玩家决定在流程的哪个时间点开始做圣徒／僧侣雨循环，其实关系不大。只要猎手具备会见回响的条件，且生还者通道已经完成，那么在这些通道的条件得到满足时休眠，就会开始累积圣徒／僧侣进度。另外值得注意的是，猎手不需要像生还者那样事先前往回响所在的位置去"预热"它。
 
-Currently, the optimal shelter to start the Saint/Monk cycles is the upper one in Industrial Complex, HI_S05. You'll want to hibernate in this shelter with 2 objects stored in it: a "vegetarian" food and a King Vulture mask. For the first item, there are easy blue fruits no more then two rooms away, in HI_C11 and HI_A11 - or alternatively, a neuron from Five Pebbles can be brought along. For the second item, please read the [[vulturehunting|vulture hunting guide]] or the [[vulturecheese|vulture cheesing page]].
+目前开始圣徒／僧侣雨循环的最佳避难所是工业区上方的那个，即 HI_S05。你需要在这个避难所里存好 2 个物品后再休眠：一份"素食"食物与一个秃鹫王面具。第一件物品方面，两个房间外就有很容易取到的蓝果，位于 HI_C11 与 HI_A11——另一种选择是从五卵石（Five Pebbles）带一颗神经元过来。第二件物品请参阅[[vulturehunting|猎杀秃鹫指南]]或[[vulturecheese|秃鹫取巧页面]]。
 
-## The loop
-As explained in the [[passagestorage|passage storage page]], dying or meeting an Echo in a starve cycle will keep the Passage progress of the previous cycle, even though the game returns to the beginning of said previous cycle. 
-So to get both the Monk and the Saint Passages without losing a single cycle, the player will repeat the following loop:
+## 循环流程
+正如[[passagestorage|通道存储页面]]所述，在饥饿雨循环中死亡或会见回响，会保留上一个雨循环的通道进度，即使游戏会回到该上一雨循环的开头。
+因此，为了不损失任何一个雨循环就同时拿到僧侣与圣徒通道，玩家需要重复下面这个循环：
 
 ![[saintmonk_tutorial_final.png]]
 
-1. Wake up in "cycle N".
-2. Spend the whole cycle without harming any creatures and eat one "vegetarian" food (generally the one you stored in the shelter), but do not eat to full.
-3. Starve, 'saving' passage progress.
-4. Wake up in "cycle N-1".
-5. Play the cycle normally, going towards an Echo. Fix the starve if necessary.
-6. Meet an Echo and automatically return to step 1.
+1. 在"雨循环 N"醒来。
+2. 整个雨循环都不伤害任何生物，并吃一份"素食"食物（一般就是你在避难所里存好的那份），但不要吃到满。
+3. 饥饿，把通道进度"保存"下来。
+4. 在"雨循环 N-1"醒来。
+5. 正常游玩这个雨循环，朝一个回响前进。必要时解除饥饿状态。
+6. 会见回响，并自动回到第 1 步。
 
-Since dying while starving [[scorerunrules|is forbidden in a Score Run]], the player should always end these "loop cycles" by meeting an Echo. In the case of accidental death, the player will have to repeat whatever they did to obtain Passage progress in "cycle N", as stated by the rules.
+由于在饥饿时死亡[[scorerunrules|在得分流程中被禁止]]，玩家应当始终通过会见回响来结束这些"循环雨循环"。若不慎死亡，按照规则要求，玩家必须在合规的雨循环中重新完成"雨循环 N"里为取得通道进度所做的一切。
 
-## Standard Echo routes
-The following routes are the most common ones used during Score Runs. This is because they are easier or more efficient. Most of the routes also get Wanderer Passage progress by hibernating in previously unvisited regions.
+## 标准回响路线
+以下路线是得分流程中最常用的几条，因为它们更简单或更高效。大多数路线还会通过在未曾到访的区域休眠来取得漂泊者通道进度。
 
-### HI > CC > UW > Wall Echo (UW_A14)
-This route is pretty straight forward. It requires going through Chimney Canopy and half of the Wall without harming any creatures. Starving at UW_S03, the higher Wall shelter, allows for an optional starve fix with the white lizards from UW_F01. It also achieves the Exterior Wanderer pip.
+### HI > CC > UW > 高墙回响（UW_A14）
+这条路线相当直接。它要求在不伤害任何生物的情况下穿过烟囱天棚与高墙的一半路程。在 UW_S03（高墙较高的那个避难所）饥饿，可以选择用 UW_F01 的白蜥蜴来解除饥饿。这条路线同时还能取得外墙（The Exterior）的漂泊者进度格。
 
-The trickiest part of this route is probably UW_J01, since it's a very big room filled with cyan lizards. Using [[orbskip]] can be helpful to outspeed them.
+这条路线中最棘手的地方大概是 UW_J01，因为那是一个挤满青蜥蜴的非常大的房间。使用[[orbskip|轨道跳过]]有助于跑赢它们。
 
-Example route:
-```HI_S05 > HI_A10 > HI_C11 > GATE_HI_CC > CC_A16 > CC_C08 > CC_B06 > CC_B05 > CC_B08 > CC_A15 > CC_C07 > CC_A06 > CC_H01 > GATE_CC_UW > UW_D07 > UW_D01 > UW_A01 > UW_J01 > UW_A02 > UW_E01 > UW_A13 > UW_S03 (starve) > UW_A13 > UW_F01 > UW_A12 > UW_A14```
+示例路线：
+```
+HI_S05 > HI_A10 > HI_C11 > GATE_HI_CC > CC_A16 > CC_C08 > CC_B06 > CC_B05 > CC_B08 > CC_A15 > CC_C07 > CC_A06 > CC_H01 > GATE_CC_UW > UW_D07 > UW_D01 > UW_A01 > UW_J01 > UW_A02 > UW_E01 > UW_A13 > UW_S03 (starve) > UW_A13 > UW_F01 > UW_A12 > UW_A14
+```
 
-### HI > SU > LF > Farm Arrays Echo (LF_B01)
-This route is the easier one to get the Farm Arrays Wanderer pip. It involves crossing both Industrial Complex and Outskirts without harming any creatures, followed by a starve in the lower Farm Arrays shelter, LF_S05. This route has a very easy starve fix with the popcorn plant in LF_A14, but it is also optional since the Echo is only a few rooms away and there are generally no dangerous creatures nearby.
+### HI > SU > LF > 农场阵列回响（LF_B01）
+这条路线是取得农场阵列漂泊者进度格更容易的一条。它要在不伤害任何生物的情况下穿过工业区与郊区，然后在农场阵列下方的避难所 LF_S05 饥饿。这条路线的饥饿很容易用 LF_A14 的爆米花植物解除，不过这也可选，因为回响就在几个房间之外，且附近通常没有危险的生物。
 
-It's important to remember that there is a toll just before the Farm Arrays gate. Luckily, there is a pearl that is easy to get in HI_B08.
+要记住，农场阵列的大门之前有一个收费站。幸运的是，HI_B08 有一颗很容易拿到的珍珠。
 
-Example route:
-```HI_S05 > HI_A10 > HI_B06 > HI_C04 > HI_B08 (pearl) > HI_C02 > HI_A07 > HI_B04 > GATE_SU_HI > SU_B13 > SU_A33 > SU_A20 > SU_A29 > SU_B02 > SU_A12 > SU_B06 > SU_B05 > SU_A07 > SU_C02 > SU_A45 > GATE_LF_SU > LF_A14 > LF_S05 (starve) > LF_A14 (fix) > LF_D04 > LF_A11 > LF_A12 > LF_B01```
+示例路线：
+```
+HI_S05 > HI_A10 > HI_B06 > HI_C04 > HI_B08 (pearl) > HI_C02 > HI_A07 > HI_B04 > GATE_SU_HI > SU_B13 > SU_A33 > SU_A20 > SU_A29 > SU_B02 > SU_A12 > SU_B06 > SU_B05 > SU_A07 > SU_C02 > SU_A45 > GATE_LF_SU > LF_A14 > LF_S05 (starve) > LF_A14 (fix) > LF_D04 > LF_A11 > LF_A12 > LF_B01
+```
 
-### HI > CC > SI > Sky Islands Echo (SI_B11)
-This route involves crossing both Chimney Canopy and Sky Islands without harming any creatures, but there are two reasonable shelters that can be used for the starve. Starving in the eastern shelter, SI_S05, means not having to travel most of Sky Islands under the Saint restrictions and having a relatively safe starve fix using the squidcadas from SI_D01. However, starving in the western shelter, SI_S04, provides a safer walk to the Echo that needs no starve fix.
+### HI > CC > SI > 天空群岛回响（SI_B11）
+这条路线要在不伤害任何生物的情况下穿过烟囱天棚与天空群岛，但有两个可用的避难所可以用于饥饿。在东侧的避难所 SI_S05 饥饿，意味着不必在圣徒的限制下走完天空群岛的大部分路程，并且可以用 SI_D01 的蝉乌贼来相对安全地解除饥饿。而在西侧的避难所 SI_S04 饥饿，则能更安全地走到回响处，且无需解除饥饿。
 
-To cross Sky Islands while keeping a vulture mask, it's useful to know [[twohandglitch|how to do the two-hand glitch]]. This route achieves the Sky Islands Wanderer pip.
+在保留秃鹫面具的情况下穿越天空群岛，了解[[twohandglitch|如何做出双手漏洞]]会很有帮助。这条路线能取得天空群岛的漂泊者进度格。
 
-Example route:
-```HI_S05 > HI_A10 > HI_C11 > GATE_HI_CC > CC_A16 > CC_C08 > CC_B06 > CC_B05 > CC_B08 > CC_A15 > CC_C07 > CC_A06 > CC_C09 > GATE_SI_CC > SI_D03 > SI_B01 > SI_C03 > SI_D01 > SI_C04 > SI_C01 > SI_C02 > SI_A18 > SI_S04 (starve) > SI_A18 > SI_C05 > SI_A28 > SI_D06 > SI_B11```
+示例路线：
+```
+HI_S05 > HI_A10 > HI_C11 > GATE_HI_CC > CC_A16 > CC_C08 > CC_B06 > CC_B05 > CC_B08 > CC_A15 > CC_C07 > CC_A06 > CC_C09 > GATE_SI_CC > SI_D03 > SI_B01 > SI_C03 > SI_D01 > SI_C04 > SI_C01 > SI_C02 > SI_A18 > SI_S04 (starve) > SI_A18 > SI_C05 > SI_A28 > SI_D06 > SI_B11
+```
 
-### HI > GW > SL > SH > Shaded Citadel Echo (SH_A08)
-This is one of the hardest Echo routes in the run and it generally requires a very lengthy cycle. It consists of traveling through most of Industrial Complex and the entirety of both Garbage Wastes and Shoreline without harming any creatures, finally starving on SL_S02. From there, the starve can be fixed on the popcorn plant in SL_C11 and then the journey to the Echo in SH_A08 is generally less troublesome. This route achieves the Shoreline Wanderer pip.
+### HI > GW > SL > SH > 阴影城堡回响（SH_A08）
+这是流程中最难的回响路线之一，通常需要一个非常长的雨循环。它要在不伤害任何生物的情况下穿过工业区的大部分、以及垃圾荒原与海岸线的全部区域，最后在 SL_S02 饥饿。从那里可以用 SL_C11 的爆米花植物解除饥饿，之后前往 SH_A08 回响的路程通常就没那么麻烦了。这条路线能取得海岸线的漂泊者进度格。
 
-There a Scavenger Toll that needs to be crossed in Garbage Wastes, however a pearl is generally available two rooms before it, in GW_A22. Knowing [[twohandglitch|how to do the two-hand glitch]] is also beneficial for the Shoreline section.
+垃圾荒原中有一个需要穿过的拾荒者收费站，不过珍珠通常就在它前两个房间处，即 GW_A22。了解[[twohandglitch|如何做出双手漏洞]]对海岸线部分同样有益。
 
-Example route:
-```HI_S05 > HI_A10 > HI_B06 > HI_C04 > HI_A25 > HI_A16 > HI_A17 > HI_A18 > HI_C05 > HI_A06 > HI_A24 > HI_A19 > GATE_HI_GW > GW_B01 > GW_A01 > GW_A05 > GW_A08 > GW_A06 > GW_A07 > GW_A10 > GW_D01 > GW_B03 > GW_C02 > GW_A13 > GW_B06 > GW_A22 (pearl) > GW_A23 > GW_C11 > GW_C04 > GW_B08 > GATE_GW_SL > SL_A08 > SL_C12 > SL_F01 > SL_C02 > SL_D06 > SL_B01 > SLC01 > SL_A02 > SL_B02 > SL_C11 > SL_S02 (starve) > GATE_SH_SL > SL_C11 (fix) > GATE_SH_SL > SH_C13 > SH_E05 > SH_A04 > SH_B04 > SH_A23 > SH_A09 > SH_A08```
+示例路线：
+```
+HI_S05 > HI_A10 > HI_B06 > HI_C04 > HI_A25 > HI_A16 > HI_A17 > HI_A18 > HI_C05 > HI_A06 > HI_A24 > HI_A19 > GATE_HI_GW > GW_B01 > GW_A01 > GW_A05 > GW_A08 > GW_A06 > GW_A07 > GW_A10 > GW_D01 > GW_B03 > GW_C02 > GW_A13 > GW_B06 > GW_A22 (pearl) > GW_A23 > GW_C11 > GW_C04 > GW_B08 > GATE_GW_SL > SL_A08 > SL_C12 > SL_F01 > SL_C02 > SL_D06 > SL_B01 > SLC01 > SL_A02 > SL_B02 > SL_C11 > SL_S02 (starve) > GATE_SH_SL > SL_C11 (fix) > GATE_SH_SL > SH_C13 > SH_E05 > SH_A04 > SH_B04 > SH_A23 > SH_A09 > SH_A08
+```
 
-### HI > SU > LF > SB > Subterranean Echo (SB_A10)
-This route is more open-ended then the previous ones, but it can still be quite challenging and heavily luck dependant. It requires travelling peacefully through Industrial Complex, Outskirts and around half of Farm Arrays, however there are two commonly used shelters for the starve.
+### HI > SU > LF > SB > 地下回响（SB_A10）
+这条路线比前面几条更开放，但仍然相当有挑战性，且十分依赖运气。它要求和平地穿过工业区、郊区以及农场阵列的大约一半，不过有两个常用避难所可用于饥饿。
 
-The first option is starving on LF_S03. This shelter has the benefit of having a generally easy Mont/Saint cycle, but the starve fix can be quite troublesome, since the centipedes in LF_B04 are not enough to fill of of Hunter's food pips. This means a wolf spider or red spider will have to be killed and consumed in LF_D06.
+第一个选择是在 LF_S03 饥饿。这个避难所的好处是僧侣／圣徒雨循环通常比较好过，但解除饥饿相当麻烦，因为 LF_B04 的蜈蚣不足以填满猎手的一格食物。这意味着需要在 LF_D06 击杀并吃掉一只狼蛛或红蜘蛛。
 
-The second option is starving on LF_S01. This generally aims to compensate a shorter Saint/Monk cycle and using the flood to get to the top part of LF_D06. It is then possible to fix the starve using the centipedes that spawn in that same room with the sporepuffs.
+第二个选择是在 LF_S01 饥饿。这种做法一般是为了弥补较短的圣徒／僧侣雨循环，并借助洪水到达 LF_D06 的上半部分。随后可以用同一个房间里与孢子球一同生成的蜈蚣来解除饥饿。
 
-Just like the route to the Farm Arrays Echo, getting a pearl in HI_B08 is recommended to cross the Outskirts Scavenger Toll.
+与前往农场阵列回响的路线一样，建议在 HI_B08 拿到珍珠，以便穿过郊区的拾荒者收费站。
 
-Example route:
-```HI_S05 > HI_A10 > HI_B06 > HI_C04 > HI_B08 (pearl) > HI_C02 > HI_A07 > HI_B04 > GATE_SU_HI > SU_B13 > SU_A33 > SU_A20 > SU_A29 > SU_B02 > SU_A12 > SU_B06 > SU_B05 > SU_A07 > SU_C02 > SU_A45 > GATE_LF_SU > LF_A14 > LF_D04 > LF_B05 > LF_B03 > LF_C01 > LF_B02 > LF_D01 > LF_E01 > LF_D02 > LF_D06 > LF_A01 > LF_E05 > LF_B04 > LF_S03 (starve) > LF_D06 (fix) > LF_A05 > LF_J01 > LF_C03 > GATE_LF_SB > SB_F03 > SB_A10```
+示例路线：
+```
+HI_S05 > HI_A10 > HI_B06 > HI_C04 > HI_B08 (pearl) > HI_C02 > HI_A07 > HI_B04 > GATE_SU_HI > SU_B13 > SU_A33 > SU_A20 > SU_A29 > SU_B02 > SU_A12 > SU_B06 > SU_B05 > SU_A07 > SU_C02 > SU_A45 > GATE_LF_SU > LF_A14 > LF_D04 > LF_B05 > LF_B03 > LF_C01 > LF_B02 > LF_D01 > LF_E01 > LF_D02 > LF_D06 > LF_A01 > LF_E05 > LF_B04 > LF_S03 (starve) > LF_D06 (fix) > LF_A05 > LF_J01 > LF_C03 > GATE_LF_SB > SB_F03 > SB_A10
+```
 
-### HI > CC > Chimney Canopy Echo (CC_C12)
-This is a very simple route compared to the other ones. It involves starving in the same shelter you normally start in, HI_S05, then fixing your starve in Industrial Complex with the popcorn plant in HI_B09 and climbing up to the Chimney Canpy Echo in CC_C12.
+### HI > CC > 烟囱天棚回响（CC_C12）
+与其他路线相比，这条非常简短。它就是在一个通常用来开局的避难所 HI_S05 饥饿，然后在工业区用 HI_B09 的爆米花植物解除饥饿，再爬上烟囱天棚回响所在的 CC_C12。
 
-It is worth noting that, sometimes, runners opt not to meet the Chimney Canopy Echo. This implies spending a normal cycle following Saint requirements, but can compensate the points by keeping [[vulturecheese|vulture cheese]] as an option for later in the run.
+值得一提的是，有时跑者会选择不去会见烟囱天棚的回响。这意味着要按圣徒的要求度过一个正常雨循环，但可以把[[vulturecheese|秃鹫取巧]]留到流程后段使用，以此弥补分数。
 
-Example route:
-```HI_S05 > HI_A10 > HI_C11 > HI_B09 (fix) > HI_C11 > GATE_HI_CC > CC_A16 > CC_C08 > CC_B06 > CC_B05 > CC_B08 > CC_A15 > CC_C07 > CC_A06 > CC_C12```
+示例路线：
+```
+HI_S05 > HI_A10 > HI_C11 > HI_B09 (fix) > HI_C11 > GATE_HI_CC > CC_A16 > CC_C08 > CC_B06 > CC_B05 > CC_B08 > CC_A15 > CC_C07 > CC_A06 > CC_C12
+```
 
-## Other Echo routes
-### HI > SH > Shaded Citadel Echo (SH_A08)
-This is another possible route to get the Shaded Citadel Echo. It leaves the Shoreline Wanderer pip for later in the run, possibly when resting at Subterranean. Generally, this route starves at the starting shelter and fixes it with the HI_B09 popcorn plant. 
+## 其他回响路线
+### HI > SH > 阴影城堡回响（SH_A08）
+这是取得阴影城堡回响的另一条可行路线。它把海岸线的漂泊者进度格留到流程后段，可能是在地下休息时再去完成。通常这条路线在开局避难所饥饿，并用 HI_B09 的爆米花植物解除。
 
-The player can also opt for a Saint/Monk run through Shaded CItadel and starve in SH_S02, but there are no reliable ways to fix that starve.
+玩家也可以选择按圣徒／僧侣的要求穿过阴影城堡，并在 SH_S02 饥饿，但那里没有可靠的方法解除饥饿。
 
-Example route:
-```HI_S05 > HI_A10 > HI_C11 > HI_B09 (fix) > HI_B07 > HI_B14 > HI_D01 > HI_C13 > GATE_HI_SH > SH_C11 > SH_D01 > SH_A25 > SH_A11 > SH_A12 > SH_A14 > SH_C02 > SH_B08 > SH_B01 > SH_C10 > SH_A21 > SH_C01 > SH_A06 > SH_B02 > SH_B03 > SH_C04 > SH_A07 > SH_B04 > SH_A23 > SH_A09 > SH_A08```
+示例路线：
+```
+HI_S05 > HI_A10 > HI_C11 > HI_B09 (fix) > HI_B07 > HI_B14 > HI_D01 > HI_C13 > GATE_HI_SH > SH_C11 > SH_D01 > SH_A25 > SH_A11 > SH_A12 > SH_A14 > SH_C02 > SH_B08 > SH_B01 > SH_C10 > SH_A21 > SH_C01 > SH_A06 > SH_B02 > SH_B03 > SH_C04 > SH_A07 > SH_B04 > SH_A23 > SH_A09 > SH_A08
+```
 
-## Friend Passage
-There is a viable strategy which involves getting the Friend Passage at the same time as the first Saint and Monk pips. It starts by [[befriendinglizards|befriending a lizard]] from the upper part of Industrial Complex, generally a cyan, and sleeping with it and a vegetarian food in HI_S05. 
+## 朋友通道
+有一种可行的策略是把朋友通道与最初的圣徒、僧侣进度格一并取得。做法是从工业区上方[[befriendinglizards|与一只蜥蜴交好]]（一般是青蜥蜴），然后与它和一份素食食物一起在 HI_S05 休眠。
 
-This creates a restriction of having to starve with the lizard for the first two Saint/Monk cycles, also meaning these cycles will probably have to be focused on getting nearby Echos. However, the friendly lizard can be stabbed and eaten in "cycle n-1" with no consequence (as long as **the loop** is completed), making the starve fix easier.
+这会带来一个限制：前两个圣徒／僧侣雨循环必须带着这只蜥蜴一起饥饿，也就意味着这些雨循环大概只能围绕附近的回响来安排。不过，这只友好的蜥蜴可以在"雨循环 n-1"被刺死并吃掉而没有任何后果（只要**循环流程**完成），这样解除饥饿会更容易。

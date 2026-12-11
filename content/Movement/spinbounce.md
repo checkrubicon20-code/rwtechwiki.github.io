@@ -1,5 +1,5 @@
 ---
-title: Spin Bounce
+title: 翻转弹跳
 tags:
   - intended
   - slide
@@ -7,28 +7,28 @@ tags:
   - variant
   - vanilla
 socialImage:
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
-## Description
-It is possible to [[jumptype]] at the end of a [[slidespin]] by pressing jump as slugcat hits the ground. 
+## 描述
+在[[slidespin|滑翻]]结束时、蛞蝓猫砸到地面的那一刻按下跳跃键，就能接出[[jumptype|跳跃类]]动作。
 
-## Notes
-This move is unique in maintaining the fixed arc of the slide-flip regardless of directional inputs
+## 备注
+该动作的独特之处在于：无论方向输入如何，它都会保持滑翻的固定弧线。
 
-## Performed from
-[[slidespin]]
+## 前置动作
+[[slidespin|滑翻]]
 
-## Allows for
-[[downthrow]]
+## 可实现
+[[downthrow|下插矛]]
 
-## Chains to
+## 可接续至
 
 
 ___
-# Gifs
-## TS Alternate
+# 动图
+## 急转存储变式
 ![[spinbounce_TS.gif]]
-## Bulk
+## 合集
 ![[spinbounce_0.gif]]
 ![[spinbounce_1.gif]]
 ![[spinbounce_2.gif]]

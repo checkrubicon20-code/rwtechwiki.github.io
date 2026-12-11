@@ -1,5 +1,5 @@
 ---
-title: Extended-Slide Jump / ESjump
+title: 滑铲跳（ESjump）
 tags:
   - fundamentals
   - intended
@@ -8,7 +8,7 @@ tags:
   - variant
   - vanilla
 socialImage: embedHeaders/extendedslidejump_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
  <div class="hidden-alts">
 esjump
@@ -16,27 +16,27 @@ eslidejump
 </div>
 
 ![[extendedslidejump_header.gif]]
-## Description
-There is a window to extendedslidejump by pressing jump during ticks 2 through 26 after the throw input of an [[extendedslide]]. The first tick variation of this is named separately as an [[extendedslideinstantjump]], as it carries significantly more speed.
+## 描述
+在[[extendedslide|超级滑行]]的投掷输入之后第 2 至 26 刻按跳跃键，就能做出滑铲跳。其中第 1 刻的变式单独命名为[[extendedslideinstantjump|滑铲瞬间跳]]，因为它带来的速度明显更高。
 
-## Notes
-For early extended slide-hops, returning to the forward input is not required to perform the move, however holding the throw direction slows slugcat midair, due to the move's variable arc.
+## 备注
+对于较早的超级滑行小跳，做出该动作并不需要切回前进输入；但按住投掷方向会让蛞蝓猫在空中减速，因为该动作走的是可变弧线。
 
-## Performed from
-[[extendedslide]]
+## 前置动作
+[[extendedslide|超级滑行]]
 
-## Allows for
+## 可实现
 
 
-## Chains to
-[[stand]], [[extendedslideinstantjump]], [[momentumhop]]
+## 可接续至
+[[stand|站立]]、[[extendedslideinstantjump|滑铲瞬间跳]]、[[momentumhop|动量小跳]]
 
 ___
-# Gifs
-## Instant Variant
+# 动图
+## 瞬时变式
 ![[extendedslidejump_instant0.gif]]
 ![[extendedslidejump_instant1.gif]]
-## Bulk
+## 合集
 ![[extendedslidejump_0.gif]]
 ![[extendedslidejump_1.gif]]
 ![[extendedslidejump_2.gif]]

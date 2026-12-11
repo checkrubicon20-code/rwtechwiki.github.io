@@ -1,405 +1,405 @@
 ---
-title: Movement Guide Doc
+title: 身法指南文档
 tags:
   - googledoc
-socialImage: 
-socialDescription: One of the moves in Rain World 3
+socialImage:
+socialDescription: 《雨世界》身法之一
 ---
-## Expected Knowledge
-[[jump]]
+## 预期已掌握的内容
+[[jump|跳跃]]
 ![[jump_header.gif]]
 
-## Recommendations
-Here are a few basic essential moves for players of all skill levels unsure where to start:
-[[movedocrecommendations]]
+## 推荐
+以下是一些基础且必备的身法，适合各个水平、不确定从哪开始练的玩家：
+[[movedocrecommendations|身法文档推荐]]
 
-## Basic Moves
-### Jumping
-[[ledgepullup]]
-When hitting a wall just below a ledge, holding forwards and pressing jump allows slugcat to climb up.
+## 基础身法
+### 跳跃
+[[ledgepullup|边缘上拉]]
+当蛞蝓猫撞上台阶正下方的墙壁时，按住前进并按下跳跃，就能爬上台阶。
 ![[ledgepullup_header.gif]]
-Note that pressing against walls gives Slugcat friction, and so jumping towards the ledge is best to gain maximum height.
+注意，贴墙会给蛞蝓猫提供摩擦力，因此朝着台阶边缘起跳是取得最大高度的最佳做法。
 
-[[wallslide]]
-Slugcat will slide down walls when holding into the wall.
+[[wallslide|贴墙下滑]]
+按住朝墙的方向时，蛞蝓猫会沿墙下滑。
 ![[wallslide_header.gif]]
 
-[[walljump]]
-Wall jumping is performed by pressing jump while sliding down a wall (holding into the wall), immediately switching holding direction to the other wall and tapping jump as soon as Slugcat comes into contact with that wall.
+[[walljump|蹬墙跳]]
+蹬墙跳的做法是：贴墙下滑（一直按住朝墙方向）时按下跳跃，然后立刻把按住的方向切换到另一面墙，并在蛞蝓猫刚接触到那面墙的瞬间轻点跳跃。
 ![[walljump_header.gif]]
-Note: It’s important to switch holding direction as soon as possible after jumping. The aim is to jump as soon as possible while holding into the wall, to minimise height lost to sliding, then immediately hold away from the wall to minimise negative aerial drift.
+注意：起跳后要尽快切换按住的方向。思路是趁贴墙时尽早起跳，以减少下滑损失的高度，随后立刻按住背离墙的方向，以减少空中的反向漂移。
 
-[[coyotejump]]
-It is still possible to jump a few frames after running off an edge. This can be used to maximise horizontal jump distance, or safeguard against tight jumps.
+[[coyotejump|土狼跳]]
+在跑出平台边缘后的几帧内仍然可以起跳。这可以用来最大化跳跃的水平距离，或在容错很低的跳跃中作为保险。
 ![[coyotejump_header.gif]]
 
-[[polecoyotejump]]
-This can also be done off of poles.
+[[polecoyotejump|杆上土狼跳]]
+离开杆子时同样可以做到这一点。
 ![[polecoyotejump_header.gif]]
 
-[[extendedcoyotejump]]
-Extending coyote jumps off ledges is possible by crouching while running off, then tapping up and jump simultaneously.
+[[extendedcoyotejump|超级土狼跳]]
+从平台边缘跑出时可以延长土狼跳：跑出时蹲下，然后同时轻点向上与跳跃。
 ![[ecoyotejump_header.gif]]
-[[groundeddoublewalljump]]
-Hugging a wall then simultaneously tapping outwards + double tapping jump allows Slugcat to jump twice. Jump needs to be double tapped quickly as the window is quite short.
+[[groundeddoublewalljump|贴墙二段蹬墙跳]]
+贴着墙时，同时轻点背离墙的方向并连按两次跳跃，可以让蛞蝓猫跳两次。由于判定窗口很短，跳跃必须快速连按两次。
 ![[gwallhop_header.gif]]
 
-[[coyotewalljump]]
-While sliding down a wall, holding out then pressing jump allows Slugcat to hop midair for a short window of time. This only works when holding away from the wall.
+[[coyotewalljump|土狼蹬墙跳]]
+贴墙下滑时，按住背离墙的方向再按下跳跃，可以让蛞蝓猫在空中短暂地再跳一次。这只在按住背离墙的方向时有效。
 ![[awallhop_header.gif]]
-Note: This is likely a leniency/coyote mechanic for pressing outwards before pressing jump while wall jumping.
-This works even when only a small part of Slugcat’s body brushes against a wall, as this counts as being in the sliding state.
-This allows for wall jumping up shafts where Slugcat’s head initially only brushes against the opposite wall.
+注意：这很可能是针对"蹬墙跳时先按外方向、再按跳跃"的宽容判定（土狼机制）。
+即使蛞蝓猫只有一小部分身体擦到墙，也能生效，因为这会被视为处于下滑状态。
+这使蛞蝓猫能够在竖直井道中一路蹬墙向上，即便最初头部只是擦到对面的墙。
 
-### Charge-Hopping
-[[chargehop]]
-Entering the crouching position and holding jump until Slugcat’s back is arched, then releasing, allows for a charge-hop. For almost all jumps Slugcat is subject to aerial drift, and so holding forwards allows the player to maximise Slugcat's horizontal range whenever hopping or pouncing.
+### 蓄力小跳
+[[chargehop|蓄力小跳]]
+进入蹲伏姿势并按住跳跃键，直到蛞蝓猫背部弓起，然后松开，就能完成一次蓄力小跳。几乎所有跳跃都会受空中漂移影响，因此按住前进可以让玩家在小跳或飞扑时最大化蛞蝓猫的水平距离。
 ![[chargehop_header.gif]]
-Note: In this gif, forward is held immediately after Slugcat’s back is arched. This is useful to avoid accidentally pressing forward too soon, and running off the edge.
+注意：这段动图中，前进是在蛞蝓猫背部弓起后立刻按住的。这样能避免过早按下前进而不小心跑出边缘。
 
-[[airorient]]
-Tapping up immediately after charge-hopping puts Slugcat in an upright position, giving it more height. This can help grab ledges upon landing.
+[[airorient|空中转正]]
+蓄力小跳后立刻轻点向上，可让蛞蝓猫摆正身体，从而获得更高的高度。这有助于在落地时抓住台阶边缘。
 ![[airorientation_header.gif]]
 
-[[ceilingslopeslide]]
-When holding forwards and pouncing into a sloped ceiling, Slugcat will slide down until up is pressed. This tech has no application in the base game.
+[[ceilingslopeslide|斜面天花板滑行]]
+按住前进并扑向倾斜的天花板时，蛞蝓猫会一直下滑，直到按下向上。此身法在原版游戏中没有实际用途。
 ![[ceilingslopeslide_header.gif]]
 
-[[throwboost]]
-Throwing rocks or spears during a jump or pounce increases horizontal velocity, allowing Slugcat to travel further than normal jumps and pounces. This is most effective when done at the start of a jump.  
+[[throwboost|投掷加速]]
+在跳跃或飞扑过程中投掷石块或矛会增加水平速度，使蛞蝓猫飞得比普通跳跃和飞扑更远。在跳跃刚开始时投掷效果最佳。
 ![[throwboost_header.gif]]
-Note: Throw boosting can be used at the start of any aerial move to increase speed / range.
+注意：投掷加速可以用在任何空中动作的起始阶段，以提高速度／距离。
 
-### Turning Around
-[[turnflip]]
-Backflips are performed by jumping immediately after turning around.
+### 转身
+[[turnflip|转身空翻]]
+转身后立刻跳跃即可做出后空翻。
 ![[turnflip_header.gif]]
 
-[[turnjump]]
-Turn hopping involves repeatedly jumping after turning to conserve turn momentum and cover ground quickly. Momentum conserved this way only depletes when in contact with the ground, so will last longer with more precise and better timed jumps.
+[[turnjump|急转跳]]
+急转跳就是转身后反复跳跃，以保留转身动量并快速移动。这样保留的动量只在接触地面时才会衰减，因此跳跃越精准、时机越好，动量维持得越久。
 ![[turnhop_header.gif]]
 
-## Tunnels
-[[tunnelturn]]
-It is possible to turn around inside tunnels by holding in the opposite direction and pressing jump. This is possible in vertical tunnels as well, but only turning upwards, due to free falling.
+## 隧道
+[[tunnelturn|隧道转身]]
+在隧道内按住相反方向并按下跳跃，就可以掉头。竖直隧道中也可以，但由于自由落体的原因，只能向上掉头。
 ![[tunnelturn_header.gif]]
 
-[[tunnelfreefall]]
-It is possible to fall vertically inside tunnels by holding down and pressing jump. This works whether Slugcat is facing forwards or backwards.
+[[tunnelfreefall|隧道自由落体]]
+在隧道内按住下并按下跳跃，就可以竖直下落。无论蛞蝓猫朝向正前方还是后方都有效。
 ![[tunnelfreefall_header.gif]]
 
-[[tunnelboost]]
-Boosts inside tunnels can be performed by pressing jump. This gives a short burst of speed with ending lag. This ending lag makes the boost slow Slugcat down overall, unless this lag is cancelled.
-Boost ending lag is cancelled by boosting into a room pipe, a shortcut, or into open space. This can be combined with jumps to exit tunnels at running speed.
+[[tunnelboost|隧道加速]]
+在隧道内按下跳跃可以进行加速。它会带来一段短暂的速度爆发，但结尾有硬直。这个结尾硬直会让整体反而变慢，除非把硬直取消掉。
+加速的结尾硬直可通过朝房间管道、捷径或开阔空间加速来取消。这可与跳跃组合使用，以跑动速度冲出隧道。
 ![[tunnelboost_header.gif]]
 
-[[tunnelexitboost]]
-Pressing jump when exiting tunnels & pipes gives a burst of speed, which represents Slugcat kicking off the wall behind it. This can be combined with jumps to exit tunnels at running speed.
-The same can be done in pipes.
+[[tunnelexitboost|隧道出口加速]]
+在穿出隧道与管道时按下跳跃会获得一次速度爆发，相当于蛞蝓猫蹬了身后的墙一脚。这可与跳跃组合使用，以跑动速度冲出隧道。
+在管道中同样可以做到。
 ![[tunnelexitboost_header.gif]]
 
-[[tunnelcornerboost]]
-Pressing jump and holding forwards when rounding a corner also gives a boost. As with boosting out of shortcuts and room pipes, this is like kicking off a wall behind you. This can also be done around T junctions, as long as there is ground behind Slugcat’s feet.
+[[tunnelcornerboost|隧道拐角加速]]
+在转角处按下跳跃并按住前进也能获得一次加速。与冲出捷径和房间管道时的加速一样，这相当于蹬了身后的一堵墙。只要蛞蝓猫脚下有地面，绕 T 形路口时也能这样做。
 ![[tunnelcornerboost_header.gif]]
 
-## Slides
-### Basic Slide
-[[slide]]
-Slides can be performed by pressing down and jump together while moving. A specific sound can be heard when performing a slide.
-Pressing jump too late will cancel the slide and cause a stumble.
-Not holding forward long enough results in a shorter slide which cannot be pounced or flipped out of.
+## 滑行
+### 基础滑行
+[[slide|滑行]]
+在移动时同时按下下与跳跃即可滑行。滑行时会播放一个特有的音效。
+跳跃按得太晚会取消滑行，并让蛞蝓猫踉跄一下。
+按住前进的时间不够长会让滑行变短，且无法从滑行中扑出或翻出。
 ![[slide_header.gif]]
-[[slidetunnelentry]]
-This is a more efficient way to enter ground level tunnels. This can also be done with pipes.
-Tapping down directly over a tunnel mid slide allows for quickly entering said tunnel. This also works with shortcuts and room pipes in the ground.
-Sliding into a tunnel can be combined with a tunnel boost to gain extra speed on exit.
+[[slidetunnelentry|滑行入隧道]]
+这是进入地面层隧道的更高效方式，用管道也同理。
+滑行途中直接在隧道正上方轻点下，就能快速进入该隧道。对地面上的捷径与房间管道同样有效。
+滑入隧道可以与隧道加速组合，以获得更高的出洞速度。
 ![[slidetunnelentry_header.gif]]
 
-[[slideparkour]]
-Pressing jump while sliding into a short wall allows Slugcat to slide up and over the ledge while in a crouched state. This can be used in conjunction with jumping to traverse rough terrain.
+[[slideparkour|滑行翻越]]
+滑向一段矮墙时按下跳跃，可以让蛞蝓猫以蹲伏状态滑上并越过台阶边缘。这可以与跳跃配合使用，以通过崎岖地形。
 ![[slideparkour_header.gif]]
 
-### Slide-Pouncing
-[[slidepounce]]
-Jumping mid slide results in a long pounce.
-Pressing the second jump too early or late results in a smaller crouch-hop.
+### 滑扑
+[[slidepounce|滑扑]]
+滑行途中跳跃会变成一次远距离飞扑。
+第二次跳跃按得太早或太晚，都会变成距离更短的蹲跳。
 ![[slidepounce_header.gif]]
 
-[[hop]]
-It is not possible to change to an upright state mid pounce, and so unless able to roll, Slugcat will always land in a crouched state, which slows the player down.  
-This can be avoided by pressing jump on landing, to enter a temporary upright state, and then pressing up to switch to standing.  
-This also conserves momentum, which is extremely useful for exiting all pounces and roll chains.
+[[hop|小跳]]
+飞扑途中无法切换到直立状态，因此除非能够翻滚，蛞蝓猫落地时必定处于蹲伏状态，这会拖慢玩家。
+要避免这一点，可以在落地时按下跳跃进入暂时的直立状态，然后再按向上切回站立。
+这样也能保留动量，对脱离所有飞扑与翻滚连段都极为有用。
 ![[crouchhop_header.gif]]
 
-[[slideinstantpounce]]
-Normally only useful/applicable with tool assisted inputs (macros or keybinds), Slugcat can pounce in the first frame of a slide.
-This is practically achievable in game by slowing down time, e.g. with mushrooms. It can also be done without slowdown, which is less practical due to the difficulty in pressing a key twice in 3 frames.
-Instant slide pounce height can be increased with prior horizontal momentum from either turning or jumping.
+[[slideinstantpounce|滑行瞬间飞扑（SIpounce）]]
+通常只在键位辅助输入（宏或改键）下才有意义／可行：蛞蝓猫可以在滑行的第一帧就扑出。
+在游戏中实际可行的方式是减慢时间，例如借助蘑菇。不加时间减速也能做到，只是在 3 帧内按两次键，难度较高，并不实用。
+瞬间滑扑的高度可以通过事先转身或跳跃带来的水平动量来提高。
 ![[ipounce_header.gif]]
 
-### Slide-Flipping
-[[slidespin]]
-Pressing jump while holding backwards mid slide results in a long backflip.
+### 滑翻
+[[slidespin|滑翻]]
+滑行途中按住后方向并按下跳跃，会变成一次长距离后空翻。
 ![[slideflip_header.gif]]
-Note:  
-To slide flip correctly, forward must be released, and backwards held, before jump is pressed.  
-The jump window is the same as for slide pouncing.
-Pressing jump and back too early results in a regular failed slide pounce due to the shorter slide. Forward must be held long enough for a regular slide, to slide flip.
+注意：
+要正确做出滑翻，必须在按下跳跃之前先松开前进并按住后方。
+跳跃窗口与滑扑相同。
+跳跃与后方按得太早会导致滑行变短，从而变成一次普通的失败滑扑。必须按住前进足够长的时间以完成一次正常滑行，才能滑翻。
 
-[[slideinstantspin]]
-Normally only useful/applicable with tool assisted inputs (macros or keybinds), Slugcat can perform a slide flip on the first frame of a slide.
-This is practically achievable in game by slowing down time, e.g. with mushrooms. The inputs are more demanding than instant pouncing, which makes this less practical overall but still achievable.
+[[slideinstantspin|滑行瞬间空翻（SIfip）]]
+通常只在键位辅助输入（宏或改键）下才有意义／可行：蛞蝓猫可以在滑行的第一帧就做出滑翻。
+在游戏中实际可行的方式是减慢时间，例如借助蘑菇。其输入要求比瞬间飞扑更苛刻，因此整体上更不实用，但仍可做到。
 ![[iflip_header.gif]]
 
-### Extended Sliding
-[[extendedslide]]
-This can be done by throwing an item backwards mid slide, and greatly increases distance travelled. As with regular slides, holding forward is needed to get a full length slide.
+### 超级滑行
+[[extendedslide|超级滑行（Eslide）]]
+在滑行途中向后投掷物品即可完成，能大幅增加滑行距离。与普通滑行一样，需要按住前进才能获得满长度的滑行。
 ![[eslide_header.gif]]
 
-[[extendedslidejump]]
-By holding forwards and repeatedly hopping after an extended slide, momentum can be conserved for a long distance, similarly to [[turnjump|turn hopping]] (Explained later in guide). This is unique to extended slides, as they eject the Slugcat into a standing position unlike regular slides.
+[[extendedslidejump|滑铲跳（ESjump）]]
+在超级滑行之后按住前进并反复小跳，可以把动量维持很长一段距离，做法类似[[turnjump|急转跳]]（后文会解释）。这一点是超级滑行独有的，因为与普通滑行不同，超级滑行会让蛞蝓猫以站立姿态弹出。
 ![[ehop_header.gif]]
 
-[[extendedslidepounce]]
-It is possible to pounce out of an extended slide. This requires holding forward significantly longer than normal, as the extended slide needs to also be extended to full length.
+[[extendedslidepounce|滑铲飞扑（ESpounce）]]
+可以从超级滑行中扑出。这需要按住前进的时间明显长于普通情况，因为超级滑行本身也必须延伸到满长度。
 ![[epounce_header.gif]]
 
-[[extendedslidespin]]
-It is also possible to slide flip out of extended slides. Like extended slide pouncing, this requires holding forward significantly longer, as the extended slide needs to also be extended to full length.
+[[extendedslidespin|滑铲空翻（ESflip）]]
+也可以从超级滑行中滑翻出去。与滑铲飞扑一样，这需要按住前进的时间明显更长，因为超级滑行本身也必须延伸到满长度。
 ![[eflip_header.gif]]
 
-[[extendedslidejump|extendedslidejump]]
-An extremely useful tool for quickly travelling horizontal distance and crossing wide gaps, this move is performed by starting an extended slide, pressing jump 1 frame later and then holding forwards. For optimal speed, forwards must be pressed and held within a few frames of the jump input. This move can be performed during any frame in which slide extension is possible.
+[[extendedslidejump|滑铲跳（ESjump）]]
+这是快速水平位移与跨越宽间隙的极其实用的工具。做法是开始超级滑行，1 帧后按下跳跃，然后按住前进。若要达到最佳速度，必须在该跳跃输入的前后几帧内按下并按住前进。此身法可以在任何允许滑行延伸的帧内发动。
 ![[ehop_instant0.gif]]
 
-[[extendedslideinstantpounce]]
-A similarly performed variant of the extended instant pounce, this move is performed by starting an extended slide and pressing jump on the same frame, then pressing forward exactly one frame later. The forward input must be within one frame of the jump input, otherwise a slide-flip will be performed instead. This move can only be performed when started on one of the last 2 possible frames of a slide in which slide extension is possible.
+[[extendedslideinstantpounce|滑铲瞬间飞扑（EIpounce）]]
+这是超级瞬间飞扑的一种操作类似的变体：开始超级滑行并在同一帧按下跳跃，然后正好在 1 帧后按下前进。前进输入必须与跳跃输入相差不超过 1 帧，否则会变成滑翻。此身法只能在滑行最后两个仍可延伸的帧之一发动。
 ![[eipounce_header.gif]]
-This move can be rolled out of like any other pounce and travels further than regular slide pouncing.
+此身法可以像其他飞扑一样接出翻滚，且比普通滑扑飞得更远。
 
-[[extendedslideinstanthop]]
-The fastest known horizontal move to date, performed by starting an extended slide, pressing jump and holding forwards 1 frame later and then pressing down 1 frame after that. For optimal distance, forwards must be pressed and held on the same frame as the jump input. This move can be performed during any frame in which slide extension is possible.
+[[extendedslideinstanthop|滑铲瞬间小跳（EIhop）]]
+这是目前所知最快的水平移动身法：开始超级滑行，1 帧后按下跳跃并按住前进，再在 1 帧后按下下。若要达到最佳距离，必须在于跳跃输入同一帧按下并按住前进。此身法可以在任何允许滑行延伸的帧内发动。
 ![[eichop_header.gif]]
 
-[[denhop]]
-Holding down and pressing jump over a den mid slide launches Slugcat upwards.  
-In the example below, the wall directly next to the den makes entering it via slide reliable. This move is a lot less reliable when attempting to enter dens without a wall next to them. Smaller boosts out of dens can also be applicable for gaining height in combat, on a case to case basis.
+[[denhop|巢穴跳]]
+滑行途中在巢穴上方按住下并按下跳跃，会把蛞蝓猫向上弹起。
+在下方的示例中，紧邻巢穴的墙让滑行进入巢穴变得可靠。若巢穴旁边没有墙，此身法的可靠度会低得多。较小幅度的出巢加速也可视情况用于战斗中取得高度。
 ![[denboost_header.gif]]
 
-## Rolls
-[[roll]]
+## 翻滚
+[[roll|翻滚]]
 ![[roll_header.gif]]
-Note that rolls are not interrupted by single tile blocks, allowing for rolling over more uneven terrain.
+注意，翻滚不会被单格方块打断，因此可以在更不平整的地形上翻滚。
 
-[[droproll]]
-Holding down and left/right when falling from a height greater than a normal jump (a height of about 4 tiles) will send Slugcat into a roll. This will negate landing stun when falling long distances.
+[[droproll|落滚]]
+从高于普通跳跃的高度（约 4 格高）落下时按住下与左／右，会让蛞蝓猫进入翻滚。这样可以消除长距离坠落时的落地硬直。
 ![[droproll_header.gif]]
 
-[[fastroll]]
-Exclusively possible with analog sticks. Faster roll speed can be achieved by angling the analog stick more closely to the horizontal axis above 🡶 / 🡷. Fast rolls can only be chained into normal rolls, and moving back to the full 🡶 / 🡷 angle mid roll slows the roll to normal speed.
-This can also be done with a virtual controller program on PC.
+[[fastroll|快速翻滚]]
+仅在使用摇杆时可行。把摇杆角度调得比 🡶／🡷 更接近水平轴，可以获得更快的翻滚速度。快速翻滚只能接续为普通翻滚，翻滚途中把摇杆掰回完整的 🡶／🡷 角度会让翻滚降回普通速度。
+在 PC 上使用虚拟手柄程序也能做到。
 ![[fastroll_header.gif]]
-Note that when using input display, the 🡳 input will not be visible during a fast roll. Additionally, this allows Slugcat to pick items up during the roll rather than dropping them (down + grab).
+注意，使用输入显示时，快速翻滚期间看不到 🡳 输入。此外，这让蛞蝓猫可以在翻滚中拾取物品，而不是把物品丢下（下 + 抓取）。
 
-### Chaining From Moves
-It is possible to roll in either direction upon landing from flips, pounces and bounces (Explained later in guide) by holding left/right and down.
+### 从其他动作接滚
+从空翻、飞扑与弹跳（后文会解释）落地时，按住左／右与下，可以向任一方向接出翻滚。
 
-[[fliproll]]
+[[fliproll|空翻接滚]]
 ![[fliproll_header.gif]]
 
-[[pounceroll]]
+[[pounceroll|扑接翻滚]]
 ![[pounceroll_header.gif]]
 
-### Roll-Pouncing
-[[rollpounce]]
-Pouncing can be done by jumping out of a roll.
-Rolls can be chained together indefinitely on flat ground by pouncing as late as possible.
-This can be done regardless of which way Slugcat is landing, as long as the pounce was initiated late enough.
-The longer the roll, the higher the pounce arc. Tapping jump while holding down and left/right will pounce instantly without rolling at all.  
-A rapid series of beats can be heard when rolling. (1 initial on beginning the roll, then 4 more in total) These can be used to time pounces.
+### 滚扑
+[[rollpounce|滚扑]]
+从翻滚中跳跃即可扑出。
+在平地上把飞扑压得尽量晚，可以无限接连翻滚。
+只要飞扑起动得足够晚，无论蛞蝓猫以哪个方向落地都能做到。
+翻滚越长，飞扑的弧线越高。按住下与左／右时轻点跳跃，会完全不翻滚而直接扑出。
+翻滚时会听到一连串节拍声（开始翻滚时 1 声，之后共 4 声），可以用来掌握飞扑时机。
 ![[rollpounce_header.gif]]
-Remember that you can [[airorient|land upright]] from pounces, and conserve momentum, by tapping jump on landing, then up!
+记住：可以在落地时轻点跳跃、再按向上来[[airorient|以站立姿态落地]]并保留动量！
 
-[[rollslide]]
-It is possible to slide immediately after a roll by holding forwards and down, and timing jump at the very end of the roll when Slugcat is in the upright position.
+[[rollslide|翻滚接滑行]]
+按住前进与下，并在翻滚末尾蛞蝓猫处于直立姿态时把握跳跃时机，就能在翻滚后立刻滑行。
 ![[rollslide_header.gif]]
 
-### Misc Roll-Starters
-[[ledgedroproll]]
-Pressing down while running off ledges causes Slugcat to enter a fast fall state. This state allows for rolls from any height.
-Rapidly turning back then forwards before dropping off the ledge extends this drop window.
-While running forwards towards a single tile drop, holding down with correct timing causes Slugcat to enter a roll. This is due to the aforementioned fast fall mechanic where pressing down while dropping off ledges gives a boost of acceleration.
-The same can be done with the turning method shown above for slightly more reliable timing.
+### 其他起滚方式
+[[ledgedroproll|边缘落滚]]
+跑出平台边缘时按下下，会让蛞蝓猫进入快速下落状态。该状态允许从任意高度起滚。
+在掉下边缘之前快速地向后、再向前转身，可以延长这个下落窗口。
+朝单格落差向前跑动时，用正确的时机按住下，会让蛞蝓猫进入翻滚。这归功于前面提到的快速下落机制：掉下边缘时按下下会带来一次加速。
+用上面演示的转身方法也可以做到，时机上稍微更可靠。
 ![[ledgedroproll_header.gif]]
 
-[[ledgehang]]
-Releasing all controls for a short frame window while pulling up on ledges leaves Slugcat in an indefinite hanging state. Achieving this paused state is not necessary for fast falling, and the hanging state itself currently has little use and no reliable setup.
+[[ledgehang|边缘悬挂]]
+在向上翻越台阶的过程中短暂地松开所有操作几帧，会让蛞蝓猫进入无限悬挂状态。这个暂停状态对快速下落并非必需，而悬挂状态本身目前用处不大，也没有可靠的触发方式。
 ![[ledgehang_header.gif]]
 
-[[crawlturnfastfall]]
-While pulling up ledges, pressing in the opposite direction causes Slugcat to fall down at an accelerated rate. Fast falling causes landing stun and (for longer falls) death, at much shorter heights. Entering the fast fall state guarantees that a roll can be performed on landing.
-Fast falling can be done from any height, including 1 tile high drops. This allows any tile high block to be used for initiating rolls.
+[[crawlturnfastfall|爬转快速下落]]
+在向上翻越台阶时按下相反方向，会让蛞蝓猫加速下落。快速下落会导致落地硬直，并在更短的高度上（长距离下落时）致死。进入快速下落状态可以保证落地时能接出翻滚。
+快速下落可以从任意高度做出，包括 1 格高的落差。这使任何一格高的方块都能用来起滚。
 ![[crawlturnfastfall_header.gif]]
 
-By positioning to hit the ground head first, tumbling, a roll state can be achieved through minimal setup.
+通过调整姿势以头朝下砸向地面、造成跌滚，可以用极简的操作达成翻滚状态。
 
-[[jumptumble]]
-By holding upwards, Slugcat leans forwards while running, causing midair rotation when correctly interrupted with a jump. This allows for a roll on landing.
+[[jumptumble|跳跃跌滚]]
+按住向上时，蛞蝓猫跑动中会向前倾；若用跳跃正确地打断这一姿态，就会在空中旋转，从而在落地时接出翻滚。
 ![[jumptumble_header.gif]]
 
-[[crawlturnroll]]
-Slugcat can roll from crouch by turning in one direction then another, while holding down from immediately after the second turn onwards.
+[[crawlturnroll|爬转翻滚]]
+在蹲伏状态下，先朝一个方向转身，再朝另一个方向转身，并从第二次转身之后立刻起按住下，蛞蝓猫就能翻滚。
 ![[crawlturnroll_header.gif]]
-It is also possible to roll from crouch by first running in one direction and quickly tapping crouch, then holding down the opposite direction, and holding down crouch again.  
-Note: This method can be easier to learn initially, but requires accounting for the necessary setup movement pre roll.
+另外，也可以先在蹲伏状态下朝一个方向跑动并快速轻点蹲伏，然后按住相反方向，再按住蹲伏。  
+注意：这种方法初学可能更容易，但需要把起滚前必要的准备移动也算进去。
 
-[[crouchtumble]]
-It is also possible to start a roll by tapping jump multiple times while running and holding down. A minimum of 2 jump taps are needed but more can be used. Limited application as more consistent options exist for roll starting.
+[[crouchtumble|蹲伏跌滚]]
+在跑动并按住下时多次轻点跳跃，也可以起滚。至少需要轻点 2 次跳跃，但可以更多。由于存在更稳定的起滚方式，其实际用途有限。
 ![[crouchtumble_header.gif]]
 
-## Poles
-### Vertical Pole Movement
-[[poleboost]]
-Pressing up + jump while on a pole gives a short upward boost, the ending lag of which can be cancelled by entering room pipes, shortcuts, or jumping off the pole.
+## 杆
+### 竖直杆移动
+[[poleboost|杆上加速]]
+在杆上按下上 + 跳跃会获得一次向上的短距离加速，其结尾硬直可以通过进入房间管道、捷径或从杆上跳开来取消。
 ![[poleboost_header.gif]]
-Boosting to the top of a pole cancels boost end lag and switches Slugcat to the balancing position immediately.
+加速到杆顶会取消加速的结尾硬直，并让蛞蝓猫立刻切换到平衡姿态。
 
-[[poletipsnap]]
-Pressing up when coming into contact with the tip of a vertical pole will cause Slugcat to instantly perch on it. This only works for reasonably small vertical speeds.
+[[poletipsnap|杆尖吸附]]
+在接触到竖直杆顶端时按下上，会让蛞蝓猫瞬间栖在杆尖上。这只在竖直速度较小时有效。
 ![[poletipsnap_header.gif]]
 
-[[poleregrablagcancel]]
-Switching to the other side of a pole while also tapping jump causes Slugcat to let go of and instantly regrab the pole in a couple of frames. While not useful on its own, this can be used to cancel boost end lag as described below.
-Boosting up a pole then immediately re grabbing resets boost lag and immediately allows for another boost. This can be done repeatedly in a rhythm to quickly climb up poles, alternating sides each boost. Pressing jump too early will cause a laggy boost, and switching sides too early will cause Slugcat to jump off the pole.  
-Unlike other pole climbing methods, this is applicable on all poles and vastly increases climbing speed, allowing Slugcat to outrun fast pole climbing lizards.  
+[[poleregrablagcancel|杆上重置延迟取消]]
+切换到杆的另一侧，同时轻点跳跃，会让蛞蝓猫松手并在几帧内立刻重新抓住杆子。这本身没什么用，但可以像下文所述那样用来取消加速的结尾硬直。
+沿杆加速后立刻重新抓杆，会重置加速硬直并立即允许再次加速。可以按节奏反复这样做以快速爬杆，每次加速时左右交替。跳跃按得太早会变成带硬直的加速，切换方向太早会让蛞蝓猫从杆上跳出去。
+与其他爬杆方式不同，这一招适用于所有杆子，并能大幅提升爬杆速度，使蛞蝓猫能跑赢快速爬杆的蜥蜴。
 ![[poleregrablagcancel_header.gif]]
-Note: This can be done in a slower sequence or as a single instance for practice! The “end” of this move is the pole re grab (the boost end lag cancel).
+注意：练习时可以放慢成较慢的连续动作，或只做单次实例！此身法的"结束"指的是重新抓杆（即取消加速的结尾硬直）。
 
-### Pole-Momentum
-[[flippolemomentumjump]]
-Backflipping onto poles gives an upward boost, which can be paired with a pole boost (jump + up while on pole) to gain height quickly from the ground.
-This is done first by holding back, and then tapping jump and holding up to initiate a backflip. Once Slugcat has grabbed the pole, tapping jump again while still holding up adds the momentum of a pole boost to the existing momentum of the backflip, causing Slugcat to slide off the top of the pole.  
-Jump can then be tapped again to perform a regular jump midair.  
-For practical application, jump is quickly tapped three times in succession while holding up. The initial turn (to initiate a backflip) must be done before jump and up are simultaneously pressed.
+### 杆上动量
+[[flippolemomentumjump|翻转杆上动量跳（flipPMjump）]]
+翻上杆子会带来一次向上的助推，这可以与杆上加速（在杆上跳跃 + 上）配合，从地面快速取得高度。
+做法是先按住后方向，然后轻点跳跃并按住上，以发动一次后空翻。等蛞蝓猫抓住杆子后，在仍按住上的情况下再次轻点跳跃，就能把杆上加速的动量叠加到后空翻既有的动量上，让蛞蝓猫从杆顶滑出去。
+随后可以再轻点跳跃，在空中做一次普通跳跃。
+实际应用时，是在按住上的同时快速连续轻点跳跃三次。最初的那次转身（用于发动后空翻）必须在同时按下跳跃与上之前完成。
 ![[flippmjump_header.gif]]
 
-[[slidepolemomentumjump]]
-Sufficient pole momentum for a midair jump can also be gained via a slide, most effectively on 2 tile high poles. This can be performed by holding up mid slide to transition to the pole, tapping jump once to boost upwards and then tapping jump midair.
+[[slidepolemomentumjump|滑行杆上动量跳（slidePMjump）]]
+通过滑行同样可以获得足以在空中跳跃的杆上动量，在 2 格高的杆子上效果最好。做法是滑行途中按住上以过渡到杆上，轻点一次跳跃向上加速，然后在空中轻点跳跃。
 ![[slidepmjump_header.gif]]
 
-### Horizontal Pole Movement
-[[polepullupjump]]
-Pressing jump + forward mid pullup propels Slugcat forward, which is useful for long stretches of pole.
+### 水平杆移动
+[[polepullupjump|杆上上拉跳]]
+在上拉过程中按下跳跃 + 前进会把蛞蝓猫向前推进，这对长段连续的水平杆很有用。
 ![[polepullupjump_header.gif]]
 
-[[polebounce]]
-Pole hopping is done by jumping, holding forward, and tapping jump while hitting the pole.  
-To pole hop from pounce, release and enter the upright position in mid air by immediately pressing up, then let go of up and jump in time to hop. This is significantly faster than jump pole hopping.
+[[polebounce|杆上弹跳]]
+杆上弹跳的做法是：跳跃、按住前进，并在碰到杆子时轻点跳跃。
+要从飞扑中做杆上弹跳，需在空中立刻按向上以松开并进入直立姿态，然后松开上，并把握时机跳跃以完成弹跳。这比直接跳跃弹杆快得多。
 ![[polehop_header.gif]]
-Note: The timing can be tricky, remember not to press jump too early. This will also not work if holding any other direction except forward when pressing jump. It is also possible to pole hop while rising up through a pole from below.
+注意：时机比较难把握，记住不要过早按下跳跃。按住除前进以外的任何方向时按跳跃都不会生效。从下方穿过杆子上升时也可以做杆上弹跳。
 
-[[poleregrabcrawl]]
-While hanging on a horizontal pole and moving forwards, quickly alternating down and up causes Slugcat to drop from the pole and immediately regrab, giving a burst of speed. This can be chained to move quickly across horizontal poles while hanging.
+[[poleregrabcrawl|抓杆爬行]]
+吊在水平杆上向前移动时，快速交替按下下与上，会让蛞蝓猫从杆上掉下并立刻重新抓住，从而获得一次速度爆发。可以连续这样做，以吊着快速通过水平杆。
 ![[poleregrabcrawl_header.gif]]
 
-## Turns
-### Dash-Turns
-[[dashturn]]
-Turns can be performed by reversing movement direction while running at full speed.
-A successful turn can be identified by a sound cue, the small “droplets” seen above, and a short burst of speed in the turning direction.
+## 转身
+### 急转身
+[[dashturn|急转身]]
+在全速跑动时反向改变移动方向即可完成转身。
+成功的转身会伴随一个音效提示、上方可见的小"水滴"以及转身方向上的短暂速度爆发。
 ![[dashturn_header.gif]]
 
-[[turnflip]]
-Backflips are possible as a result of dash turns, and can be done without droplets showing.
+[[turnflip|转身空翻]]
+急转身可以接出后空翻，即使没有出现水滴提示也能做到。
 ![[turnflip_header.gif]]
 
-[[turnjump]]
-Turn hopping involves repeatedly jumping after turning, to conserve dash turn speed. Momentum conserved this way only depletes when in contact with the ground, so will last longer with more precise and better timed jumps.
+[[turnjump|急转跳]]
+急转跳就是转身后反复跳跃，以保留急转身的速度。这样保留的动量只在接触地面时才会衰减，因此跳跃越精准、时机越好，动量维持得越久。
 ![[turnjump_header.gif]]
 
-### Storing Turns
-A dash turn depletes over time for 10 frames. The functionality of a dash turn can be stored by interrupting the turn with other moves during these frames. Most applicable turn storage derives from crouching or sliding.
+### 急转存储
+急转身会在 10 帧内逐渐衰减。在这些帧内用其他动作打断转身，就可以把急转身的动量"存储"起来。最常用的急转存储来自蹲伏或滑行。
 
-[[turnstore]]
-The first method of storing a dash turn is to start a turn, then immediately interrupt it by crouching. This momentum is then released when Slugcat once again enters the upright position, which can be seen by the small droplets and burst of speed gained when standing up.
-Another simple way to demonstrate dash turn storage is to jump while standing on a horizontal pole, or the tip of a vertical one. This results in a backflip.  
-Note that simply grabbing a vertical pole from crouch often depletes all available frames of turn storage due to the temporary standing state. This can be avoided by crouch jumping onto the pole.
-As sliding involves crouching, turns can also be stored by sliding immediately after turning around. As before, the burst of speed and droplets on standing upright indicate successful turn storage.
+[[turnstore|急转存储]]
+存储急转身的第一种做法是：开始转身后立刻用蹲伏打断它。这股动量会在蛞蝓猫再次进入直立姿态时释放——站起身时出现的小水滴与速度爆发就是证明。
+另一个简单展示急转存储的例子是：站在水平杆或竖直杆顶端时跳跃，会做出一次后空翻。
+注意，直接从蹲伏状态抓竖直杆往往会因短暂的站立状态而耗尽全部可用的存储帧。改用蹲跳上杆即可避免。
+由于滑行包含蹲伏，转身之后立刻滑行也能存储急转。和之前一样，站直时出现的水滴与速度爆发说明存储成功。
 
-Turn storage is only ever lost by being in a standing state, or initiating a backflip.
-Consequently, stored turns are maintained through:
-• Jumping between vertical poles, or dropping down from horizontal ones.
-• Pulling up on a ledge (holding down to remain crouched)
-• Entering/exiting tunnels (as long as always crouching)
-• Entering room pipes / shortcuts (as long as always crouching)
-• Jumping while crouched (performing a small crouching hop)
-• Slide parkour up walls.
-• Turning over while crouched (Original turn direction is immutable and important to keep in mind for several moves)
-• Stun, including explosions!
+急转存储只会因为处于站立状态或发动后空翻而丢失。
+因此，以下情况都能保持存储的急转：
+• 在竖直杆之间跳跃，或从水平杆上落下。
+• 向上翻越台阶（按住下以保持蹲伏）
+• 进入／离开隧道（只要始终保持蹲伏）
+• 进入房间管道／捷径（只要始终保持蹲伏）
+• 蹲伏状态下跳跃（做一次小蹲跳）
+• 沿墙滑行翻越。
+• 蹲伏状态下转身（最初的转身方向不可更改，在好几个身法里都要记住这一点）
+• 硬直，包括爆炸！
 
-As sliding involves crouching, turns can also be stored by sliding immediately after turning around. As before, the burst of speed and droplets on standing upright indicate successful turn storage.
-Note that sliding pole grab does not have the same frame depletion issue as crouching pole grab.
-The second method of turn storage is done with poles exclusively, by pressing up to grab the pole immediately after turning. The window for this is very narrow, before the turn appears to have started. Unlike crouching, this does not have any further applications.
-The third method of turn storage is done by turning when running off a ledge, which interrupts the turn. Holding outwards isn’t necessary to store the turn, but slightly extends the window.
-Turn storage is conserved through pouncing, and so backflips off poles, both vertical and horizontal, are possible after turnaround slide pounces.
-Slide flipping can also store turns, although this is harder to determine as Slugcat lands standing up.
-Landing on a pole, horizontal or vertical, after turnaround slide flipping allows for a backflip.
+由于滑行包含蹲伏，转身之后立刻滑行也能存储急转。和之前一样，站直时出现的水滴与速度爆发说明存储成功。
+注意，滑行抓杆不像蹲伏抓杆那样有存储帧被耗尽的问题。
+存储急转的第二种做法只适用于杆子：在转身后立刻按上抓住杆子。这个窗口很窄，必须在转身看起来已经发动之前完成。与蹲伏不同，这种做法没有其他用途。
+第三种存储急转的做法是在跑出平台边缘时转身，用这种方式打断转身。按住外方向并非必需，但可以稍微延长窗口。
+急转存储会在飞扑过程中保持，因此转身滑扑之后可以从竖直杆与水平杆上接出后空翻。
+滑翻也能存储急转，不过因为蛞蝓猫是站立落地，较难判断。
+转身滑翻后落在杆上（无论水平还是竖直），都能接出后空翻。
 ![[turnstore_header.gif]]
 
-[[turnstoredflip]]
-Backflipping from a turn stored crouch is done by pressing up and jump simultaneously while holding in the direction of the turn.
-Note that the original turn direction must be held in order to backflip, even after changing crouching direction.
-The same inputs apply for backflipping from a slide as they do for crouching.
-Failed slides can be backflipped out of as well, which insures against failure.
-It is possible to backflip out of a turn stored roll by holding in the original turn direction and pressing up + jump simultaneously.
+[[turnstoredflip|存储急转空翻]]
+从"已存储急转的蹲伏"中做后空翻的方法是：按住原转身方向，同时按下上 + 跳跃。
+注意，即使之后改变了蹲伏的方向，也必须按住最初的转身方向才能做后空翻。
+从滑行中做后空翻的输入与蹲伏相同。
+失败的滑行也能翻出去，这是一种防失误的保险。
+在"已存储急转的翻滚"中，按住最初的转身方向并同时按下上 + 跳跃，就能翻出后空翻。
 
-[[turnstoredjump]]
-The speed burst from releasing turn storage by standing from crouch can be prolonged by jumping, as with a normal turn.
+[[turnstoredjump|存储急转跳]]
+从蹲伏站起释放急转存储时的那次速度爆发，可以通过跳跃来延长，与普通转身时相同。
 
-### Crawl-Turns
-[[crawlturn]]
+### 爬行转身
+[[crawlturn|爬行转身（CT）]]
 ![[crawlturn_header.gif]]
-[[crawlturnroll]]
+[[crawlturnroll|爬转翻滚]]
 ![[crawlturnroll_header.gif]]
-[[crawlturncancel]]
+[[crawlturncancel|爬行转身取消（CTC）]]
 ![[crawlturncancel_header.gif]]
-[[crawlturnjump]]
+[[crawlturnjump|爬转跳（CTJ）]]
 ![[crawlturnjump_header.gif]]
-[[crawlturnfastfall]]
+[[crawlturnfastfall|爬转快速下落]]
 ![[crawlturnfastfall_header.gif]]
-[[crawlturnvault]]
+[[crawlturnvault|爬转翻越]]
 ![[quickcrawlturnjump_header.gif]]
 
-## Jump-Boost
-[[jumpstore]]
+## 跳跃加速
+[[jumpstore|储跳（JS）]]
 ![[jumpstore_header.gif]]
-[[jumpstoredboost]]
+[[jumpstoredboost|储跳加速]]
 
-## Water Movement
-[[waterboost]]
+## 水中移动
+[[waterboost|水中加速]]
 ![[waterboost_header.gif]]
-[[wiggleswimming]]
+[[wiggleswimming|扭动游泳]]
 ![[wiggleswimming_header.gif]]
-[[waterbounce]]
+[[waterbounce|水面弹跳]]
 ![[waterhop_header.gif]]
 
-## Combat
-### Throwing Weapons
-[[throw]]
+## 战斗
+### 投掷武器
+[[throw|投掷]]
 ![[throw_0.gif]]
-[[spearpin]]
+[[spearpin|矛钉]]
 ![[spearpin_header.gif]]
-[[mouthspear]]
+[[mouthspear|嘴含矛]]
 ![[mouthspear_header.gif]]
-[[crouchthrow]]
+[[crouchthrow|蹲伏投掷]]
 ![[crouchthrow_header.gif]]
 
-### Slide Throwing
-[[slidethrow]]
+### 滑行投掷
+[[slidethrow|滑行投掷]]
 ![[slidethrow_header.gif]]
 
-### Vertical Throwing
-[[downthrow]]
+### 垂直投掷
+[[downthrow|下插矛（DT）]]
 ![[downthrow_header.gif]]
-[[slopeslidespear]]
+[[slopeslidespear|斜面滑行插矛]]
 ![[slopeslidespear_header.gif]]

@@ -1,32 +1,32 @@
 ---
-title: Ledge-Hang
+title: 边缘悬挂
 tags:
   - intended
   - ledge
   - move
   - vanilla
 socialImage: embedHeaders/ledgehang_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 ![[ledgehang_header.gif]]
-## Description
-It is possible to suspend slugcat indefinitely against a ledge by letting go of jump and forward at the very beginning of a [[ledgepullup]]. It generally takes a lot more force to nudge slugcat from this position, compared to standing and crouching states.
+## 描述
+在[[ledgepullup|边缘上拉]]刚一开始时松开跳跃键与前进方向键，就能让蛞蝓猫无限期地挂在平台边缘。与站立、蹲伏状态相比，要把蛞蝓猫从这个姿势推离通常需要大得多的力。
 
-## Notes
-
-
-## Performed from
-[[ledgepullup]]
-
-## Allows for
+## 备注
 
 
-## Chains to
+## 前置动作
+[[ledgepullup|边缘上拉]]
+
+## 可实现
+
+
+## 可接续至
 
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[ledgehang_0.gif]]
 ![[ledgehang_1.gif]]
 ![[ledgehang_2.gif]]

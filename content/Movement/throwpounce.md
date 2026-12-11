@@ -1,5 +1,5 @@
 ---
-title: Throw Pounce
+title: 投掷飞扑
 tags:
   - intended
   - throw
@@ -8,28 +8,28 @@ tags:
   - variant
   - downpour
 socialImage:
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
-## Description
-When close to a wall, including during [[wallslide]], throwing a [[heavyitem]] towards the wall and pressing jump triggers a [[wallpounce]] without any initial movement.
+## 描述
+靠近墙面时（包括在[[wallslide|墙面滑行]]过程中），朝墙投掷[[heavyitem|重物]]并按下跳跃键，就能在没有任何初始运动的情况下触发[[wallpounce|蹬墙飞扑]]。
 
-## Notes
-This only works for items which are thrown forward with force, i.e. rocks, spears, etc.
+## 备注
+这只对能够被用力向前投出的物品有效，例如石块、矛等。
 
-The slugcat can be sliding down a wall with 0 horizontal speed and still triggering a throwpounce. This is because [[throwboost]] always boosts the slugcat's speed to over 7.5, the threshold for triggering a [[wallpounce]]
+即使蛞蝓猫以 0 水平速度沿墙下滑，也能触发投掷飞扑。这是因为[[throwboost|投掷加速]]总会把蛞蝓猫的速度提升到 7.5 以上——也就是触发[[wallpounce|蹬墙飞扑]]的阈值。
 
-If the slugcat is grounded when triggering a throwpounce, the throwpounce becomes a [[throwspring]], which has different properties and is generally higher.
+如果在触发投掷飞扑时蛞蝓猫处于着地状态，投掷飞扑就会变成[[throwspring|投掷弹跳]]：性质不同，且通常更高。
 
-## Performed from
-[[throwboost]]
+## 前置动作
+[[throwboost|投掷加速]]
 
-## Allows for
+## 可实现
 
 
-## Chains to
-[[wallpounce]]
+## 可接续至
+[[wallpounce|蹬墙飞扑]]
 
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集

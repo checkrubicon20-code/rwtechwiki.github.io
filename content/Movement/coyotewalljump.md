@@ -1,34 +1,34 @@
 ---
-title: Coyote Wall-Jump
+title: 蹬墙土狼跳
 tags:
   - intended
   - move
   - wall
   - vanilla
 socialImage: embedHeaders/coyotewalljump_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 ![[coyotewalljump_header.gif]]
-## Description
-If you pull away from a [[wallslide]], there is a 14-tick window where slugcat is able to [[walljump]] mid-air.
+## 描述
+如果从[[wallslide|墙面滑行]]中向外拉开，蛞蝓猫有 14 刻的窗口可以在空中[[walljump|蹬墙跳]]。
 
-## Notes
-This move does not give any extra height than a normal [[walljump]], but can be used to duck under obstacles, or just to make the window for repeated [[walljump|walljumps]] less punishing.
+## 备注
+该动作的高度并不比普通[[walljump|蹬墙跳]]更高，但可以用来从障碍物下方钻过，或者只是让连续[[walljump|蹬墙跳]]的窗口变得宽松一些。
 
-There is a version of this move called an [[throwdoublewalljump]] which requires an item throw but allows for leaving the wall by a [[walljump]], thus giving the player significantly more height.
+还有一种需要投掷物品的版本，称为[[throwdoublewalljump|投掷双蹬墙跳]]：它借助一次[[walljump|蹬墙跳]]离开墙面，因此能给玩家带来明显更高的高度。
 
-## Performed from
-[[wallslide]]
+## 前置动作
+[[wallslide|墙面滑行]]
 
-## Allows for
+## 可实现
 
 
-## Chains to
+## 可接续至
 
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[coyotewalljump_0.gif]]
 ![[coyotewalljump_1.gif]]
 ![[coyotewalljump_2.gif]]

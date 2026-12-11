@@ -1,5 +1,5 @@
 ---
-title: Crawl-Turn Fast-Fall / CTFF
+title: 爬转快速下落（CTFF）
 tags:
   - unintended
   - crawlturn
@@ -8,35 +8,35 @@ tags:
   - move
   - vanilla
 socialImage: embedHeaders/crawlturnfastfall_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
  <div class="hidden-alts">
 ctff
 </div>
 
 ![[crawlturnfastfall_header.gif]]
-## Description
-It is possible to drastically increase falling acceleration by becoming airborn after performing a [[crawlturncancel]], and continuing to hold in the crawl-turn direction. This can allow for stunning or killing slugcat from much shorter falls than usually possible.
+## 描述
+在做完[[crawlturncancel|爬行转身取消]]后离地，并继续按住爬转方向，就能大幅提升下坠的加速度。这样一来，原本不值一提的短距离下落也可能让蛞蝓猫被震晕甚至摔死。
 
-## Notes
-This move is possible regardless of whether the [[crawlturncancel]] is performed from a [[crawlturn]] or a [[ledgepullup]].
+## 备注
+无论[[crawlturncancel|爬行转身取消]]是由[[crawlturn|爬行转身]]触发还是由[[ledgepullup|边缘上拉]]触发，该动作都能成立。
 
-This fastfall state can be maintained using a grapple worm via a [[fastfallgrapple]].
+借助抓钩虫的[[fastfallgrapple|快速下落抓取]]，可以维持这种快速下落状态。
 
-## Performed from
-[[crawlturncancel]]
+## 前置动作
+[[crawlturncancel|爬行转身取消]]
 
-## Allows for
+## 可实现
 
 
-## Chains to
+## 可接续至
 
 
 ___
-# Gifs
-## Ledge Alternate
+# 动图
+## 边缘变式
 ![[crawlturnfastfall_ledge.gif]]
-## Bulk
+## 合集
 ![[crawlturnfastfall_0.gif]]
 ![[crawlturnfastfall_1.gif]]
 ![[crawlturnfastfall_2.gif]]

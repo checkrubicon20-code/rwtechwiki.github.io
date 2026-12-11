@@ -1,5 +1,5 @@
 ---
-title: Extended-Slide Instant-Pounce / EIpounce
+title: 滑铲瞬间飞扑（EIpounce）
 tags:
   - unintended
   - slide
@@ -7,7 +7,7 @@ tags:
   - variant
   - vanilla
 socialImage: embedHeaders/extendedslideinstantpounce_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
  <div class="hidden-alts">
 eipounce
@@ -16,24 +16,24 @@ eslideipounce
 </div>
 
 ![[extendedslideinstantpounce_header.gif]]
-## Description
-This [[pounce]] variant is produced by pressing backwards, jump and throw on the same tick on ticks 14 through 16 of a slide and releasing backwards on the next tick. It has a much larger range than a regular [[extendedslidepounce]] as the slide extension initially gives slugcat a higher speed before slowing down.
+## 描述
+这个[[pounce|飞扑]]变体的做法是：在滑行的第 14 至 16 刻同一刻按下后退方向键、跳跃键与投掷键，并在下一刻松开后退方向。它的射程比普通[[extendedslidepounce|滑铲飞扑]]大得多，因为滑行延展在初期会给蛞蝓猫更高的速度，之后才逐渐减速。
 
-## Notes
-Not releasing backwards after the first tick or doing it on the 17th tick of a slide does an [[extendedslideinstantspin]] instead.
+## 备注
+如果第 1 刻之后没有松开后退方向，或者在滑行的第 17 刻才做，则会变成[[extendedslideinstantspin|滑铲瞬间翻转]]。
 
-## Performed from
-[[extendedslide]]
+## 前置动作
+[[extendedslide|超级滑行]]
 
-## Allows for
+## 可实现
 
 
-## Chains to
-[[pounceroll]]
+## 可接续至
+[[pounceroll|扑接翻滚]]
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[extendedslideinstantpounce_0.gif]]
 ![[extendedslideinstantpounce_1.gif]]
 ![[extendedslideinstantpounce_2.gif]]

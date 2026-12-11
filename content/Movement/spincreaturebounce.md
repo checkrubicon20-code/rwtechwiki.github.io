@@ -1,31 +1,31 @@
 ---
-title: Spin Creature-Bounce
+title: 翻转生物弹跳
 tags:
   - intended
   - creature
   - move
   - vanilla
 socialImage:
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
-## Description
+## 描述
 
 
-## Notes
+## 备注
 
 
-## Performed from
+## 前置动作
 
 
-## Allows for
+## 可实现
 
 
-## Chains to
+## 可接续至
 
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[spincreaturebounce_0.gif]]
 ![[spincreaturebounce_1.gif]]
 ![[spincreaturebounce_2.gif]]

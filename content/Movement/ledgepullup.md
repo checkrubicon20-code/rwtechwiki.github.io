@@ -1,5 +1,5 @@
 ---
-title: Ledge Pull-Up
+title: 边缘上拉
 tags:
   - fundamentals
   - intended
@@ -7,33 +7,33 @@ tags:
   - move
   - vanilla
 socialImage: embedHeaders/ledgepullup_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 ![[ledgepullup_header.gif]]
-## Description
-By holding towards a ledge as slugcat is up against it, it is possible for slugcat to pull up over it. If slugcat is lower on the wall, a jump input may be required, but the pull-up will act the same.
+## 描述
+在蛞蝓猫紧贴平台边缘时按住朝向边缘的方向，蛞蝓猫就能爬到边缘之上。如果蛞蝓猫在墙上的位置较低，可能需要按一次跳跃键，但上拉的表现是一样的。
 
-## Notes
-There is a window to perform a [[crawlturncancel]] (specifically a with a simulated first frame up input), by holding away from the ledge during the pullup.
+## 备注
+在上拉过程中按住背离边缘的方向，可以进入[[crawlturncancel|爬行转身取消]]的窗口（具体是带有一帧模拟上方向输入的那个变式）。
 
-Ledge pull-ups allow slugcat to ascend walls 2 tiles higher than it would otherwise be able to, i.e. a regular jump is 2 tiles high, so slugcat can climb 4 tile walls using only a jump and ledge pull-up.
+边缘上拉能让蛞蝓猫爬上的墙面高度比原本再高 2 格：普通跳跃高 2 格，所以只靠一次跳跃加上边缘上拉，蛞蝓猫就能爬上 4 格高的墙。
 
-Jumping when pressing against the bottom of a wall tends to give friction and reduce jump height, so jumping towards the ledge is best to gain maximum height.
+顶着墙的底部起跳容易产生摩擦、降低跳跃高度，因此朝边缘方向起跳才能获得最大高度。
 
-It is possible to perform a ledge pull-up even if the tile being pulled up onto is a slope.
+即使要上拉到的格子是斜坡，也能做出边缘上拉。
 
-## Performed from
-[[wallslide]]
+## 前置动作
+[[wallslide|墙面滑行]]
 
-## Allows for
+## 可实现
 
 
-## Chains to
-[[crawlturncancel]]
+## 可接续至
+[[crawlturncancel|爬行转身取消]]
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[ledgepullup_0.gif]]
 ![[ledgepullup_1.gif]]
 ![[ledgepullup_2.gif]]

@@ -1,5 +1,5 @@
 ---
-title: Extended-Slide Air-Jump
+title: 超级滑行空中跳
 tags:
   - unintended
   - slide
@@ -7,27 +7,27 @@ tags:
   - variant
   - vanilla
 socialImage: embedHeaders/extendedslideairjump_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 ![[extendedslideairjump_header.gif]]
-## Description
-At the end of an [[extendedslide]], slugcat is popped upright out of crouching state. It is possible to use this to perform an extended slide air-hop. Slugcat will hop from roughly a tile off the ground, giving a slightly higher jump.
+## 描述
+在[[extendedslide|超级滑行]]结束时，蛞蝓猫会从蹲伏状态被弹起为直立状态。可以利用这一点做出超级滑行的空中跳：蛞蝓猫会在离地约 1 格的位置起跳，因此跳跃高度略高一些。
 
-## Notes
-This happens regardless of how long the extended slide has been airborn for, allowing for jumps far away from any terrain.
+## 备注
+无论超级滑行已经在空中持续了多久，这一点都成立，因此可以在远离任何地形的地方起跳。
 
-## Performed from
-[[extendedslide]]
+## 前置动作
+[[extendedslide|超级滑行]]
 
-## Allows for
+## 可实现
 
 
-## Chains to
+## 可接续至
 
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[extendedslideairjump_0.gif]]
 ![[extendedslideairjump_1.gif]]
 ![[extendedslideairjump_2.gif]]

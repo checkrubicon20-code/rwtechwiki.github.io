@@ -1,5 +1,5 @@
 ---
-title: Ledge-Drop
+title: 边缘落
 tags:
   - unintended
   - ledge
@@ -8,28 +8,28 @@ tags:
   - alternate
   - vanilla
 socialImage:
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
-## Description
-It is possible to increase fall speed off a ledge by holding down as slugcat reaches the edge. With good timing, this can allow for a [[droproll]] from a 1-tile drop. 
+## 描述
+在蛞蝓猫到达平台边缘时按住向下键，就能加快离开边缘时的下落速度。时机把握得好时，甚至可以从 1 格高的落差接出[[droproll|落滚]]。
 
-## Notes
-It is possible to extend the drop-fast-fall window by performing a [[turndrop]].
+## 备注
+通过做一次[[turndrop|急转落下]]，可以延长这个快速下落的窗口。
 
-## Performed from
-[[run]]
+## 前置动作
+[[run|奔跑]]
 
-## Allows for
+## 可实现
 
 
-## Chains to
-[[ledgedroproll]]
+## 可接续至
+[[ledgedroproll|边缘落滚]]
 
 ___
-# Gifs
-## Turn Alternate
+# 动图
+## 急转变式
 ![[ledgedrop_turn.gif]]
-## Bulk
+## 合集
 ![[ledgedrop_0.gif]]
 ![[ledgedrop_1.gif]]
 ![[ledgedrop_2.gif]]

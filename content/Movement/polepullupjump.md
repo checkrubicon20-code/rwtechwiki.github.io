@@ -1,5 +1,5 @@
 ---
-title: Pole-Pullup Jump
+title: 杆上拉跳
 tags:
   - intended
   - pole
@@ -7,26 +7,26 @@ tags:
   - variant
   - vanilla
 socialImage: embedHeaders/polepullupjump_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 ![[polepullupjump_header.gif]]
-## Description
-By pulling up on a pole, and jumping once slugcats feet reach the pole, it is possible to travel along the pole faster than walking along the top.
+## 描述
+在杆上向上翻的同时，等蛞蝓猫的双脚到达杆子时起跳，就能沿着杆子前进得比在杆顶行走更快。
 
-## Notes
-
-
-## Performed from
-
-## Allows for
+## 备注
 
 
-## Chains to
+## 前置动作
+
+## 可实现
+
+
+## 可接续至
 
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[polepullupjump_0.gif]]
 ![[polepullupjump_1.gif]]
 ![[polepullupjump_2.gif]]

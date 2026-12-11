@@ -1,31 +1,31 @@
 ---
-title: Flip
+title: 空翻
 tags:
   - fundamentals
   - movetype
   - intended
   - vanilla
 socialImage:
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
-## Description
-A flip is a move which sets slugcat spinning at a constant speed in the air. It continues on a variable arc until contact with the ground.
+## 描述
+空翻是一种让蛞蝓猫在空中以恒定速度旋转的动作。它会沿一条可变弧线运动，直到接触地面。
 
-## Notes
-It is not possible to press up or down to set slugcats orientation midair in the flip state. Due to this, slugcat will almost always land into the standing state.
+## 备注
+在空翻状态下无法用上、下方向键改变蛞蝓猫的朝向，因此蛞蝓猫几乎总是会以站立状态落地。
 
-It is always possible to [[fliproll]] out of the flip state.
+空翻状态下随时都可以[[fliproll|接翻滚]]。
 
-It is always possible to [[downthrow]] during the flip state.
+空翻状态下随时都可以[[downthrow|下插矛]]。
 
-The direction of spin mid-air is based on the direction slugcat turned towards before performing the flip. This becomes relevant when performing a [[turnflip]] using [[turnstore|turnstorage]], as it is usually possible to have chosen the direction of the turn long before performing the flip.
+空中的旋转方向取决于做空翻之前蛞蝓猫转身朝向的那一侧。这在用[[turnstore|急转存储]]做[[turnflip|急转空翻]]时尤其值得注意——通常你早在做空翻之前就已经选定了转身方向。
 
-## Variants
-[[turnflip]], [[slidespin]], [[slideinstantspin]], [[extendedslidespin]]
+## 变体
+[[turnflip|急转空翻]]、[[slidespin|滑翻]]、[[slideinstantspin|滑行瞬间翻转]]、[[extendedslidespin|滑铲翻转]]
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[flip_0.gif]]
 ![[flip_1.gif]]
 ![[flip_2.gif]]

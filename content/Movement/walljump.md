@@ -1,5 +1,5 @@
 ---
-title: Wall-Jump
+title: 蹬墙跳
 tags:
   - intended
   - wall
@@ -7,29 +7,29 @@ tags:
   - variant
   - vanilla
 socialImage: embedHeaders/walljump_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 ![[walljump_header.gif]]
-## Description
-By pressing jump while holding towards a wall during a [[wallslide]], slugcat will jump from the wall with a fixed height.
+## 描述
+在[[wallslide|墙面滑行]]中按住朝墙的方向并按下跳跃键，蛞蝓猫就会以固定的高度从墙上跳开。
 
-## Notes
-There is a large window to perform this move, even holding away from the wall slightly early, so lining up directional input changes with jump presses is ideal for maximising the height obtained per jump.
+## 备注
+该动作的窗口很大，甚至稍微提前松开朝墙方向也能成立，因此把方向输入的切换与跳跃时机对齐，是让每次蹬墙跳都获得最大高度的理想做法。
 
-It is possible to gain height by wall-jumping multiple consecutive times up a pair of opposite walls, with at most 4 tiles of air between them.
+在一对彼此相对的墙之间（两者间隔最多 4 格）连续蹬墙跳，可以借此不断上升。
 
-## Performed from
-[[wallslide]]
+## 前置动作
+[[wallslide|墙面滑行]]
 
-## Allows for
+## 可实现
 
 
-## Chains to
+## 可接续至
 
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[walljump_0.gif]]
 ![[walljump_1.gif]]
 ![[walljump_2.gif]]

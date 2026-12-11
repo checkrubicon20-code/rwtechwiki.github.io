@@ -1,32 +1,32 @@
 ---
-title: Regrab Wallclimb
+title: 重置攀墙
 tags:
   - unintended
   - wall
   - move
   - vanilla
 socialImage: embedHeaders/regrabwallclimb_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 ![[regrabwallclimb_header.gif]]
-## Description
-It is possible to slow or even reverse a [[wallslide]] by repeatedly letting go of the input direction towards the wall for as little as 1 frame before pressing it back.
+## 描述
+反复松开朝墙的方向输入（哪怕只松开 1 帧）再重新按下，就能减慢甚至逆转[[wallslide|墙面滑行]]。
 
-## Notes
-
-
-## Performed from
-[[wallslide]]
-
-## Allows for
+## 备注
 
 
-## Chains to
+## 前置动作
+[[wallslide|墙面滑行]]
+
+## 可实现
+
+
+## 可接续至
 
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[regrabwallclimb_0.gif]]
 ![[regrabwallclimb_1.gif]]
 ![[regrabwallclimb_2.gif]]

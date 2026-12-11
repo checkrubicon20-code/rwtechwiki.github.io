@@ -1,5 +1,5 @@
 ---
-title: Flip Roll
+title: 空翻接滚
 tags:
   - fundamentals
   - intended
@@ -8,27 +8,27 @@ tags:
   - initiator
   - vanilla
 socialImage: embedHeaders/fliproll_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 ![[fliproll_header.gif]]
-## Description
-It is possible to [[roll]] from a [[flip]] by holding down and left/right for enough frames before landing.
+## 描述
+在[[flip|空翻]]落地前足够多的刻数里按住向下键与左/右方向，就能在落地时[[roll|翻滚]]。
 
-## Notes
-
-
-## Performed from
-[[flip]]
-
-## Allows for
+## 备注
 
 
-## Chains to
-[[roll]]
+## 前置动作
+[[flip|空翻]]
+
+## 可实现
+
+
+## 可接续至
+[[roll|翻滚]]
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[fliproll_0.gif]]
 ![[fliproll_1.gif]]
 ![[fliproll_2.gif]]

@@ -1,5 +1,5 @@
 ---
-title: Spring
+title: 弹跳
 tags:
   - fundamentals
   - intended
@@ -7,35 +7,35 @@ tags:
   - move
   - downpour
 socialImage:
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
-## Description
-With the slugcat approching any straight corner with enough horizontal speed, holding forward and pressing jump roughly within 3 pixels from the wall will make the slugcat bounce off the terrain in the opposite direction with considerable height and speed.
+## 描述
+当蛞蝓猫带着足够高的水平速度接近任意直角墙面时，按住前进方向并在距墙约 3 像素内按下跳跃键，就能让蛞蝓猫以相当的高度与速度朝相反方向从地形上弹出去。
 
-## Notes
-There are three conditions for a spring to trigger from the jump input:
-1. The slugcat needs to have a horizontal speed over 7.5
-2. The slugcat's upper body needs to hit the wall before the lower body
-3. The slugcat needs to be grounded
+## 备注
+要由跳跃输入触发弹跳，需满足三个条件：
+1. 蛞蝓猫的水平速度需高于 7.5
+2. 蛞蝓猫的上半身必须先于下半身撞到墙面
+3. 蛞蝓猫必须处于着地状态
 
-As long as both conditions are met, pressing jump at the right timing will always trigger a spring, no matter the source of the initial motion. Some examples for setting up a wallpounce are: [[roll]], [[turnboost]].
+只要这些条件都满足，在正确时机按下跳跃键就必定会触发弹跳，无论初始运动来自哪里。一些可用于铺垫蹬墙飞扑的起手方式有：[[roll|翻滚]]、[[turnboost|急转加速]]。
 
-Successfully triggering a spring creates a spark-like visual effect.
+成功触发弹跳时会产生类似火花的效果。
 
-A spring is significantly higher than a [[wallpounce]].
+弹跳的高度明显高于[[wallpounce|蹬墙飞扑]]。
 
-The jump input can be buffered a few frames before hitting the wall.
+跳跃输入可以在撞墙前几帧预先缓冲。
 
-Unlike [[wallpounce]], the slugcat's movement is still responsive to directional inputs after a wallpounce, meaning that directional input will affect the slugcat's trajectory.
+与[[wallpounce|蹬墙飞扑]]不同，弹跳之后蛞蝓猫的动作仍会响应方向输入，也就是说方向输入会影响蛞蝓猫的轨迹。
 
-In special cases where the slugcat's running speed exceeds 7.5, it's possible to trigger a spring without any specific setup or movement tech. Rivulet can trigger a wall pounce by running to a wall, while the others can achieve the same under mushroom's effects.
+在蛞蝓猫的奔跑速度超过 7.5 的特殊情况下，无需任何特定的准备或身法也能触发弹跳。溪流（Rivulet）直接跑向墙壁就能触发，其他角色在蘑菇效果下也能做到同样的事。
 
-## Performed from
-[[run]], [[slide]], [[roll]], [[turnboost]]
+## 前置动作
+[[run|奔跑]]、[[slide|滑行]]、[[roll|翻滚]]、[[turnboost|急转加速]]
 
-## Chains to
-[[wallpounce]]
+## 可接续至
+[[wallpounce|蹬墙飞扑]]
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集

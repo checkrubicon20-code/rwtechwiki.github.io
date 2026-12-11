@@ -1,25 +1,24 @@
 ---
-title: down diagonal
+title: 下斜向输入
 tags:
   - variable
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
-## Description
-Down diagonal is an input direction 
+## 描述
+下斜向是一种输入方向
 
-## Notes
-Down diagonal is not the same as left/right as it only requires >0.05 down and left/right while normal inputs require >0.5, and is not cleared by holding map.
+## 备注
+下斜向与左/右并不相同：它只要求向下与左/右的输入大于 0.05，而普通输入要求大于 0.5，并且按住地图键也不会清除该输入。
 
-## Used by
+## 用于
 
 
-## Allows for
-
+## 可实现
 
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[{{title}}_0.gif]]
 ![[{{title}}_1.gif]]
 ![[{{title}}_2.gif]]

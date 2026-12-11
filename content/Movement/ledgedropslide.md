@@ -1,5 +1,5 @@
 ---
-title: Ledge-Drop-Slide / dropslide
+title: 边缘落滑（dropslide）
 tags:
   - intended
   - ledge
@@ -8,29 +8,29 @@ tags:
   - initiator
   - vanilla
 socialImage: embedHeaders/ledgedropslide_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 ![[ledgedropslide_header.gif]]
-## Description
+## 描述
 
 
-## Notes
+## 备注
 
 
-## Performed from
+## 前置动作
 
 
-## Allows for
+## 可实现
 
 
-## Chains to
+## 可接续至
 
 
 ___
-# Gifs
-## 2-Tile Alternate
+# 动图
+## 两格变式
 ![[ledgedropslide_2tile.gif]]
-## Bulk
+## 合集
 ![[ledgedropslide_0.gif]]
 ![[ledgedropslide_1.gif]]
 ![[ledgedropslide_2.gif]]

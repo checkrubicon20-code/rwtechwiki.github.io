@@ -1,5 +1,5 @@
 ---
-title: Pole-Boost
+title: 杆加速
 tags:
   - fundamentals
   - intended
@@ -7,27 +7,27 @@ tags:
   - move
   - vanilla
 socialImage: embedHeaders/poleboost_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 ![[poleboost_header.gif]]
-## Description
-By pressing jump while climbing upwards on a pole, slugcat will accelerate up the pole for a couple of tiles, before slowing and taking some frames to begin climbing again.
+## 描述
+沿杆向上攀爬时按下跳跃键，蛞蝓猫会沿杆向上加速一两格，随后减速，并需要几帧才能重新开始攀爬。
 
-## Notes
-Due to the endlag, this is not worth it unless you plan to jump off the pole immediately after the boost, or perform a [[poleregrablagcancel]] as part of fast-pole-climbing.
+## 备注
+由于这段收尾的僵直，除非你打算在加速之后立刻跳离杆子，或在快速爬杆中接一次[[poleregrablagcancel|杆上重置延迟取消]]，否则这么做并不划算。
 
-## Performed from
-
-
-## Allows for
+## 前置动作
 
 
-## Chains to
-[[poleregrablagcancel]], [[poleboostpolemomentumjump]]
+## 可实现
+
+
+## 可接续至
+[[poleregrablagcancel|杆上重置延迟取消]]、[[poleboostpolemomentumjump|杆加速杆上动量跳]]
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[poleboost_0.gif]]
 ![[poleboost_1.gif]]
 ![[poleboost_2.gif]]

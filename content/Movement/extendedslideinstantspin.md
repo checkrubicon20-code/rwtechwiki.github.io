@@ -1,11 +1,11 @@
 ---
-title: Extended-Slide Instant-Spin / EIspin
+title: 滑铲瞬间翻转（EIspin）
 tags:
   - unintended
   - move
   - vanilla
 socialImage: embedHeaders/extendedslideinstantspin_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
  <div class="hidden-alts">
 eispin
@@ -14,24 +14,24 @@ eslideispin
 </div>
 
 ![[extendedslideinstantspin_header.gif]]
-## Description
-This tech is caused by holding holding backwards for 1 or more ticks after an [[extendedslideinstantpounce]] or by doing it on the 17th tick of a slide, causing you get launched backwards instead.
+## 描述
+该身法是在[[extendedslideinstantpounce|滑铲瞬间飞扑]]之后继续按住后退方向 1 刻或更久，或者在滑行的第 17 刻才做而触发的——结果是被向后弹射出去。
 
-## Notes
-This is considered a failure to do an [[extendedslideinstantpounce|eipounce]], [[extendedslideinstantjump|eijump]] or [[extendedslideinstanthop|eihop]], as is a common way to fail with an undesirable movement direction sometimes leading to flying off the map.
+## 备注
+这被视为[[extendedslideinstantpounce|滑铲瞬间飞扑（eipounce）]]、[[extendedslideinstantjump|滑铲瞬间跳（eijump）]]或[[extendedslideinstanthop|滑铲瞬间小跳（eihop）]]失败的结果，也是常见的失误方式：动作朝不理想的方向飞出，有时甚至会飞出地图。
 
-## Performed from
-[[extendedslide]]
+## 前置动作
+[[extendedslide|超级滑行]]
 
-## Allows for
-[[downthrow]]
+## 可实现
+[[downthrow|下插矛]]
 
-## Chains to
-[[fliproll]]
+## 可接续至
+[[fliproll|空翻接滚]]
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[extendedslideinstantspin_0.gif]]
 ![[extendedslideinstantspin_1.gif]]
 ![[extendedslideinstantspin_2.gif]]

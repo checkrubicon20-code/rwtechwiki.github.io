@@ -1,39 +1,40 @@
 ---
-title: Food Types
+title: 食物类型
 tags:
   - list
 socialImage: 
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
-## Vegetarian
-- Blue Fruit
-- Popcorn Plant
-- Bubble Fruit
-- Slime Mold
-- Neuron Flies
+## 素食
+- 蓝果
+- 爆米花植物
+- 泡泡果
+- 黏菌
+- 神经元蝇
 
-## Meat
-- Batflies
-- Centipedes
-- Jellyfish
-- Vulture Grubs
-- Hazers
-- Eggbug Eggs
-- Baby Noodleflies
+## 肉食
+- 蝠蝇
+- 蜈蚣
+- 水母
+- 秃鹫幼虫
+- 雾虫
+- 蛋虫的卵
+- 幼年面条虫
 
-### Hunter Exclusive
-- Lizards
-- Scavengers
-- Squidcadas
-- Snail
-- Vultures
-- King Vultures
-- Wolf Spiders
-- Red Spiders
-- Miros Birds
-- Lantern Mice
-- Daddy and Brother Long Legs
-- Dropwigs
-- Eggbugs
-- Rain Deer
-- Noodlefly
+### 猎手专属
+- 蜥蜴
+- 拾荒者
+- 蝉乌贼
+- 蜗牛
+- 秃鹫
+- 秃鹫王
+- 狼蛛
+- 红蜘蛛
+- 米罗斯鸟
+- 灯笼鼠
+- 长腿爸爸与长腿哥哥
+- 潜叶虫
+- 蛋虫
+- 雨鹿
+- 面条虫
+

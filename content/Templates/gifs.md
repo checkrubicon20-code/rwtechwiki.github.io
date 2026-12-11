@@ -1,10 +1,10 @@
 ---
-title: Gifs
+title: 动图
 tags:
 socialImage: 
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
-## Bulk
+## 合集
 ![[{{title}}_0.gif]]
 ![[{{title}}_1.gif]]
 ![[{{title}}_2.gif]]

@@ -1,34 +1,34 @@
 ---
-title: Fast-Roll
+title: 快速翻滚
 tags:
   - unintended
   - roll
   - move
   - vanilla
 socialImage: embedHeaders/fastroll_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 ![[fastroll_header.gif]]
-## Description
-This is a version of [[roll]], produced by holding a controller joystick at an angle just below horizontal while rolling. The roll will be considerably faster, and last for a shorter duration.
+## 描述
+这是[[roll|翻滚]]的一个版本：翻滚时把手柄摇杆保持在略低于水平线的角度即可做出。这种翻滚明显更快，但持续时间也更短。
 
-## Notes
-Due to the shortened duration of this move, it is not possible for it to produce a [[rollpounce]] high enough to chain to another roll. 
+## 备注
+由于该动作持续时间缩短，它所产生的[[rollpounce|滚扑]]高度不足以再接连一次翻滚。
 
-The roll ends in the standing state as opposed to a [[crouch]], and so it is not possible to [[rollslide]].
+快速翻滚结束时回到站立状态，而不是进入[[crouch|蹲伏]]，因此无法[[rollslide|翻滚接滑]]。
 
-## Performed from
-[[roll]]
+## 前置动作
+[[roll|翻滚]]
 
-## Allows for
-[[rollpickup]]
+## 可实现
+[[rollpickup|翻滚拾取]]
 
-## Chains to
-[[rollpounce]]
+## 可接续至
+[[rollpounce|滚扑]]
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[fastroll_0.gif]]
 ![[fastroll_1.gif]]
 ![[fastroll_2.gif]]

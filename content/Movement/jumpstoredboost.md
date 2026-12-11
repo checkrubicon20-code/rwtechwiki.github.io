@@ -1,25 +1,25 @@
 ---
-title: Jump-Stored Boost / JSboost
+title: 储跳加速（JSboost）
 tags:
   - storage
   - unintended
   - movetype
   - vanilla
 socialImage:
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
-## Description
-Some moves send slugcat airborn with velocity without setting jump-boost to a value. Therefore, if [[jumpstore|jumpstorage]] has been performed, these moves gain significant height by holding jump midair.
+## 描述
+有些动作会让蛞蝓猫带着速度离地，却不会给 jump-boost 赋值。因此，如果事先做过[[jumpstore|储跳]]，这些动作就能靠在空中按住跳跃键获得显著的高度。
 
-## Notes
+## 备注
 
 
-## Variants
-[[tunnelexitboost]], [[slideinstantpounce]], [[slideinstantspin]], [[crawlturnvault]]
+## 变体
+[[tunnelexitboost|隧道出口加速]]、[[slideinstantpounce|滑行瞬间飞扑]]、[[slideinstantspin|滑行瞬间翻转]]、[[crawlturnvault|爬转翻越]]
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[jumpstoredboost_0.gif]]
 ![[jumpstoredboost_1.gif]]
 ![[jumpstoredboost_2.gif]]

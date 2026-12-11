@@ -1,6 +1,6 @@
 ---
-title: Fast Pole Climbing
+title: 快速爬杆
 tags:
 socialImage: 
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---

@@ -1,7 +1,7 @@
 ---
-title: Hunting Vultures
+title: 猎杀秃鹫
 tags:
   - score
 socialImage: 
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---

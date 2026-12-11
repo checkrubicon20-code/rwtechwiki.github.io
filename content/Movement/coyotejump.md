@@ -1,5 +1,5 @@
 ---
-title: Coyote Jump
+title: 土狼跳
 tags:
   - fundamentals
   - intended
@@ -9,31 +9,31 @@ tags:
   - pole
   - vanilla
 socialImage: embedHeaders/coyotejump_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 ![[coyotejump_header.gif]]
-## Description
-There is a 4-tick window where slugcat is able to jump mid-air after running off a ledge. This allows for slightly longer running jumps across gaps.
+## 描述
+跑出平台边缘之后，蛞蝓猫有 4 刻的窗口可以在空中起跳。这让助跑跳能够略微跨过更远的缺口。
 
-## Notes
-It is possible to extend this move to an [[extendedcoyotejump]] by crouching just before you leave the ledge, then returning to standing state as you jump.
+## 备注
+如果在离开平台边缘前先蹲伏，并在起跳时回到站立状态，就能把该动作延展为[[extendedcoyotejump|超级土狼跳]]。
 
-This move works identically when walking off the tip of a horizontal pole.
+从水平杆的末端走出去时，该动作的表现完全相同。
 
-## Performed from
-[[run]]
+## 前置动作
+[[run|奔跑]]
 
-## Allows for
-[[airorient]]
+## 可实现
+[[airorient|空中定向]]
 
-## Chains to
+## 可接续至
 
 
 ___
-# Gifs
-## Pole Alternate
+# 动图
+## 杆上变式
 ![[coyotejump_pole.gif]]
-## Bulk
+## 合集
 ![[coyotejump_0.gif]]
 ![[coyotejump_1.gif]]
 ![[coyotejump_2.gif]]

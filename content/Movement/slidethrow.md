@@ -1,5 +1,5 @@
 ---
-title: Slide-Throw
+title: 滑行投掷
 tags:
   - fundamentals
   - intended
@@ -9,35 +9,35 @@ tags:
   - variant
   - vanilla
 socialImage: embedHeaders/slidethrow_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 ![[slidethrow_header.gif]]
-## Description
-It is possible to propell a spear or rock-type item forwards out of the slide state by pressing throw. The item will have a downward trajectory and ricochet once off any surface it contacts.
+## 描述
+在滑行状态下按下投掷键，就能把矛或石块类物品向前抛出去。物品会带有向下的飞行轨迹，并会在碰到任何表面时弹跳一次。
 
-## Notes
-The Monk character cannot perform this move.
+## 备注
+武僧（Monk）无法做出该动作。
 
-Due to the downward trajectory of the item initially, slugcat can slidethrow a spear towards the head of a lizard, which will impale as a [[mouthspear]] as long as the lizard is facing the spear with its mouth open.
+由于物品起初的轨迹向下，蛞蝓猫可以在滑行投掷中把矛掷向蜥蜴的头部；只要蜥蜴正对着矛且张开嘴，就会形成[[mouthspear|嘴含矛]]。
 
-## Performed from
-[[slide]]
+## 前置动作
+[[slide|滑行]]
 
-## Allows for
-[[slide]] continuation, [[mouthspear]]
+## 可实现
+[[slide|滑行]]的延续、[[mouthspear|嘴含矛]]
 
-## Chains to
+## 可接续至
 
 
 ___
-# Gifs
-## Pounce Alternate
+# 动图
+## 飞扑变式
 ![[slidethrow_pounce.gif]]
-## Spin Alternate
+## 翻转变式
 ![[slidethrow_spin.gif]]
-## Extended Alternate
+## 超级滑行变式
 ![[slidethrow_extended.gif]]
-## Bulk
+## 合集
 ![[slidethrow_0.gif]]
 ![[slidethrow_1.gif]]
 ![[slidethrow_2.gif]]

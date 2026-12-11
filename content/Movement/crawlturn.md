@@ -1,5 +1,5 @@
 ---
-title: Crawl-Turn / CT
+title: 爬行转身（CT）
 tags:
   - fundamentals
   - intended
@@ -7,28 +7,28 @@ tags:
   - move
   - vanilla
 socialImage: embedHeaders/crawlturn_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 ![[crawlturn_header.gif]]
-## Description
-It is possible to crawl-turn from the crouch state by pressing the opposite direction to slugcat's facing. This causes slugcat to flip over to crouch facing the opposite direction.
+## 描述
+在蹲伏状态下按住与蛞蝓猫朝向相反的方向，就能做出爬行转身：蛞蝓猫会翻过身来，以相反的方向继续蹲伏。
 
-## Notes
-There is a window to [[crawlturncancel]] by pressing up during ticks 2-5.
+## 备注
+在第 2 至 5 刻按上方向键，可以进入[[crawlturncancel|爬行转身取消]]的窗口。
 
-It is not possible to crawl-turn for the first 5 ticks after entering the crouch state. Due to this it is possible to buffer a first-tick crawl-turn. This allows a [[crawlturnroll]] if down is pressed as slugcat reaches the middle of the buffered crawl-turn.
+进入蹲伏状态后的前 5 刻无法爬行转身。因此可以先缓冲一次首刻爬转：如果蛞蝓猫翻到半途时按下方向键，就能接出[[crawlturnroll|爬转翻滚]]。
 
-Slugcat becomes temporarily airborne during a crawl-turn, which drains any existing [[jumpstore|jumpstorage]].
+爬行转身期间蛞蝓猫会短暂离地，这会消耗掉现有的[[jumpstore|储跳]]。
 
-## Performed from
-[[crouch]]
+## 前置动作
+[[crouch|蹲伏]]
 
-## Chains to
-[[crawlturncancel]], [[crawlturnroll]], [[crawlturnwallclimb]], [[crawlturnfly]]
+## 可接续至
+[[crawlturncancel|爬行转身取消]]、[[crawlturnroll|爬转翻滚]]、[[crawlturnwallclimb|爬转攀墙]]、[[crawlturnfly|爬转飞行]]
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[crawlturn_0.gif]]
 ![[crawlturn_1.gif]]
 ![[crawlturn_2.gif]]

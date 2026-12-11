@@ -1,5 +1,5 @@
 ---
-title: Jump
+title: 跳跃
 tags:
   - fundamentals
   - intended
@@ -7,29 +7,29 @@ tags:
   - variant
   - vanilla
 socialImage: embedHeaders/jump_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 ![[jump_header.gif]]
-## Description
-By inputting jump while on the ground, slugcat can jump 2 tiles into the air. This allows for scaling 4-tile-high walls using a [[ledgepullup]].
+## 描述
+在地面上按下跳跃键，蛞蝓猫就能跳起 2 格高。配合[[ledgepullup|边缘上拉]]，可以借此攀上 4 格高的墙。
 
-## Notes
-Slugcat jumps 1 tick after the input is received, unlike with all other inputs.
+## 备注
+与其他所有输入不同，蛞蝓猫会在输入被接收之后 1 刻才起跳。
 
-It is possible to buffer this move by inputting jump within 5 ticks of reaching a canJump state (i.e. feet on the ground in standing state). The jump will occur as soon as this is reached, allowing the player to conserve most horizontal momentum.
+在进入 canJump 状态（即站立状态下双脚着地）之后的 5 刻内按下跳跃键，可以缓冲该动作。一旦达到该状态，跳跃就会立刻发生，从而让玩家尽可能保住水平动量。
 
-## Performed from
-[[run]]
+## 前置动作
+[[run|奔跑]]
 
-## Allows for
+## 可实现
 
 
-## Chains to
+## 可接续至
 
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[jump_0.gif]]
 ![[jump_1.gif]]
 ![[jump_2.gif]]

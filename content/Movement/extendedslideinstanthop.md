@@ -1,5 +1,5 @@
 ---
-title: Extended-Slide Instant-Hop / EIhop
+title: 滑铲瞬间小跳（EIhop）
 tags:
   - fundamentals
   - unintended
@@ -8,7 +8,7 @@ tags:
   - variant
   - vanilla
 socialImage: embedHeaders/extendedslideinstanthop_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
  <div class="hidden-alts">
 eihop
@@ -17,24 +17,24 @@ eslideihop
 </div>
 
 ![[extendedslideinstanthop_header.gif]]
-## Description
-If down is input on the first tick after initiating an [[extendedslideinstantjump]] with the jump input, the move becomes an esihop, giving slugcat significantly more speed.
+## 描述
+用跳跃键起手[[extendedslideinstantjump|滑铲瞬间跳]]之后，如果在第 1 刻输入向下方向，该动作就会变成瞬间小跳（esihop），使蛞蝓猫获得明显更高的速度。
 
-## Notes
-When performed on later [[extendedslidejump]] moves, slugcat tends to flop backwards midair and not get anywhere near as much distance.
+## 备注
+若用在靠后的[[extendedslidejump|滑铲跳]]上，蛞蝓猫往往会在空中向后翻倒，位移远达不到这么大。
 
-## Performed from
-[[extendedslidejump]]
+## 前置动作
+[[extendedslidejump|滑铲跳]]
 
-## Allows for
-[[airorient]]
+## 可实现
+[[airorient|空中定向]]
 
-## Chains to
-[[momentumhop]]
+## 可接续至
+[[momentumhop|动量小跳]]
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[extendedslideinstanthop_0.gif]]
 ![[extendedslideinstanthop_1.gif]]
 ![[extendedslideinstanthop_2.gif]]

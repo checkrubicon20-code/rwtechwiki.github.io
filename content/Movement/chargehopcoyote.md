@@ -1,23 +1,23 @@
 ---
-title: Charge Hop Coyote / Chlargehop
+title: 蓄力前扑土狼跳 / Chlargehop
 tags:
   - move
 socialImage:
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 <div class="hidden-alts">
 chlarge
 </div>
 
 ![[{{title}}_header.gif]]
-## Description
-By doing a charge pounce, and immediately after the start of the tech pressing up and jump again, you can cause the slugcat to pounce midair, giving more distance
+## 描述
+先做一次蓄力飞扑，并在该身法刚开始的瞬间立刻再次按下上方向键与跳跃键，就能让蛞蝓猫在空中再飞扑一次，从而获得更远的距离。
 
-## Notes
+## 备注
 
 
-## Inputs
-High variation start from crouched position
+## 输入
+高位变式（从蹲伏状态开始）
 ```
 J~21
 FU~1
@@ -26,9 +26,9 @@ FDJ~4
 FU~1
 F~1+
 ```
-Due to a bug with the games input handling the first tick of `FDJ` get's overwritten to `DJ` which slightly decreases distance. This tech is the only known case of the this happening.
+由于游戏输入处理上的一个 bug，`FDJ` 的第一刻会被覆写为 `DJ`，这会让位移距离略微缩短。这个身法是已知唯一会出现该现象的情况。
 
-Horizontal variation start from crouched position
+水平变式（从蹲伏状态开始）
 ```
 J~21
 FU~3
@@ -37,7 +37,7 @@ FUJ~3
 F~1+
 ```
 
-Low variation start from crouched position
+低位变式（从蹲伏状态开始）
 ```
 J~21
 FUJ~2
@@ -47,18 +47,18 @@ FJ~6
 F~1+
 ```
 
-## Performed from
-[[chargehop]]
+## 前置动作
+[[chargehop|蓄力前扑]]
 
-## Allows for
-[[airorient]]
+## 可实现
+[[airorient|空中定向]]
 
-## Chains to
-[[momentumhop]]
+## 可接续至
+[[momentumhop|动量小跳]]
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[{{title}}_0.gif]]
 ![[{{title}}_1.gif]]
 ![[{{title}}_2.gif]]

@@ -1,19 +1,19 @@
 ---
-title: Hunter Cycles
+title: 猎手雨循环
 tags:
   - score
   - spoilers
 socialImage: 
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
-Unlike Survivor and Monk, playing as Hunter includes a perma-death mechanic in the game. Hunter's cycle counter starts at 19 and decreases with every passing cycle - instead of starting at 1 and increasing, like the other slugcats. In case a death occurs after the cycle counter reaches 0, it will be permanent - meaning the player will no longer the able to access this save file.
+与生还者和僧侣不同，以猎手游玩时游戏内包含永久死亡的机制。猎手的雨循环计数从 19 开始，并随着每个雨循环递减——而不是像其他蛞蝓猫那样从 1 开始递增。若雨循环计数归零后再次死亡，死亡就是永久的，也就是玩家将无法再进入该存档。
 
-## Negative Cycles and Red Illness
-Starting on cycle 0, Hunter will display symptoms of what is called in code as "Red Illness". Besides the fact that a death will end the run, other factors will start influencing gameplay.
-- Each cycle will start as if Hunter had starved. That means the food bar will start at 0 and will need to be filled up to a certain point to "fix" the illness' symptoms. This value is determined by your current cycle plus 1. So on cycle 0, you need one food pip, one cycle -1 you need two and so forth.
-- From cycle -9 onwards, the Red Illness cannot be fixed. This means that resting without full food will result in an actual starve cycle and, in case this starve cycle isn't fixed by eating up to full, a starvation death will occur.
-- The amount of food requeired to fill a food pip is now determined according to a formula based on the amount of cycles passed. The food factor is given by `Max(0.1, 1 / (cycle * 0.5 + 2))`. This means that Hunter needs to eat exponentially more each cycle to fill a food pip, up to a maximum of 10 food per food pip.
-- During Red Illness cycles, Hunter will have periodical "fits" and "visual effects". "Fits" are random stuns that occur from time to time - similar to passing out from moving too much while starved. Additionally, there is a "severity" value that scales with the amount of negative cycles survived, meaning that "fits" will happen more frequently as a player advances through the negatives. Finally, the "visual effects" are random screen distortions and temporary fade-outs that happen along with the 'fits'.
+## 负数雨循环与红病
+从雨循环 0 开始，猎手会表现出代码中称作"红病"（Red Illness）的症状。除了死亡即会终结本次流程之外，还有其他因素会开始影响游玩。
+- 每个雨循环都会以猎手"饥饿"的状态开局。也就是说食物条会从 0 开始，需要吃到某个特定值才能"消除"病症症状。该数值等于当前雨循环数 + 1。所以在雨循环 0 时只需要 1 格食物，雨循环 -1 时需要 2 格，依次类推。
+- 从雨循环 -9 开始，红病将无法消除。这意味着在食物不满时休息会真的进入饥饿雨循环；如果该饥饿雨循环没能靠吃到满值来解除，就会饿死。
+- 填满一格食物所需的食物量，此时由基于已过雨循环数的公式决定。食物系数为 `Max(0.1, 1 / (cycle * 0.5 + 2))`。这意味着猎手每个雨循环都需要吃到指数级更多的食物才能填满一格，最多需要 10 点食物才能填满一格。
+- 在红病雨循环期间，猎手会出现周期性的"发作"与"视觉特效"。"发作"是偶尔发生的随机眩晕——类似饥饿时过度移动导致的昏厥。此外还有一个随存活负数雨循环数增长的"严重度"数值，意味着随着玩家深入负数雨循环，"发作"会越来越频繁。最后，"视觉特效"是随机出现的画面扭曲与短暂变黑，通常与"发作"同时发生。
 
-## Extra Cycles and Visiting Pebbles
-During a Hunter run, a visit to Five Pebbles' chamber will increase the player's cycle counter by 5. It is also worth noting that this visit by itself will not raise Hunter's max karma to 10 like the other slugcats, so it functions basically as an Echo for the purpose of increasing karma.
+## 额外雨循环与拜访卵石
+在一次猎手流程中，进入五卵石（Five Pebbles）的房间会把玩家的雨循环计数增加 5。另外值得注意的是，这次拜访本身并不会像对其他蛞蝓猫那样把猎手的最大业力提升到 10，因此它在提升业力方面的作用基本与回响相同。

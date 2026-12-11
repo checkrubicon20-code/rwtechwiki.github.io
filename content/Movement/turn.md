@@ -1,32 +1,32 @@
 ---
-title: turn / slideCounter
+title: 急转（turn / slideCounter）
 tags:
   - variable
   - intended
   - vanilla
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 <div class="hidden-alts">
 slidecounter
 turncounter
 </div>
-## Description
-The variable that is gained when turning around from a [[run]] while it is 11 or more and speed is above 1(in units per tick).
+## 描述
+该变量在[[run|奔跑]]计数器达到 11 或以上、且速度高于 1（单位／刻）时转身即可获得。
 
-## Notes
-The turn variable (also known as `slideCounter` internally) resets the tick after reaching 20 (i.e. when it would go to 21) and increments by 1 every tick while [[run|running]] and while the turn is active, changing direction or releasing horizontal directional inputs while grounded while standing/running clears the turn and gives the scug a decelerating force bringing it back to normal running speed almost immediately.
+## 备注
+急转变量（代码中又称 `slideCounter`）会在达到 20 之后的那一刻（即将变成 21 时）重置，并在[[run|奔跑]]期间以及急转激活期间每刻加 1；在站立／奔跑状态下着地时改变方向或松开水平方向输入，会清除急转，并给蛞蝓猫一个减速力，几乎立刻把它拉回正常奔跑速度。
 
-- Certain tech can only be preformed at certain turn counts which are the following
-	[[turnflip]] 0-8 by jumping
-	[[turnjump]] 9-19 by jumping
+- 某些身法只能在特定的急转计数下做出，具体如下
+	[[turnflip|急转空翻]] 0 至 8，按跳跃键
+	[[turnjump|急转跳]] 9 至 19，按跳跃键
 
-## Used by
-[[dashturn]], [[turnflip]], [[turnjump]], [[turnstore]], [[turndrop]]
+## 用于
+[[dashturn|冲刺转身]]、[[turnflip|急转空翻]]、[[turnjump|急转跳]]、[[turnstore|急转存储]]、[[turndrop|急转落下]]
 
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[{{title}}_0.gif]]
 ![[{{title}}_1.gif]]
 ![[{{title}}_2.gif]]

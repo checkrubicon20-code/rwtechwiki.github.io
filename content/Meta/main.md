@@ -1,10 +1,10 @@
 ---
-title: Welcome to the Rain World Tech Wiki
+title: 欢迎来到雨世界技术维基
 tags:
 socialImage: 
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
-This is the go-to repository of movement, strategies, exploits and meta-discussion for Rain World.
-Individual comprehensive/descriptive pages are organised via more parse-able guides and lists, or can be found via the search feature.
+这里是《雨世界》身法、策略、漏洞利用与元信息讨论的首选资料库。
+各条目的详尽/描述性页面会通过更易检索的攻略与列表来组织，也可以用搜索功能直接找到。
 
-## Here will be links to big index pages for each of the categories <3
+## 这里将放置各分类的大型索引页链接 <3

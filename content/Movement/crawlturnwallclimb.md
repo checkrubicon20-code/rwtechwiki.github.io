@@ -1,5 +1,5 @@
 ---
-title: Crawl-Turn Wall Climb / CTWC
+title: 爬转攀墙（CTWC）
 tags:
   - unintended
   - crawlturn
@@ -7,33 +7,33 @@ tags:
   - vanilla
   - wall
 socialImage: embedHeaders/crawlturnwallclimb_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 <div class="hidden-alts">
 ctwc
 </div>
 
 ![[crawlturnwallclimb_header.gif]]
-## Description
-After getting upside down and pressing forward into a wall while in wallclimb bodymode for more than 32 ticks, releasing the forward input for exactly 12 ticks and then repressing it (with an up input pressed sometime before or up to 1 tick after the repress) will cause slugcat to slide up the wall at an increasing speed.
+## 描述
+在倒挂状态下按住前进方向顶住墙面、并保持在 wallclimb 身体模式超过 32 刻之后，正好松开前进输入 12 刻再重新按下（按下之前、或按下之后 1 刻内要有上方向输入），蛞蝓猫就会以不断加快的速度沿墙向上滑行。
 
-## Notes
-A CTWC requires* a solid 90 degree corner to be performed and so it is not possible to initiate one at the junction of a wall and a slope or a wall and a tunnel. A CTWC will be interrupted by any holes in the scaled wall.
+## 备注
+爬转攀墙*需要一堵平整的 90 度墙角才能成立，因此在墙面与斜坡、墙面与隧道的交界处都无法起手。墙体上的任何缺口都会中断爬转攀墙。
 
-There are several ways to get into and upside-down position to perform a CTWC, a backflip is most common but a slide stumble works well for initiating a CTWC with only 1 tile of floor as simply falling into a wall headfirst will work. 
+进入倒挂姿势以做出爬转攀墙有多种方式：最常见的是后空翻，不过只有 1 格地面时用滑行踉跄起手同样有效——单纯头朝下撞进墙里也可以。
 
-The up input can be held for the entire duration of a CTWC, including when the forward input is released, the only criteria regarding the up input is that it must have been held for at least one tick while hugging the wall.
+上方向输入可以在整个爬转攀墙过程中一直按住，包括松开前进输入的那一段；对上方向的唯一要求是：贴墙时至少按住过 1 刻。
 
-There is also a fast start to a Crawl-Turn Wall Climb with significantly more complex inputs that can only be performed on a one tile ledge (see Fast CTWC Start Alternate below).
+还有一种起手更快、输入复杂得多的爬转攀墙，只能在 1 格高的边沿上完成（见下方的“快速起手变式”）。
 
-*\*it is possible to start a Crawl-Turn Wall Climb while sliding headfirst down a wall, without touching solid ground. However, the inputs that have led to this occurring are chaotic and not reproducible.*
+*\*在头朝下沿墙滑落、并未接触实心地面的情况下，也存在起手爬转攀墙的可能。但促成这一现象的输入极其混乱，无法复现。*
 
-## Performed From
-[[crawlturn]]
+## 前置动作
+[[crawlturn|爬行转身]]
 
 ___
-# Gifs
-## Slide Stumble Start Alternate
+# 动图
+## 滑行踉跄起手变式
 ![[crawlturnwallclimb_ss.gif]]
-## Fast CTWC Start Alternate
+## 快速起手变式
 ![[crawlturnwallclimb_faststart.gif]]

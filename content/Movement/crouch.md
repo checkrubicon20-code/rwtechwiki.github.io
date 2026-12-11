@@ -1,5 +1,5 @@
 ---
-title: Crouch
+title: 蹲伏
 tags:
   - fundamentals
   - intended
@@ -7,31 +7,31 @@ tags:
   - initiator
   - vanilla
 socialImage: embedHeaders/crouch_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 ![[crouch_header.gif]]
-## Description
-By pressing down from the standing state, slugcat enters a crouching position, where it can crawl around and fit under 1-tile ceilings.
+## 描述
+在站立状态下按向下键，蛞蝓猫就会进入蹲伏姿势，此时可以四处爬行，也能从 1 格高的天花板下方钻过。
 
-## Notes
-There is a window mid-crouch to [[hopcancel]] by pressing and releasing jump.
+## 备注
+蹲伏中段有一个按一下再松开跳跃键来[[hopcancel|小跳取消]]的窗口。
 
-It is possible to buffer a [[crawlturn]] by inputting to start one during a crouch. This is one way to begin a [[crawlturnroll]].
+在蹲伏期间输入起手，可以缓冲一次[[crawlturn|爬行转身]]。这也是起手[[crawlturnroll|爬转翻滚]]的方式之一。
 
-There is a window to [[crouchthrow]] by pressing throw towards the end of the crouch.
+在蹲伏接近结束时按下投掷键，可以进入[[crouchthrow|蹲伏投掷]]的窗口。
 
-## Performed from
+## 前置动作
 
 
-## Allows for
-[[hopcancel]]
+## 可实现
+[[hopcancel|小跳取消]]
 
-## Chains to
-[[crouchthrow]]
+## 可接续至
+[[crouchthrow|蹲伏投掷]]
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[crouch_0.gif]]
 ![[crouch_1.gif]]
 ![[crouch_2.gif]]

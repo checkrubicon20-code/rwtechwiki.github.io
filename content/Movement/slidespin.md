@@ -1,5 +1,5 @@
 ---
-title: Slide-Spin
+title: 滑翻
 tags:
   - fundamentals
   - intended
@@ -8,31 +8,31 @@ tags:
   - variant
   - vanilla
 socialImage: embedHeaders/slidespin_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 <div class="hidden-alts">
 whiplash
 </div>
 
 ![[slidespin_header.gif]]
-## Description
-A variant of a [[flip]] with a fixed arc, produced by pressing backwards and jump during ticks 14 through 16 of a [[slide]]. It is always possible to [[fliproll]] from this move.
+## 描述
+[[flip|空翻]]的一个固定弧线变体：在[[slide|滑行]]的第 14 至 16 刻按下后退方向键与跳跃键即可做出。从该动作总能[[fliproll|接出翻滚]]。
 
-## Notes
-This move applies [[rollcounter]]. Due to the jump variable being set to 0 upon doing this tech it is impossible to jump store it.
+## 备注
+该动作会应用[[rollcounter|翻滚计数器]]。由于执行该身法时跳跃变量会被设为 0，因此无法对它做储跳。
 
-## Performed from
-[[slide]]
+## 前置动作
+[[slide|滑行]]
 
-## Allows for
-[[slidethrow]], [[downthrow]]
+## 可实现
+[[slidethrow|滑行投掷]]、[[downthrow|下插矛]]
 
-## Chains to
-[[fliproll]], [[concussionclimb]]
+## 可接续至
+[[fliproll|空翻接滚]]、[[concussionclimb|震荡攀爬]]
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[slidespin_0.gif]]
 ![[slidespin_1.gif]]
 ![[slidespin_2.gif]]

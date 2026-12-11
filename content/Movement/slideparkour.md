@@ -1,5 +1,5 @@
 ---
-title: Slide Parkour
+title: 滑行跑酷
 tags:
   - fundamentals
   - intended
@@ -7,27 +7,27 @@ tags:
   - move
   - vanilla
 socialImage: embedHeaders/slideparkour_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 ![[slideparkour_header.gif]]
-## Description
-It is possible to perform a slide parkour by pressing jump as a [[slide]] comes into contact with a wall. This transfers slugcats momentum upward against the wall, similarly to a jump.
+## 描述
+在[[slide|滑行]]撞上墙面时按下跳跃键，就能做出滑行跑酷：它会把蛞蝓猫的动量沿墙面向上转移，效果类似一次跳跃。
 
-## Notes
-This move conserves turn-storage, unlike other methods to gain momentum up a wall.
+## 备注
+与其他沿墙积累动量的方法不同，该动作会保留急转存储。
 
-## Performed from
-[[slide]]
+## 前置动作
+[[slide|滑行]]
 
-## Allows for
+## 可实现
 
 
-## Chains to
-[[wallslide]], [[momentumwallhop]]
+## 可接续至
+[[wallslide|墙面滑行]]、[[momentumwallhop|动量蹬墙小跳]]
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[slideparkour_0.gif]]
 ![[slideparkour_1.gif]]
 ![[slideparkour_2.gif]]

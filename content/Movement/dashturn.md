@@ -1,12 +1,12 @@
 ---
-title: Dash-Turn
+title: 冲刺转身
 tags:
   - fundamentals
   - intended
   - move
   - vanilla
 socialImage: embedHeaders/dashturn_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 <div class="hidden-alts">
 turn
@@ -14,32 +14,32 @@ turnaround
 </div>
 
 ![[dashturn_header.gif]]
-## Description
-By turning around while having a [[run]] counter of 11 or more, slugcat gains a burst of speed.
+## 描述
+在[[run|奔跑]]计数器达到 11 或更高时转身，蛞蝓猫会获得一阵速度爆发。
 
-## Notes
-It is possible to delay the use of the turn by using a [[turnstore]], this can be done by canceling the turn by [[crouch|crouching]], [[slide|sliding]], [[turndrop|turndropping]], grabbing a pole or using other stand interruptions.
+## 备注
+可以借助[[turnstore|急转存储]]延后这次转身的释放：靠[[crouch|蹲伏]]、[[slide|滑行]]、[[turndrop|急转落下]]、抓住杆子或其他打断站立状态的方式取消转身即可。
 
-By pressing jump on ticks 0 through 8 of the initial backwards press, this move chains into a [[turnflip]], and by pressing jump on ticks 9 through 19 you can perform a [[turnjump]].
+在最初按下后退方向后的第 0 至 8 刻按跳跃键，该动作会接续为[[turnflip|急转空翻]]；在第 9 至 19 刻按跳跃键，则可以做出[[turnjump|急转跳]]。
 
-It is also possible to perform this move without room for an uninterrupted run-up using [[runstore|runstorage]], by running in a given direction then jumping followed by pressing backwards and right before landing continuing to run in the original direction again since the [[run]] variable doesn't update while not standing.
+即使没有足够距离完成一次不被打断的助跑，也能用[[runstore|奔跑存储]]做出该动作：先朝某个方向奔跑，然后起跳，接着按后退方向，并在落地前继续朝原方向奔跑——因为[[run|奔跑]]变量在非站立状态下不会更新。
 
-## Performed from
-[[turn]], [[run]], [[runstore]], [[turnstore]]
+## 前置动作
+[[turn|急转]]、[[run|奔跑]]、[[runstore|奔跑存储]]、[[turnstore|急转存储]]
 
-## Allows for
-[[turnstore]]
+## 可实现
+[[turnstore|急转存储]]
 
-## Chains to
-[[turnjump]], [[turnflip]]
+## 可接续至
+[[turnjump|急转跳]]、[[turnflip|急转空翻]]
 
 ___
-# Gifs
-## TS Alternate
+# 动图
+## 急转存储变式
 ![[dashturn_TS.gif]]
-## RS Alternate
+## 奔跑存储变式
 ![[dashturn_RS.gif]]
-## Bulk
+## 合集
 ![[dashturn_0.gif]]
 ![[dashturn_1.gif]]
 ![[dashturn_2.gif]]

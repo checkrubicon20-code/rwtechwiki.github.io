@@ -1,5 +1,5 @@
 ---
-title: Slide Tunnel-Entry
+title: 滑行入洞
 tags:
   - fundamentals
   - intended
@@ -8,26 +8,26 @@ tags:
   - move
   - vanilla
 socialImage:
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
-## Description
-It is possible to transfer momentum from a [[slide]] into a floor-height tunnel either in front of or below slugcat. In order to descend into a downward tunnel mid-slide, the down key must be pressed as slugcats head reaches the top of the tunnel.
+## 描述
+可以把[[slide|滑行]]的动量转入蛞蝓猫前方或下方的地面高度隧道中。若要在滑行中途下潜进入向下的隧道，必须在蛞蝓猫的头部到达隧道顶部时按下向下键。
 
-## Notes
-There is a window to perform a [[tunnelslidepounce]] by pressing jump when the [[slide]] would have produced a pounce.
+## 备注
+在[[slide|滑行]]本该产生飞扑的时机按下跳跃键，可以进入[[tunnelslidepounce|隧道滑扑]]的窗口。
 
-## Performed from
-[[slide]]
+## 前置动作
+[[slide|滑行]]
 
-## Allows for
+## 可实现
 
 
-## Chains to
-[[tunnelslidepounce]]
+## 可接续至
+[[tunnelslidepounce|隧道滑扑]]
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[slidetunnelentry_0.gif]]
 ![[slidetunnelentry_1.gif]]
 ![[slidetunnelentry_2.gif]]

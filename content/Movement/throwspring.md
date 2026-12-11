@@ -1,5 +1,5 @@
 ---
-title: Throw Spring
+title: 投掷弹跳
 tags:
   - unintended
   - throw
@@ -7,24 +7,24 @@ tags:
   - variant
   - downpour
 socialImage:
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
-## Description
-When close to a corner, throwing a [[heavyitem]] towards the wall and pressing jump triggers a [[wallspring]] without any initial movement.
+## 描述
+靠近墙角时，朝墙投掷[[heavyitem|重物]]并按下跳跃键，就能在没有任何初始运动的情况下触发[[wallspring|墙面弹跳]]。
 
-## Notes
-This only works for items which are thrown forward with force, i.e. rocks, spears, etc.
+## 备注
+这只对能够被用力向前投出的物品有效，例如石块、矛等。
 
-## Performed from
-[[throwboost]]
+## 前置动作
+[[throwboost|投掷加速]]
 
-## Allows for
+## 可实现
 
 
-## Chains to
-[[wallpounce]]
+## 可接续至
+[[wallpounce|蹬墙飞扑]]
 
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集

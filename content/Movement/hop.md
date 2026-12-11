@@ -1,5 +1,5 @@
 ---
-title: Hop
+title: 小跳
 tags:
   - fundamentals
   - intended
@@ -7,29 +7,29 @@ tags:
   - variant
   - vanilla
 socialImage: embedHeaders/hop_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 ![[hop_header.gif]]
-## Description
-When crawling on the ground, it is possible to perform a tile-high hop by pressing jump, which gives slugcat some extra momentum.
+## 描述
+在地面上爬行时按跳跃键，就能做出一次 1 格高的小跳，同时给蛞蝓猫带来一些额外的动量。
 
-## Notes
-This move can be very useful for preserving momentum upon landing from [[pounce|pounces]], as the airtime can be used to return slugcat to [[airorient]] into the standing state.
+## 备注
+从[[pounce|飞扑]]落地时，这个动作对保留动量非常有用：空中的时间可以用来让蛞蝓猫[[airorient|调整空中姿态]]，回到站立状态。
 
-When only slugcats head chunk is on the ground, this move gives almost no height.
+当只有蛞蝓猫的头部判定块还在地面上时，该动作几乎不提供任何高度。
 
-## Performed from
-
-
-## Allows for
+## 前置动作
 
 
-## Chains to
+## 可实现
+
+
+## 可接续至
 
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[hop_0.gif]]
 ![[hop_1.gif]]
 ![[hop_2.gif]]

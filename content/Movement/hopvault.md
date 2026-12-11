@@ -1,43 +1,43 @@
 ---
-title: Hopvault
+title: 小跳翻越
 tags:
   - move
   - unintended
   - crawlturn
   - vanilla
 socialImage: embedHeaders/hopvault_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 <div class="hidden-alts">
 reversevault
 </div>
 
 ![[hopvault_header.gif]]
-## Description
-A [[crawlturnvault]] variation that doesn't do the forwards input, in many cases this tech is asymmetric i.e. doing it to the left and doing it to the right give different results, the cause of this is unknown.
+## 描述
+[[crawlturnvault|爬转翻越]]的一个变体，区别在于不做前进方向的输入。很多情况下这个身法并不对称——向左做与向右做的结果不同，其原因尚不清楚。
 
-## Notes
+## 备注
 
 
-## Inputs
-Explanation video on all input timings for perfect hopvault and a few others timings as well as [[crawlturnvault]] timings.
+## 输入
+讲解视频，涵盖完美小跳翻越的全部输入时机、若干其他时机，以及[[crawlturnvault|爬转翻越]]的时机。
 https://www.youtube.com/watch?v=siLQ4sK89Cw.
 
-## Performed from
-[[crawlturncancel]]
+## 前置动作
+[[crawlturncancel|爬行转身取消]]
 
-## Allows for 
-[[jumpstoredboost]]
+## 可实现
+[[jumpstoredboost|储跳加速]]
 
-## Variants
-[[crawlturnvault]]
+## 变体
+[[crawlturnvault|爬转翻越]]
 
 
 ___
-# Gifs
-## No JS Alternate
+# 动图
+## 无储跳变式
 ![[hopvault_nojs.gif]]
-## Bulk
+## 合集
 ![[{{title}}_0.gif]]
 ![[{{title}}_1.gif]]
 ![[{{title}}_2.gif]]

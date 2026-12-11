@@ -1,41 +1,42 @@
 ---
-title: Points Table
+title: 得分表
 tags:
   - list
   - score
 socialImage: 
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
-Most creatures will award the player points when killed in Hunter Mode. These are the points that will become the 'KillScore' when the player's [[scorecalculation|final score is calculated]]. Below are each of the creatures worth in points (image followed by table version).
+在猎手模式下击杀大多数生物都会给玩家计分。这些分数会在[[scorecalculation|最终得分计算]]时成为 "KillScore"。以下为各生物对应的分值（先给图片版，再给表格版）。
 
 ![[score_highres.png]]
-Image by WILD
+图片作者：WILD
 
-|Creature         |Score  |  |Creature                  |Score  |
+|生物             |得分   |  |生物                      |得分   |
 |-----------------|-------|--|--------------------------|-------|
-|Green Lizard     |10     |  |Large/Overgrown Centipede |7      |
-|Pink Lizard      |7      |  |Red Centipede             |19     |
-|Blue Lizard      |6      |  |Centiwing                 |5      |
-|White Lizard     |8      |  |Lantern Mouse             |2      |
-|Black Lizard     |7      |  |Wolf Spider               |4      |
-|Yellow Lizard    |6      |  |Red Spider                |5      |
-|Cyan Lizard      |9      |  |Miros Bird                |16     |
-|Red Lizard       |25     |  |Brother Long Legs         |14     |
-|Salamander       |7      |  |Daddy Long Legs           |25     |
-|Squidcada        |2      |  |Rain Deer                 |1      |
-|Snail            |1      |  |Eggbug                    |2      |
-|Pole Plant       |2      |  |Dropwig                   |5      |
-|Monster Kelp     |7      |  |Adult Noodlefly           |5      |
-|Scavenger        |6      |  |Jetfish                   |4      |
-|Vulture          |15     |  |Leviathan                 |25     |
-|King Vulture     |25     |  |Overseer                  |1      |
-|Small Centipede  |7      |  |Garbage Worm              |1      |
-|Normal Centipede |4      |  |Guardian                  |1      |
+|绿蜥蜴           |10     |  |大型/巨型蜈蚣             |7      |
+|粉蜥蜴           |7      |  |红蜈蚣                    |19     |
+|蓝蜥蜴           |6      |  |飞蜈蚣                    |5      |
+|白蜥蜴           |8      |  |灯笼鼠                    |2      |
+|黑蜥蜴           |7      |  |狼蛛                      |4      |
+|黄蜥蜴           |6      |  |红蜘蛛                    |5      |
+|青蜥蜴           |9      |  |米罗斯鸟                  |16     |
+|红蜥蜴           |25     |  |长腿哥哥                  |14     |
+|蝾螈             |7      |  |长腿爸爸                  |25     |
+|蝉乌贼           |2      |  |雨鹿                      |1      |
+|蜗牛             |1      |  |蛋虫                      |2      |
+|拟态草           |2      |  |潜叶虫                    |5      |
+|怪物海带         |7      |  |成年面条虫                |5      |
+|拾荒者           |6      |  |喷射鱼                    |4      |
+|秃鹫             |15     |  |利维坦                    |25     |
+|秃鹫王           |25     |  |监视者                    |1      |
+|小蜈蚣           |7      |  |垃圾虫                    |1      |
+|普通蜈蚣         |4      |  |守卫者                    |1      |
 
-The top left of the hibernation screen will show which creatures have been killed in the completed cycle.
+休眠界面左上角会显示在刚结束的雨循环中击杀过哪些生物。
 
-## Notable exceptions
-There are some creatures that will not yield any points when killed. This group includes creatures that can be instantly eaten (batflies, jellyfish, infant centipedes and baby noodleflies) and other small creatures in general (spiders, leeches, jellyfish, vulture grubs and grappling worms).
+## 值得注意的例外
+有些生物被击杀后不会给出任何分数。这一类包括可被瞬间吃掉的生物（蝠蝇、水母、幼年蜈蚣与幼年面条虫），以及其他体型较小的生物（蜘蛛、水蛭、水母、秃鹫幼虫与抓钩虫）。
 
-## "Unkillable" creatures
-Both the garbage worms and the guardians are creatures that are technically "unkillable". The garbage worms have no health value, while the guardians have an unreasonably high one (10,000,000). Since both of these creatures were not meant to be killed, doing so is only possible in a normal playthrough by using glitches - which yields the player the default score value of 1.
+## "无法杀死"的生物
+垃圾虫与守卫者在技术上都是"无法杀死"的生物。垃圾虫没有生命值，而守卫者的生命值高得离谱（10,000,000）。由于这两种生物本就不该被击杀，在正常流程中只能借助漏洞利用来做到——而这样只会让玩家获得默认的 1 分。
+

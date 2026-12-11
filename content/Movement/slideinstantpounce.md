@@ -1,5 +1,5 @@
 ---
-title: Slide Instant-Pounce / SIpounce
+title: 滑行瞬间飞扑（SIpounce）
 tags:
   - unintended
   - slide
@@ -7,7 +7,7 @@ tags:
   - variant
   - vanilla
 socialImage: embedHeaders/slideinstantpounce_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 <div class="hidden-alts">
 ipounce
@@ -15,24 +15,24 @@ instantpounce
 </div>
 
 ![[slideinstantpounce_header.gif]]
-## Description
-This [[pounce]] variant is produced by pressing jump on tick 3 of a [[slide]]. It has a higher arc than a regular slide pounce as the slide does not have time to decelerate slugcat horizontally beforehand.
+## 描述
+[[pounce|飞扑]]的一个变体：在[[slide|滑行]]的第 3 刻按下跳跃键即可做出。由于滑行还来不及让蛞蝓猫在水平方向减速，它的弧线比普通滑扑更高。
 
-## Notes
-Due to the slide not fully starting, [[jumpstore]] does not interfere with this move and so can be executed to increase the distance by holding jump for some ticks as the move begins.
+## 备注
+由于滑行尚未完全展开，[[jumpstore|储跳]]不会干扰该动作；因此可以在动作开始时按住跳跃键若干刻，以增加位移距离。
 
-## Performed from
-[[slide]]
+## 前置动作
+[[slide|滑行]]
 
-## Allows for
+## 可实现
 
 
-## Chains to
-[[pounceroll]]
+## 可接续至
+[[pounceroll|扑接翻滚]]
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[slideinstantpounce_0.gif]]
 ![[slideinstantpounce_1.gif]]
 ![[slideinstantpounce_2.gif]]

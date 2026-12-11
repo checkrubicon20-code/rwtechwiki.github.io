@@ -1,25 +1,25 @@
 ---
-title: Wall-Jump-Type
+title: 蹬墙跳类型
 tags:
   - intended
   - wall
   - movetype
   - vanilla
 socialImage:
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
-## Description
-It is possible to wall-jump by pressing jump within 15 frames of leaving a [[wallslide]], effectively producing a [[walljump]] midair.
+## 描述
+在离开[[wallslide|墙面滑行]]后的 15 帧内按下跳跃键，就能蹬墙跳，效果等同于在空中做出一次[[walljump|蹬墙跳]]。
 
-## Notes
+## 备注
 
 
-## Variants
-[[coyotewalljump]], [[throwdoublewalljump]], [[groundeddoublewalljump]]
+## 变体
+[[coyotewalljump|蹬墙土狼跳]]、[[throwdoublewalljump|投掷双蹬墙跳]]、[[groundeddoublewalljump|地面起手双蹬墙跳]]
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[walljumptype_0.gif]]
 ![[walljumptype_1.gif]]
 ![[walljumptype_2.gif]]

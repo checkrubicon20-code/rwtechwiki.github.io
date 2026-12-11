@@ -1,5 +1,5 @@
 ---
-title: Turn-Flip
+title: 急转空翻
 tags:
   - fundamentals
   - intended
@@ -8,7 +8,7 @@ tags:
   - variant
   - vanilla
 socialImage: embedHeaders/turnflip_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 <div class="hidden-alts">
 backflip
@@ -16,24 +16,24 @@ sideflip
 </div>
 
 ![[turnflip_header.gif]]
-## Description
-By pressing jump while the turn counter is between 0(the tick before it would change to 1) and 8, slugcat will enter the [[flip]] state. Unlike flip moves from a [[slide]], it is possible to vary your jump arc using input directions during this move.
+## 描述
+在急转计数器处于 0（即将要变成 1 的那一刻）至 8 之间时按下跳跃键，蛞蝓猫就会进入[[flip|空翻]]状态。与从[[slide|滑行]]接出的空翻不同，这个动作中可以用方向输入来改变跳跃弧线。
 
-## Notes
-With turn-storage, it is possible to [[flip]] from all [[jumptype]] moves, to either [[downthrow]] or gain more height when jumping against a wall or to grab a pole. This is usually done by pressing the turn direction, up and jump simultaneously in order to jump as soon as running begins or by jumping off either the tip of a pole or off a horizontal one.
+## 备注
+借助急转存储，可以从所有[[jumptype|跳跃类]]动作接出[[flip|空翻]]——用来[[downthrow|下插矛]]，或者在朝墙跳跃时获得更高高度、或者抓住杆子。通常的做法是在奔跑刚一开始时就同时按下转身方向、上方向与跳跃键起跳，或者从杆子顶端、或从水平杆上跳下。
 
-## Performed from
-[[turn]], [[dashturn]], [[turnstore]]
+## 前置动作
+[[turn|急转]]、[[dashturn|冲刺转身]]、[[turnstore|急转存储]]
 
-## Allows for
-[[downthrow]]
+## 可实现
+[[downthrow|下插矛]]
 
-## Chains to
-[[fliproll]]
+## 可接续至
+[[fliproll|空翻接滚]]
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[turnflip_0.gif]]
 ![[turnflip_1.gif]]
 ![[turnflip_2.gif]]

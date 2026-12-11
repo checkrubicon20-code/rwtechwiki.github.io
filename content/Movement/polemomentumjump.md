@@ -1,5 +1,5 @@
 ---
-title: Pole-Momentum Jump / PMjump
+title: 杆上动量跳（PMjump）
 tags:
   - unintended
   - pole
@@ -7,20 +7,20 @@ tags:
   - variant
   - vanilla
 socialImage:
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
-## Description
-By holding to the side as slugcats feet approach the top tile of a pole, it is possible to leave the tip of the pole with a 5-frame window to jump. If this is performed with enough vertical momentum, it is possible to jump more than 1 tile higher than slugcat would from the tip of the pole.
+## 描述
+在蛞蝓猫的双脚接近杆子最上方那一格时按住侧向方向，就能在离开杆顶时获得 5 帧的起跳窗口。如果此时带有足够的上向动量，就能比从杆顶直接起跳高出 1 格以上。
 
-## Notes
+## 备注
 
 
-## Variants
-[[flippolemomentumjump]], [[poleboostpolemomentumjump]], [[jumppolemomentumjump]], [[slidepolemomentumjump]]
+## 变体
+[[flippolemomentumjump|翻转杆上动量跳]]、[[poleboostpolemomentumjump|杆加速杆上动量跳]]、[[jumppolemomentumjump|跳跃杆上动量跳]]、[[slidepolemomentumjump|滑行杆上动量跳]]
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[polemomentumjump_0.gif]]
 ![[polemomentumjump_1.gif]]
 ![[polemomentumjump_2.gif]]

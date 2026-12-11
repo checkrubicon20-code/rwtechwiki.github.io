@@ -1,5 +1,5 @@
 ---
-title: Run / Run-counter
+title: 奔跑
 tags:
   - fundamentals
   - intended
@@ -7,30 +7,30 @@ tags:
   - vanilla
   - va
 socialImage:
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 <div class="hidden-alts">
 runcounter
 </div>
 
-## Description
-It is possible to run by holding a horizontal input direction while standing on the ground.
+## 描述
+在站立于地面时按住水平方向，就能奔跑。
 
-## Notes
-Each tick while running a variable is incremented (called `initSlideCounter` internally) until it reaches 30 at which point it will stop, this variable decays by 1 per tick while having neutral inputs and standing on the ground and is cleared on turning around, if while turning the run counter is at 11 or above [[turn]] variable will be gained instead.
+## 备注
+奔跑期间每刻都会让一个变量自增（代码中名为 `initSlideCounter`），直到达到 30 后停止；在无方向输入且站在地面时，该变量每刻减 1，并在转身时被清零。如果转身时该奔跑计数器已达 11 或以上，则会改为获得[[turn|急转]]变量。
 
-## Used by
-[[turn]], [[dashturn]], [[turnflip]], [[turnjump]], [[turndrop]]
+## 用于
+[[turn|急转]]、[[dashturn|冲刺转身]]、[[turnflip|急转空翻]]、[[turnjump|急转跳]]、[[turndrop|急转落下]]
 
-## Allows for
-[[runstore]]
+## 可实现
+[[runstore|奔跑存储]]
 
-## Chains to
-[[jump]], [[slide]], [[coyotejump]], [[dashturn]]
+## 可接续至
+[[jump|跳跃]]、[[slide|滑行]]、[[coyotejump|土狼跳]]、[[dashturn|冲刺转身]]
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[run_0.gif]]
 ![[run_1.gif]]
 ![[run_2.gif]]

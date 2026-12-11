@@ -1,5 +1,5 @@
 ---
-title: Pole-Regrab Lag-Cancel
+title: 杆上重置延迟取消
 tags:
   - fundamentals
   - unintended
@@ -7,7 +7,7 @@ tags:
   - move
   - vanilla
 socialImage: embedHeaders/poleregrablagcancel_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 <div class="hidden-alts">
 fast pole climb
@@ -15,24 +15,24 @@ fpc
 </div>
 
 ![[poleregrablagcancel_header.gif]]
-## Description
-By pressing jump and the input direction towards the pole, slugcat will very briefly release and regrab the pole. This allows for the cancellation of the endlag of a [[poleboost]], and so can be repeated over and over to climb any pole very fast.
+## 描述
+同时按下跳跃键与朝向杆子的方向键，蛞蝓猫会极短暂地松开并重新抓住杆子。借此可以取消[[poleboost|杆加速]]的收尾僵直，因此可以反复执行，极快地爬上任何一根杆子。
 
-## Notes
-
-
-## Performed from
-[[poleboost]]
-
-## Allows for
+## 备注
 
 
-## Chains to
+## 前置动作
+[[poleboost|杆加速]]
+
+## 可实现
+
+
+## 可接续至
 
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[poleregrablagcancel_0.gif]]
 ![[poleregrablagcancel_1.gif]]
 ![[poleregrablagcancel_2.gif]]

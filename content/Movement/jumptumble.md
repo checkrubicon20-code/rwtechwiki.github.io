@@ -1,5 +1,5 @@
 ---
-title: Jump-Tumble
+title: 跳跃跌滚
 tags:
   - unintended
   - roll
@@ -7,29 +7,29 @@ tags:
   - initiator
   - vanilla
 socialImage: embedHeaders/jumptumble_header.gif
-socialDescription: One of the moves in Rain World 3
+socialDescription: 《雨世界》身法之一
 ---
 ![[jumptumble_header.gif]]
-## Description
-By holding up while slugcat is [[run|running]], and switching to down around the time of a [[jump]] in order to [[airorient]], slugcat will rotate backwards midair. By holding foward and down for long enough before hitting the ground, it is possible to [[crawlturnroll]] from this really fucked up jump.
+## 描述
+在蛞蝓猫[[run|奔跑]]时按住上方向键，再在[[jump|跳跃]]前后切换为向下键以[[airorient|调整空中姿态]]，蛞蝓猫就会在空中向后旋转。只要在落地前足够长的时间里按住前进与向下方向，就能从这一记相当扭曲的跳跃接出[[crawlturnroll|爬转翻滚]]。
 
-## Notes
-This move is made significantly easier if the jump lands 1 tile lower than it began.
+## 备注
+如果这一跳的落点比起点低 1 格，该动作会容易得多。
 
-With an item throw, the window to perform this move gets bigger.
+投掷物品能让该动作的窗口变大。
 
-## Performed from
-[[run]]
+## 前置动作
+[[run|奔跑]]
 
-## Allows for
+## 可实现
 
 
-## Chains to
-[[crawlturnroll]]
+## 可接续至
+[[crawlturnroll|爬转翻滚]]
 
 ___
-# Gifs
-## Bulk
+# 动图
+## 合集
 ![[jumptumble_0.gif]]
 ![[jumptumble_1.gif]]
 ![[jumptumble_2.gif]]

@@ -17,7 +17,7 @@ socialDescription: 《雨世界》身法之一
 投出[[lightitem|轻物]]时若同时按住上方向键，物品就会以更高、更拱的轨迹飞出。
 
 ## 变体
-[[throwboost|投掷加速]]、[[throwtumble|投掷跌滚]]、[[slidethrow|滑行投掷]]、[[downthrow|下插矛]]、[[extendedslide|超级滑行]]、[[crouchthrow|蹲伏投掷]]
+[[throwboost|投掷加速]]、[[throwtumble|投掷跌滚]]、[[slidethrow|滑行投掷]]、[[downthrow|下插矛]]、[[extendedslide|超级滑行]]、[[crouchthrow|趴下强力投矛]]
 
 ___
 # 动图

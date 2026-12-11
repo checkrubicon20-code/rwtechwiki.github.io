@@ -31,7 +31,7 @@ socialDescription: 《雨世界》身法之一
 
 ___
 # 动图
-## 飞扑变式
+## 前扑变式
 ![[slidethrow_pounce.gif]]
 ## 翻转变式
 ![[slidethrow_spin.gif]]

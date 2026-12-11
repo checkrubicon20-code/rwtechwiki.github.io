@@ -9,7 +9,7 @@ socialImage:
 socialDescription: 《雨世界》身法之一
 ---
 ## 描述
-只要在做[[tunnelboost|隧道加速]]时让蛞蝓猫钻出隧道、并在过程中离地，就能抵消它的收尾僵直。隧道加速不会设置 jump-boost，因此该动作可以靠[[jumpstore|储跳]]大幅增强。
+只要在做[[tunnelboost|隧道加速]]时让蛞蝓猫钻出隧道、并在过程中离地，就能抵消它的收尾僵直。隧道加速不会设置 jump-boost，因此该动作可以靠[[jumpstore|跳跃能量]]大幅增强。
 
 ## 备注
 
@@ -21,7 +21,7 @@ socialDescription: 《雨世界》身法之一
 
 
 ## 可接续至
-[[momentumhop|动量小跳]]
+[[momentumhop|预输入跳存储动量]]
 
 ___
 # 动图

@@ -23,7 +23,7 @@ socialDescription: 《雨世界》身法之一
 
 
 ## 可接续至
-[[momentumhop|动量小跳]]
+[[momentumhop|预输入跳存储动量]]
 
 ___
 # 动图

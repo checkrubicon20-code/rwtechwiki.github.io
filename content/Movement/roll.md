@@ -11,7 +11,7 @@ socialDescription: 《雨世界》身法之一
 ---
 ![[roll_header.gif]]
 ## 描述
-在某些条件下按住向下键与左/右方向，就能翻滚。一次翻滚可以持续 15 至 60 刻（食用[蘑菇](https://rainworld.miraheze.org/wiki/Mushroom)时可达 140 刻）。翻滚过程中按跳跃键，会产生高度可变的[[rollpounce|滚扑]]。
+在某些条件下按住向下键与左/右方向，就能翻滚。一次翻滚可以持续 15 至 60 刻（食用[蘑菇](https://rainworld.miraheze.org/wiki/Mushroom)时可达 140 刻）。翻滚过程中按跳跃键，会产生高度可变的[[rollpounce|翻滚接前扑]]。
 
 ## 备注
 要起手翻滚，需要满足以下条件：
@@ -20,7 +20,7 @@ socialDescription: 《雨世界》身法之一
 - 满足以下任一条件：
 	- 速度高于 12
 	- 处于[[flip|空翻]]动画中
-	- 处于[[slidepounce|滑行飞扑]]状态
+	- 处于[[slidepounce|滑行前扑]]状态
 - 撞到的是地面，而不是墙面或天花板
 - allowRoll 变量大于 0
 	- 若下方一格为空则会被设为 15，否则每刻减 1
@@ -39,16 +39,16 @@ socialDescription: 《雨世界》身法之一
 
 翻滚可以爬上 1 格高的地面高度差。
 
-在翻滚的最后一刻有一个窗口，此时按跳跃键可以做出[[rollslide|翻滚接滑]]，而无需重新按下向下与前进方向。
+在翻滚的最后一刻有一个窗口，此时按跳跃键可以做出[[rollslide|翻滚接滑行]]，而无需重新按下向下与前进方向。
 
 ## 前置动作
-[[droproll|落滚]]、[[crawlturnroll|爬转翻滚]]、[[crouchtumble|蹲伏跌滚]]、[[jumptumble|跳跃跌滚]]、[[pounceroll|扑接翻滚]]、[[fliproll|空翻接滚]]
+[[droproll|落滚]]、[[crawlturnroll|爬转翻滚]]、[[crouchtumble|取消滑行翻滚]]、[[jumptumble|跳跃跌滚]]、[[pounceroll|扑接翻滚]]、[[fliproll|空翻接滚]]
 
 ## 可实现
-[[rollpickup|翻滚拾取]]、[[fastroll|快速翻滚]]
+[[rollpickup|翻滚中途拾取]]、[[fastroll|快速翻滚]]
 
 ## 可接续至
-[[rollslide|翻滚接滑]]、[[rollpounce|滚扑]]
+[[rollslide|翻滚接滑行]]、[[rollpounce|翻滚接前扑]]
 
 ___
 # 动图

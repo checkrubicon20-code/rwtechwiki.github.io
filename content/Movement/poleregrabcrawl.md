@@ -1,5 +1,5 @@
 ---
-title: 杆上重置爬行
+title: 引体重置快速爬杆（横杆）
 tags:
   - unintended
   - pole

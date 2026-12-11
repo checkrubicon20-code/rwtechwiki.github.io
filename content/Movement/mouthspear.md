@@ -18,7 +18,7 @@ socialDescription: 《雨世界》身法之一
 
 
 ## 前置动作
-[[slidethrow|滑行投掷]]、[[crouchthrow|蹲伏投掷]]
+[[slidethrow|滑行投掷]]、[[crouchthrow|趴下强力投矛]]
 
 ## 可实现
 

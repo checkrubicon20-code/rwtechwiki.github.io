@@ -12,13 +12,13 @@ socialDescription: 《雨世界》身法之一
 ---
 ![[ledgedroproll_header.gif]]
 ## 描述
-做一次[[ledgedrop|边缘落]]，从任意格数的落差落下时，都会有一个可以接出[[roll|翻滚]]的窗口。
+做一次[[ledgedrop|边缘快速下落]]，从任意格数的落差落下时，都会有一个可以接出[[roll|翻滚]]的窗口。
 
 ## 备注
-通过做一次[[turndrop|急转落下]]，可以延长落滚的窗口。
+通过做一次[[turndrop|急转边缘快速下落]]，可以延长落滚的窗口。
 
 ## 前置动作
-[[ledgedrop|边缘落]]
+[[ledgedrop|边缘快速下落]]
 
 ## 可实现
 

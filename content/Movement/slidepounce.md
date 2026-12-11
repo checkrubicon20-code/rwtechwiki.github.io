@@ -1,5 +1,5 @@
 ---
-title: 滑扑
+title: 滑行前扑
 tags:
   - fundamentals
   - intended
@@ -12,7 +12,7 @@ socialDescription: 《雨世界》身法之一
 ---
 ![[slidepounce_header.gif]]
 ## 描述
-[[pounce|飞扑]]的一个变体：在[[slide|滑行]]的第 14 至 16 刻按下跳跃键即可做出。这是高度最低的飞扑之一，但会给蛞蝓猫很高的水平速度。从该动作总能[[pounceroll|接出翻滚]]。
+[[pounce|前扑]]的一个变体：在[[slide|滑行]]的第 14 至 16 刻按下跳跃键即可做出。这是高度最低的前扑之一，但会给蛞蝓猫很高的水平速度。从该动作总能[[pounceroll|接出翻滚]]。
 
 ## 备注
 

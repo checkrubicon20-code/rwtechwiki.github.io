@@ -1,5 +1,5 @@
 ---
-title: 储跳加速（JSboost）
+title: 跳跃能量加成（JSboost）
 tags:
   - storage
   - unintended
@@ -9,13 +9,13 @@ socialImage:
 socialDescription: 《雨世界》身法之一
 ---
 ## 描述
-有些动作会让蛞蝓猫带着速度离地，却不会给 jump-boost 赋值。因此，如果事先做过[[jumpstore|储跳]]，这些动作就能靠在空中按住跳跃键获得显著的高度。
+有些动作会让蛞蝓猫带着速度离地，却不会给 jump-boost 赋值。因此，如果事先做过[[jumpstore|跳跃能量]]，这些动作就能靠在空中按住跳跃键获得显著的高度。
 
 ## 备注
 
 
 ## 变体
-[[tunnelexitboost|隧道出口加速]]、[[slideinstantpounce|滑行瞬间飞扑]]、[[slideinstantspin|滑行瞬间翻转]]、[[crawlturnvault|爬转翻越]]
+[[tunnelexitboost|隧道出口加速]]、[[slideinstantpounce|瞬时滑跳]]、[[slideinstantspin|瞬时回弹]]、[[crawlturnvault|bug跳（CTV）]]
 
 ___
 # 动图

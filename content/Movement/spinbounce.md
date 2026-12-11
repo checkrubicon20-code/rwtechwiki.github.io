@@ -1,5 +1,5 @@
 ---
-title: 翻转弹跳
+title: 滑行回弹接跳
 tags:
   - intended
   - slide
@@ -10,13 +10,13 @@ socialImage:
 socialDescription: 《雨世界》身法之一
 ---
 ## 描述
-在[[slidespin|滑翻]]结束时、蛞蝓猫砸到地面的那一刻按下跳跃键，就能接出[[jumptype|跳跃类]]动作。
+在[[slidespin|滑行回弹]]结束时、蛞蝓猫砸到地面的那一刻按下跳跃键，就能接出[[jumptype|跳跃类]]动作。
 
 ## 备注
-该动作的独特之处在于：无论方向输入如何，它都会保持滑翻的固定弧线。
+该动作的独特之处在于：无论方向输入如何，它都会保持滑行回弹的固定弧线。
 
 ## 前置动作
-[[slidespin|滑翻]]
+[[slidespin|滑行回弹]]
 
 ## 可实现
 [[downthrow|下插矛]]
@@ -26,7 +26,7 @@ socialDescription: 《雨世界》身法之一
 
 ___
 # 动图
-## 急转存储变式
+## 急转能量存储变式
 ![[spinbounce_TS.gif]]
 ## 合集
 ![[spinbounce_0.gif]]

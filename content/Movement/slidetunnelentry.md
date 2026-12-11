@@ -14,7 +14,7 @@ socialDescription: 《雨世界》身法之一
 可以把[[slide|滑行]]的动量转入蛞蝓猫前方或下方的地面高度隧道中。若要在滑行中途下潜进入向下的隧道，必须在蛞蝓猫的头部到达隧道顶部时按下向下键。
 
 ## 备注
-在[[slide|滑行]]本该产生飞扑的时机按下跳跃键，可以进入[[tunnelslidepounce|隧道滑扑]]的窗口。
+在[[slide|滑行]]本该产生前扑的时机按下跳跃键，可以进入[[tunnelslidepounce|隧道滑行前扑]]的窗口。
 
 ## 前置动作
 [[slide|滑行]]
@@ -23,7 +23,7 @@ socialDescription: 《雨世界》身法之一
 
 
 ## 可接续至
-[[tunnelslidepounce|隧道滑扑]]
+[[tunnelslidepounce|隧道滑行前扑]]
 
 ___
 # 动图

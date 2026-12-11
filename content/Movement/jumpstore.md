@@ -1,5 +1,5 @@
 ---
-title: 储跳（JS）
+title: 跳跃能量（JS）
 tags:
   - unintended
   - storage
@@ -17,7 +17,7 @@ jump-boost 是游戏代码中的一个数值：在某些动作开始时，它依
 
 有些动作会让蛞蝓猫带着速度离地，却不会给 jump-boost 赋值。因此，提前把 jump-boost 储存起来，就能显著提升这些动作的高度。
 
-只要做一个会设置 jump-boost、但随后并不离地的动作，就能储存 jump-boost 值，也就是储跳。
+只要做一个会设置 jump-boost、但随后并不离地的动作，就能储存 jump-boost 值，也就是跳跃能量。
 
 ## 备注
 
@@ -26,7 +26,7 @@ jump-boost 是游戏代码中的一个数值：在某些动作开始时，它依
 [[hopcancel|小跳取消]]、[[jumpcancel|跳跃取消]]、[[slidetunnelentry|滑行入洞]]
 
 ## 可实现
-[[jumpstoredboost|储跳加速]]
+[[jumpstoredboost|跳跃能量加成]]
 
 ## 可接续至
 

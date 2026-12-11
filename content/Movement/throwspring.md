@@ -22,7 +22,7 @@ socialDescription: 《雨世界》身法之一
 
 
 ## 可接续至
-[[wallpounce|蹬墙飞扑]]
+[[wallpounce|返墙跳]]
 
 
 ___

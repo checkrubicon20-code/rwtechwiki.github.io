@@ -1,5 +1,5 @@
 ---
-title: 飞扑生物甩飞（pounceCF）
+title: 前扑生物甩飞（pounceCF）
 tags:
   - unintended
   - creature

@@ -1,5 +1,5 @@
 ---
-title: 动量小跳
+title: 预输入跳存储动量
 tags:
   - move
   - intended
@@ -15,7 +15,7 @@ socialDescription: 《雨世界》身法之一
 
 
 ## 前置动作
-[[turnjump|急转跳]]、[[throwboost|投掷加速]]、[[extendedslidejump|滑铲跳]]、[[extendedslideinstantjump|滑铲瞬间跳]]、[[extendedslideinstanthop|滑铲瞬间小跳]]、[[chargehop|蓄力前扑]]、[[chargehopcoyote|蓄力前扑土狼跳]]、[[tunnelexitboost|隧道出口加速]]、
+[[turnjump|急转跳]]、[[throwboost|投掷加速]]、[[extendedslidejump|超滑跳]]、[[extendedslideinstantjump|瞬时长跃]]、[[extendedslideinstanthop|瞬时蹬跃]]、[[chargehop|蓄力前扑]]、[[chargehopcoyote|蓄力高跳]]、[[tunnelexitboost|隧道出口加速]]、
 
 ## 可实现
 

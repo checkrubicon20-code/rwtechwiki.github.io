@@ -1,5 +1,5 @@
 ---
-title: 翻转杆上动量跳（flipPMjump）
+title: 后空翻撑杆跳（flipPMjump）
 tags:
   - unintended
   - pole
@@ -11,7 +11,7 @@ socialDescription: 《雨世界》身法之一
 ---
 ![[flippolemomentumjump_header.gif]]
 ## 描述
-在[[flip|空翻]]状态下倒着抓住杆子，并在仍然倒挂时到达杆顶（通常借助[[poleboost|杆加速]]），就能做出[[polemomentumjump|杆上动量跳]]。蛞蝓猫会浮在杆顶之上，身体重新转正，从而额外获得 1 至 2 格的[[airjump|空中跳跃]]高度。
+在[[flip|空翻]]状态下倒着抓住杆子，并在仍然倒挂时到达杆顶（通常借助[[poleboost|爬杆加速（竖杆）]]），就能做出[[polemomentumjump|出杆跳（竖杆）]]。蛞蝓猫会浮在杆顶之上，身体重新转正，从而额外获得 1 至 2 格的[[airjump|空中跳跃]]高度。
 
 ## 备注
 由于蛞蝓猫的双脚在杆顶之上，不需要按住左/右来避免被吸附到杆顶。

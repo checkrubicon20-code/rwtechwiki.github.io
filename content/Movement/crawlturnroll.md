@@ -17,13 +17,13 @@ ctr
 
 ![[crawlturnroll_header.gif]]
 ## 描述
-在缓冲好的[[crawlturn|爬行转身]]翻到半途时按住向下键，就可以起手一次翻滚。要缓冲爬转，可在进入蹲伏状态后的前 5 刻内按住后退方向。
+在缓冲好的[[crawlturn|爬行转身]]翻到半途时按住向下键，就可以起手一次翻滚。要缓冲爬转，可在进入趴下状态后的前 5 刻内按住后退方向。
 
 ## 备注
-进入蹲伏状态的方式两者皆可：先做一次爬转（以便反向缓冲出第二次爬转），或在站立状态下按向下键。
+进入趴下状态的方式两者皆可：先做一次爬转（以便反向缓冲出第二次爬转），或在站立状态下按向下键。
 
 ## 前置动作
-[[crawlturn|爬行转身]]、[[crouchtumble|蹲伏跌滚]]、[[jumptumble|跳跃跌滚]]、[[throwtumble|投掷跌滚]]、[[crawlturncanceltumble|爬转取消跌滚]]
+[[crawlturn|爬行转身]]、[[crouchtumble|取消滑行翻滚]]、[[jumptumble|跳跃跌滚]]、[[throwtumble|投掷跌滚]]、[[crawlturncanceltumble|爬转取消跌滚]]
 
 ## 可实现
 

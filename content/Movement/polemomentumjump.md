@@ -1,5 +1,5 @@
 ---
-title: 杆上动量跳（PMjump）
+title: 出杆跳（竖杆，PMjump）
 tags:
   - unintended
   - pole
@@ -16,7 +16,7 @@ socialDescription: 《雨世界》身法之一
 
 
 ## 变体
-[[flippolemomentumjump|翻转杆上动量跳]]、[[poleboostpolemomentumjump|杆加速杆上动量跳]]、[[jumppolemomentumjump|跳跃杆上动量跳]]、[[slidepolemomentumjump|滑行杆上动量跳]]
+[[flippolemomentumjump|后空翻撑杆跳]]、[[poleboostpolemomentumjump|爬杆加速出杆跳（竖杆）]]、[[jumppolemomentumjump|跳跃出杆跳（竖杆）]]、[[slidepolemomentumjump|滑行出杆跳（竖杆）]]
 
 ___
 # 动图

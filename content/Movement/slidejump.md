@@ -11,10 +11,10 @@ socialDescription: 《雨世界》身法之一
 ---
 ![[slidejump_header.gif]]
 ## 描述
-在进入[[slidepounce|滑扑]]的窗口之前同时按下上方向键与跳跃键，就能以[[jumptype|跳跃类]]动作脱离[[slide|滑行]]。
+在进入[[slidepounce|滑行前扑]]的窗口之前同时按下上方向键与跳跃键，就能以[[jumptype|跳跃类]]动作脱离[[slide|滑行]]。
 
 ## 备注
-该动作比滑扑更短、更慢；而与[[extendedslide|超级滑行]]不同，在扑出窗口之前离开滑行的灵活性并不那么重要。
+该动作比滑行前扑更短、更慢；而与[[extendedslide|超级滑行]]不同，在扑出窗口之前离开滑行的灵活性并不那么重要。
 
 ## 前置动作
 [[slide|滑行]]
@@ -27,7 +27,7 @@ socialDescription: 《雨世界》身法之一
 
 ___
 # 动图
-## 急转存储变式
+## 急转能量存储变式
 ![[slidejump_fTS]]
 ![[slidejump_bTS]]
 ## 合集

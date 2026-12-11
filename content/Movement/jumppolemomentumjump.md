@@ -1,5 +1,5 @@
 ---
-title: 跳跃杆上动量跳（jumpPMjump）
+title: 跳跃出杆跳（竖杆，jumpPMjump）
 tags:
   - unintended
   - pole
@@ -11,10 +11,10 @@ socialDescription: 《雨世界》身法之一
 ---
 ![[jumppolemomentumjump_header.gif]]
 ## 描述
-在蛞蝓猫接近一根 2 格高的杆子或[[downthrow|下插]]出去的矛时[[jump|跳跃]]，随后过几帧再按住上方向键，就能做出[[polemomentumjump|杆上动量跳]]。蛞蝓猫会浮在杆顶之上，从而让[[airjump|空中跳跃]]多出约 1 格高度。
+在蛞蝓猫接近一根 2 格高的杆子或[[downthrow|下插]]出去的矛时[[jump|跳跃]]，随后过几帧再按住上方向键，就能做出[[polemomentumjump|出杆跳（竖杆）]]。蛞蝓猫会浮在杆顶之上，从而让[[airjump|空中跳跃]]多出约 1 格高度。
 
 ## 备注
-目前尚不清楚是什么让蛞蝓猫的双脚没有吸附到杆上——同样的吸附问题在很多[[slidepolemomentumjump|滑行杆上动量跳]]的时机里也造成了很大困扰。
+目前尚不清楚是什么让蛞蝓猫的双脚没有吸附到杆上——同样的吸附问题在很多[[slidepolemomentumjump|滑行出杆跳（竖杆）]]的时机里也造成了很大困扰。
 
 ## 前置动作
 

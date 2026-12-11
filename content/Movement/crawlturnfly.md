@@ -1,5 +1,5 @@
 ---
-title: 爬转飞行（CTF）
+title: bug飞（CTF)
 tags:
   - unintended
   - crawlturn
@@ -20,10 +20,10 @@ wigglefly
 经过特定的起手时机后，持续以 3 刻为一组交替输入左、右方向，就能从[[crawlturn|爬行转身]]向上飞行。
 
 ## 备注
-如果爬转飞行途中蛞蝓猫撞上地形，该状态就会中断，必须在地面上重新做一次爬行转身来重置。该身法的起始速度可以利用[[jumpstore|储跳]]提高。
+如果 bug飞途中蛞蝓猫撞上地形，该状态就会中断，必须在地面上重新做一次爬行转身来重置。该身法的起始速度可以利用[[jumpstore|跳跃能量]]提高。
 
 ## 输入
-从蹲伏姿势开始，输入为：
+从趴下姿势开始，输入为：
 ```
 B~7
 F~4
@@ -53,10 +53,10 @@ F~3
 [[crawlturn|爬行转身]]
 
 ## 可实现
-[[jumpstoredboost|储跳加速]]
+[[jumpstoredboost|跳跃能量加成]]
 
 ## 变体
-[[crawlturncancelfly|爬转取消飞行]]
+[[crawlturncancelfly|bug飞（CTCF）]]
 
 ___
 # 动图

@@ -7,7 +7,7 @@ socialImage:
 socialDescription: 《雨世界》身法之一
 ---
 ## 入门
-[[ledgepullup|边缘上拉]] - 教学关就会教，攀爬上行的必备动作！
+[[ledgepullup|边缘上爬]] - 教学关就会教，攀爬上行的必备动作！
 ![[ledgepullup_header.gif]]
 [[walljump|蹬墙跳]] - 中期区域的核心动作。
 ![[walljump_header.gif]]
@@ -24,30 +24,30 @@ socialDescription: 《雨世界》身法之一
 ## 进阶
 [[slide|滑行]] - 很重要的入门练习方向，是日后提升移动速度的关键。
 ![[slide_header.gif]]
-[[slidepounce|滑扑]] - 同上
+[[slidepounce|滑行前扑]] - 同上
 ![[slidepounce_header.gif]]
 [[roll|翻滚]] - 无伤落地并保持移动。
 ![[roll_header.gif]]
-[[rollpounce|滚扑]] - 同上
+[[rollpounce|翻滚接前扑]] - 同上
 ![[rollpounce_header.gif]]
 [[hop|小跳]] - 用小跳来维持移动！
 ![[crouchhop_0.gif]]
 
 ## 熟练
-[[poleregrablagcancel|杆上重置延迟取消]] - 快速爬杆！价值极高的身法。
+[[poleregrablagcancel|快速爬杆（竖杆）]] - 快速爬杆！价值极高的身法。
 ![[poleregrablagcancel_header.gif]]
 [[mouthspear|嘴含矛]] - 只用一支矛就能对付蜥蜴！
 ![[mouthspear_header.gif]]
 ![[slidethrow_header.gif]]
 [[extendedslide|超级滑行（Eslide）]] - 在平地上跑得飞快。
 ![[eslide_header.gif]]
-[[slidespin|滑翻]] - 快速改变方向以躲开威胁。
+[[slidespin|滑行回弹]] - 快速改变方向以躲开威胁。
 ![[slideflip_header.gif]]
 
 ## 高级
 [[crawlturnjump|爬转跳（CTJ）]] - 用跳跃换取额外高度！
 ![[crawlturnjump_header.gif]]
-[[flippolemomentumjump|翻转杆上动量跳（flipPMjump）]] - 在游戏的部分路线中能省下时间——在杆上换取额外高度！
+[[flippolemomentumjump|后空翻撑杆跳（flipPMjump）]] - 在游戏的部分路线中能省下时间——在杆上换取额外高度！
 ![[flippmjump_header.gif]]
 [[spearpin|矛钉]] - 偷袭蜥蜴时必不可少的进攻手段。
 ![[spearpin_down1.gif]]

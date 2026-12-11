@@ -18,10 +18,10 @@ socialDescription: 《雨世界》身法之一
 
 空翻状态下随时都可以[[downthrow|下插矛]]。
 
-空中的旋转方向取决于做空翻之前蛞蝓猫转身朝向的那一侧。这在用[[turnstore|急转存储]]做[[turnflip|急转空翻]]时尤其值得注意——通常你早在做空翻之前就已经选定了转身方向。
+空中的旋转方向取决于做空翻之前蛞蝓猫转身朝向的那一侧。这在用[[turnstore|急转能量存储]]做[[turnflip|后空翻]]时尤其值得注意——通常你早在做空翻之前就已经选定了转身方向。
 
 ## 变体
-[[turnflip|急转空翻]]、[[slidespin|滑翻]]、[[slideinstantspin|滑行瞬间翻转]]、[[extendedslidespin|滑铲翻转]]
+[[turnflip|后空翻]]、[[slidespin|滑行回弹]]、[[slideinstantspin|瞬时回弹]]、[[extendedslidespin|超滑回弹]]
 
 ___
 # 动图

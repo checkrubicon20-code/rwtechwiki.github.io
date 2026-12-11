@@ -23,7 +23,7 @@ socialDescription: 《雨世界》身法之一
 [[regrabwallclimb|重置攀墙]]
 
 ## 可接续至
-[[walljump|蹬墙跳]]、[[coyotewalljump|蹬墙土狼跳]]、[[throwdoublewalljump|投掷双蹬墙跳]]、[[ledgepullup|边缘上拉]]
+[[walljump|蹬墙跳]]、[[coyotewalljump|蹬墙土狼跳]]、[[throwdoublewalljump|投掷双蹬墙跳]]、[[ledgepullup|边缘上爬]]
 
 ___
 # 动图

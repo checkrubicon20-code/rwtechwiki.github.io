@@ -15,13 +15,13 @@ concclimb
 
 ![[concussionclimb_header.gif]]
 ## 描述
-凭借[[slidespin|滑翻]]、[[slideinstantspin|滑行瞬间翻转]]，或需要先靠[[throwboost|投掷加速]]完成起手蹬墙飞扑的滑行蹬墙飞扑来获得[[rollcounter|翻滚计数器]]（rollCounter）后，就能连续对同一面墙[[wallpounce|蹬墙飞扑]]来不断攀升，最长约 5 秒——因为 rollCounter 设有保险机制，会在 5 秒后将其清除。
+凭借[[slidespin|滑行回弹]]、[[slideinstantspin|瞬时回弹]]，或需要先靠[[throwboost|投掷加速]]完成起手返墙跳的滑行返墙跳来获得[[rollcounter|翻滚计数器]]（rollCounter）后，就能连续对同一面墙[[wallpounce|返墙跳]]来不断攀升，最长约 5 秒——因为 rollCounter 设有保险机制，会在 5 秒后将其清除。
 
 ## 备注
 
 
 ## 前置动作
-[[slidespin|滑翻]]、[[slideinstantspin|滑行瞬间翻转]]
+[[slidespin|滑行回弹]]、[[slideinstantspin|瞬时回弹]]
 
 ___
 # 动图

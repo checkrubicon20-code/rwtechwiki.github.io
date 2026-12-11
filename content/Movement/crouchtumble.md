@@ -1,5 +1,5 @@
 ---
-title: 蹲伏跌滚
+title: 取消滑行翻滚
 tags:
   - unintended
   - roll
@@ -17,7 +17,7 @@ socialDescription: 《雨世界》身法之一
 想稳定做出该动作，关键在于让最后一次跳跃输入结束时，蛞蝓猫的朝向略朝下并稍稍偏左。
 
 ## 前置动作
-[[crouch|蹲伏]]
+[[crouch|趴下]]
 
 ## 可实现
 

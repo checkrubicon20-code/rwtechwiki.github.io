@@ -1,5 +1,5 @@
 ---
-title: 滑铲飞扑（ESpounce）
+title: 超滑前扑（ESpounce）
 tags:
   - fundamentals
   - intended
@@ -17,7 +17,7 @@ eslidepounce
 
 ![[extendedslidepounce_header.gif]]
 ## 描述
-[[pounce|飞扑]]的一个变体：在[[extendedslide|超级滑行]]（投掷输入之后）的第 27 至 31 刻按下跳跃键即可做出。从该动作总是可以[[pounceroll|接出翻滚]]。
+[[pounce|前扑]]的一个变体：在[[extendedslide|超级滑行]]（投掷输入之后）的第 27 至 31 刻按下跳跃键即可做出。从该动作总是可以[[pounceroll|接出翻滚]]。
 
 ## 备注
 

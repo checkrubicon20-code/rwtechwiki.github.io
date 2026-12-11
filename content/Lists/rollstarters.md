@@ -16,7 +16,7 @@ socialDescription: 《雨世界》身法之一
 ![[ledgedroproll_header.gif]]
 [[crawlturnroll|爬转翻滚]]
 ![[crawlturnroll_header.gif]]
-[[crouchtumble|蹲伏翻滚]]
+[[crouchtumble|取消滑行翻滚]]
 ![[crouchtumble_header.gif]]
 [[jumptumble|跳跃翻滚]]
 ![[jumptumble_header.gif]]

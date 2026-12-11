@@ -1,5 +1,5 @@
 ---
-title: 爬转取消飞行（CTCF）
+title: bug飞（CTCF)
 tags:
   - crawlturn
   - fly
@@ -17,13 +17,13 @@ wiggleflight
 
 ![[crawlturncancelflight_header.gif]]
 ## 描述
-先做一次爬行转身取消，随后持续以 2 刻为一组交替输入前进与后退、中间不留中立帧，就能利用[[crawlturn|爬行转身]]动画的一处疏漏实现飞行。若事先获得[[jumpstore|储跳]]并不松开跳跃键，还能提高飞行的起始速度。
+先做一次爬行转身取消，随后持续以 2 刻为一组交替输入前进与后退、中间不留中立帧，就能利用[[crawlturn|爬行转身]]动画的一处疏漏实现飞行。若事先获得[[jumpstore|跳跃能量]]并不松开跳跃键，还能提高飞行的起始速度。
 
 ## 备注
 
 
 ## 输入
-从蹲伏姿势开始，输入为：
+从趴下姿势开始，输入为：
 ```
 B~1
 BU~4
@@ -34,7 +34,7 @@ F~2
 >repeat
 ```
 
-从站立姿势开始的 6 储跳变式，输入为：
+从站立姿势开始的 6 跳跃能量变式，输入为：
 ```
 DJ~2
 J~10
@@ -50,10 +50,10 @@ F~2
 [[crawlturncancel|爬行转身取消]]
 
 ## 可实现
-[[jumpstoredboost|储跳加速]]
+[[jumpstoredboost|跳跃能量加成]]
 
 ## 变体
-[[crawlturnfly|爬转飞行]]
+[[crawlturnfly|bug飞（CTF）]]
 
 ___
 # 动图

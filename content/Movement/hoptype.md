@@ -15,7 +15,7 @@ socialDescription: 《雨世界》身法之一
 
 
 ## 变体
-[[hop|小跳]]、[[extendedslideinstanthop|滑铲瞬间小跳]]、
+[[hop|小跳]]、[[extendedslideinstanthop|瞬时蹬跃]]、
 
 ___
 # 动图

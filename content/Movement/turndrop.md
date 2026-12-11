@@ -1,5 +1,5 @@
 ---
-title: 急转落下
+title: 急转边缘快速下落
 tags:
   - unintended
   - ledge
@@ -12,19 +12,19 @@ socialDescription: 《雨世界》身法之一
 ---
 ![[turndrop_header.gif]]
 ## 描述
-在蛞蝓猫到达平台边缘时起手[[dashturn|冲刺转身]]，就能借着打滑的动量从边缘掉下去，从而实现[[turnstore|急转存储]]。
+在蛞蝓猫到达平台边缘时起手[[dashturn|急转]]，就能借着打滑的动量从边缘掉下去，从而实现[[turnstore|急转能量存储]]。
 
 ## 备注
-该动作会扩大[[ledgedrop|边缘落]]或[[ledgedroproll|边缘落滚]]的窗口。
+该动作会扩大[[ledgedrop|边缘快速下落]]或[[ledgedroproll|边缘落滚]]的窗口。
 
 ## 前置动作
-[[turn|急转]]、[[dashturn|冲刺转身]]、[[turnstore|急转存储]]
+[[turn|急转]]、[[dashturn|急转]]、[[turnstore|急转能量存储]]
 
 ## 可实现
-[[ledgedrop|边缘落]]、[[turnstore|急转存储]]
+[[ledgedrop|边缘快速下落]]、[[turnstore|急转能量存储]]
 
 ## 可接续至
-[[turnflip|急转空翻]]、[[turnjump|急转跳]]、[[dashturn|冲刺转身]]
+[[turnflip|后空翻]]、[[turnjump|急转跳]]、[[dashturn|急转]]
 
 ___
 # 动图

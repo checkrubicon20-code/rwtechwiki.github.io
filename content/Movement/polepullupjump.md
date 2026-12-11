@@ -1,5 +1,5 @@
 ---
-title: 杆上拉跳
+title: 杆上引体跳（横杆）
 tags:
   - intended
   - pole

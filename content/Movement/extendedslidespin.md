@@ -1,5 +1,5 @@
 ---
-title: 滑铲翻转（ESspin）
+title: 超滑回弹（ESspin）
 tags:
   - intended
   - slide
